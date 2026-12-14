@@ -1,0 +1,27 @@
+CIVICSIGNAL | CITY SERVICE INTELLIGENCE REPORT
+====================================================
+
+Total requests: 1,800
+Open requests: 589
+Resolved requests: 1,211
+Resolution rate: 67.3%
+Average resolution time: 4.2 days
+High/critical open requests: 189
+Neighborhoods covered: 9
+
+KEY INSIGHTS
+--------------------
+- 589 of 1,800 requests are currently open (32.7% of recorded requests).
+- Riverside has the largest combined unresolved-priority workload: 32 high/critical and 83 open requests.
+- Pothole is the most common issue type among open requests (173 cases).
+- Average recorded resolution time for resolved requests is 4.2 days.
+- Risk scores are triage aids based on priority, age, and open status—not predictions of safety impact.
+
+OUTPUTS
+- neighborhood_summary.csv
+- priority_queue.csv
+- monthly_trends.png
+- neighborhood_backlog.png
+- open_issue_types.png
+
+Method note: risk_score is a transparent triage heuristic, not a validated predictive model.

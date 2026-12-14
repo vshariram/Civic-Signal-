@@ -1,0 +1,1802 @@
+request_id,created_at,neighborhood,issue_type,priority,status,resolution_days,resolved_at,latitude,longitude
+CS-00001,2025-02-02,Eastwood,Water Leak,Low,Resolved,1,2025-02-03,13.04915,80.16946
+CS-00002,2025-10-10,Downtown,Streetlight,Medium,Resolved,5,2025-10-15,13.02215,80.25569
+CS-00003,2025-08-27,Northside,Waste,Medium,Resolved,5,2025-09-01,12.97297,80.24644
+CS-00004,2025-06-10,Eastwood,Graffiti,Medium,Resolved,7,2025-06-17,13.00205,80.2637
+CS-00005,2025-06-08,Lakeside,Water Leak,High,Open,0,,12.97149,80.26408
+CS-00006,2025-11-10,West End,Streetlight,Medium,Open,8,,13.01169,80.31311
+CS-00007,2025-02-01,Eastwood,Drainage,High,Open,2,,12.92015,80.20891
+CS-00008,2025-09-12,Northside,Waste,Medium,Resolved,3,2025-09-15,12.96695,80.20096
+CS-00009,2025-03-15,Downtown,Pothole,High,Resolved,11,2025-03-26,12.95033,80.24881
+CS-00010,2025-02-04,Downtown,Water Leak,High,Resolved,0,2025-02-04,12.96895,80.223
+CS-00011,2025-07-12,Greenfield,Drainage,High,Resolved,1,2025-07-13,12.96757,80.23054
+CS-00012,2025-12-23,Hillview,Waste,Medium,Open,2,,12.92146,80.16178
+CS-00013,2025-09-26,Lakeside,Waste,High,Resolved,3,2025-09-29,13.04647,80.1752
+CS-00014,2025-10-05,Lakeside,Pothole,Low,Resolved,6,2025-10-11,12.90232,80.30901
+CS-00015,2025-09-19,Lakeside,Drainage,Medium,Resolved,2,2025-09-21,12.90151,80.16161
+CS-00016,2025-10-14,Lakeside,Waste,Critical,Resolved,2,2025-10-16,12.95602,80.25032
+CS-00017,2025-07-07,Northside,Streetlight,Medium,Resolved,2,2025-07-09,12.99306,80.27828
+CS-00018,2025-02-16,Northside,Drainage,Low,Open,8,,12.92695,80.15202
+CS-00019,2025-11-03,Downtown,Pothole,High,Resolved,6,2025-11-09,12.97998,80.18787
+CS-00020,2025-06-14,Eastwood,Streetlight,Low,Resolved,7,2025-06-21,13.00842,80.2141
+CS-00021,2025-07-02,Northside,Streetlight,Medium,Resolved,5,2025-07-07,12.91411,80.23616
+CS-00022,2025-05-16,Hillview,Graffiti,Low,Resolved,12,2025-05-28,13.04766,80.20807
+CS-00023,2025-03-08,West End,Waste,Low,Resolved,1,2025-03-09,12.95051,80.26033
+CS-00024,2025-12-05,Eastwood,Waste,Medium,Open,2,,12.99636,80.18849
+CS-00025,2025-10-13,Downtown,Pothole,Medium,Open,4,,12.91661,80.15433
+CS-00026,2025-08-24,Downtown,Water Leak,High,Resolved,3,2025-08-27,13.00642,80.15027
+CS-00027,2025-05-27,Downtown,Graffiti,Low,Resolved,12,2025-06-08,13.02607,80.20874
+CS-00028,2025-10-28,Hillview,Pothole,High,Resolved,11,2025-11-08,12.91579,80.21148
+CS-00029,2025-07-19,West End,Waste,High,Resolved,2,2025-07-21,12.91888,80.31126
+CS-00030,2025-06-11,Greenfield,Drainage,Medium,Open,5,,12.94216,80.15761
+CS-00031,2025-06-14,Downtown,Pothole,Medium,Open,3,,12.90179,80.24011
+CS-00032,2025-03-24,Riverside,Waste,Low,Resolved,5,2025-03-29,13.04791,80.24823
+CS-00033,2025-02-03,Riverside,Streetlight,Low,Resolved,2,2025-02-05,12.98976,80.26888
+CS-00034,2025-07-22,Greenfield,Waste,Medium,Resolved,2,2025-07-24,12.99114,80.25858
+CS-00035,2025-11-21,Greenfield,Waste,Medium,Resolved,2,2025-11-23,13.04384,80.15138
+CS-00036,2025-01-24,Downtown,Streetlight,High,Open,1,,13.0248,80.25742
+CS-00037,2025-11-10,Lakeside,Pothole,Critical,Open,15,,13.02214,80.20481
+CS-00038,2025-10-30,Northside,Streetlight,High,Resolved,2,2025-11-01,12.95093,80.28139
+CS-00039,2025-04-12,Hillview,Water Leak,Medium,Resolved,1,2025-04-13,12.95023,80.18202
+CS-00040,2025-08-19,Northside,Streetlight,Medium,Open,6,,12.94376,80.27175
+CS-00041,2025-03-02,Downtown,Pothole,Critical,Resolved,7,2025-03-09,12.952,80.25633
+CS-00042,2025-10-04,Hillview,Graffiti,Low,Open,4,,12.95543,80.26089
+CS-00043,2025-09-13,Downtown,Pothole,Medium,Resolved,8,2025-09-21,12.921,80.17991
+CS-00044,2025-05-10,Riverside,Graffiti,Medium,Resolved,8,2025-05-18,12.95339,80.26376
+CS-00045,2025-01-25,Riverside,Waste,Low,Resolved,5,2025-01-30,12.96701,80.27529
+CS-00046,2025-12-21,Downtown,Graffiti,Low,Open,19,,12.9464,80.2332
+CS-00047,2025-06-12,Greenfield,Pothole,Low,Open,9,,12.9248,80.20786
+CS-00048,2025-11-22,Hillview,Pothole,Medium,Resolved,3,2025-11-25,12.95601,80.17831
+CS-00049,2025-09-05,Hillview,Streetlight,Low,Resolved,6,2025-09-11,12.97214,80.19929
+CS-00050,2025-10-12,Riverside,Pothole,High,Open,10,,13.00811,80.27985
+CS-00051,2025-10-05,Eastwood,Waste,Low,Resolved,2,2025-10-07,13.00669,80.2196
+CS-00052,2025-03-13,Downtown,Water Leak,High,Resolved,1,2025-03-14,12.9304,80.26946
+CS-00053,2025-05-13,Downtown,Graffiti,Low,Resolved,6,2025-05-19,12.9055,80.27582
+CS-00054,2025-06-20,Downtown,Pothole,Medium,Open,15,,12.94557,80.26461
+CS-00055,2025-07-01,Lakeside,Drainage,Medium,Open,7,,12.92357,80.2645
+CS-00056,2025-01-16,Hillview,Graffiti,High,Open,8,,12.95937,80.25384
+CS-00057,2025-07-19,Greenfield,Drainage,Medium,Open,5,,13.0469,80.23813
+CS-00058,2025-02-26,Eastwood,Water Leak,High,Open,2,,12.92716,80.18363
+CS-00059,2025-09-29,Eastwood,Water Leak,Low,Resolved,2,2025-10-01,12.94783,80.29328
+CS-00060,2025-09-07,Eastwood,Streetlight,Critical,Resolved,7,2025-09-14,13.00877,80.31392
+CS-00061,2025-12-03,Eastwood,Water Leak,High,Resolved,2,2025-12-05,12.97638,80.2293
+CS-00062,2025-09-29,Riverside,Drainage,High,Resolved,5,2025-10-04,12.90659,80.30865
+CS-00063,2025-05-14,Northside,Pothole,Medium,Resolved,5,2025-05-19,12.92425,80.31966
+CS-00064,2025-12-20,Northside,Waste,Medium,Resolved,4,2025-12-24,13.04029,80.23265
+CS-00065,2025-05-30,Lakeside,Pothole,Medium,Resolved,6,2025-06-05,12.91547,80.27314
+CS-00066,2025-04-29,Eastwood,Drainage,Critical,Open,9,,12.99526,80.25944
+CS-00067,2025-11-27,Lakeside,Waste,Medium,Resolved,2,2025-11-29,13.01885,80.19034
+CS-00068,2025-05-16,Downtown,Water Leak,Low,Open,2,,12.93982,80.15801
+CS-00069,2025-01-28,Eastwood,Graffiti,Medium,Open,11,,13.00876,80.22707
+CS-00070,2025-06-21,Downtown,Drainage,Medium,Resolved,4,2025-06-25,12.92548,80.28382
+CS-00071,2025-10-18,Downtown,Pothole,Low,Open,16,,12.94271,80.20527
+CS-00072,2025-03-11,Northside,Graffiti,Medium,Open,9,,12.94677,80.28335
+CS-00073,2025-06-18,Northside,Drainage,Medium,Resolved,5,2025-06-23,13.04947,80.26132
+CS-00074,2025-02-17,Lakeside,Pothole,Low,Resolved,2,2025-02-19,12.93219,80.26824
+CS-00075,2025-09-08,Downtown,Graffiti,Medium,Open,20,,12.91938,80.19858
+CS-00076,2025-06-23,West End,Waste,Medium,Resolved,2,2025-06-25,13.03885,80.22991
+CS-00077,2025-05-01,Eastwood,Water Leak,Low,Resolved,0,2025-05-01,12.92429,80.18089
+CS-00078,2025-03-24,Riverside,Streetlight,High,Open,2,,13.03189,80.19192
+CS-00079,2025-07-26,Eastwood,Waste,Medium,Open,4,,12.99757,80.16527
+CS-00080,2025-09-02,Downtown,Pothole,High,Open,5,,12.98653,80.17155
+CS-00081,2025-12-10,Lakeside,Pothole,Low,Resolved,3,2025-12-13,13.0127,80.18579
+CS-00082,2025-06-09,Hillview,Pothole,High,Open,4,,13.0089,80.24864
+CS-00083,2025-02-28,Greenfield,Water Leak,Medium,Resolved,0,2025-02-28,12.91658,80.22501
+CS-00084,2025-10-31,Eastwood,Waste,Critical,Resolved,2,2025-11-02,13.04992,80.19538
+CS-00085,2025-08-18,Downtown,Pothole,Critical,Resolved,5,2025-08-23,13.04128,80.29639
+CS-00086,2025-09-13,Lakeside,Water Leak,Medium,Resolved,1,2025-09-14,13.03449,80.23928
+CS-00087,2025-02-05,Riverside,Water Leak,Medium,Resolved,1,2025-02-06,12.99334,80.30693
+CS-00088,2025-04-25,Northside,Streetlight,Medium,Open,2,,12.97842,80.25794
+CS-00089,2025-10-08,Riverside,Drainage,High,Resolved,3,2025-10-11,12.98044,80.15268
+CS-00090,2025-10-31,Greenfield,Waste,Low,Open,1,,12.90224,80.30529
+CS-00091,2025-06-08,West End,Graffiti,Low,Open,4,,12.97492,80.29577
+CS-00092,2025-10-21,Greenfield,Pothole,Medium,Open,10,,12.99357,80.258
+CS-00093,2025-11-04,Greenfield,Water Leak,Critical,Resolved,2,2025-11-06,12.99881,80.24091
+CS-00094,2025-05-22,Downtown,Drainage,Critical,Open,10,,12.94982,80.227
+CS-00095,2025-11-24,Lakeside,Graffiti,High,Resolved,9,2025-12-03,12.97069,80.23197
+CS-00096,2025-04-16,Riverside,Streetlight,Medium,Open,6,,12.99545,80.28077
+CS-00097,2025-03-29,West End,Water Leak,Critical,Open,2,,12.96425,80.23723
+CS-00098,2025-09-07,Northside,Waste,Low,Resolved,1,2025-09-08,13.04432,80.17992
+CS-00099,2025-08-21,Lakeside,Water Leak,High,Resolved,1,2025-08-22,13.00582,80.15989
+CS-00100,2025-02-21,Downtown,Graffiti,Low,Resolved,6,2025-02-27,12.90019,80.17145
+CS-00101,2025-10-31,Northside,Drainage,High,Resolved,4,2025-11-04,12.90349,80.19274
+CS-00102,2025-03-14,,Streetlight,Medium,Resolved,6,2025-03-20,13.00355,80.21251
+CS-00103,2025-10-21,Northside,Pothole,High,Resolved,,2025-10-28,12.9619,80.30171
+CS-00104,2025-01-03,Downtown,Streetlight,Medium,Open,5,,13.02592,80.19064
+CS-00105,2025-10-18,West End,Pothole,Medium,Resolved,11,2025-10-29,12.92595,80.20433
+CS-00106,2025-10-15,Riverside,Waste,High,Resolved,3,2025-10-18,12.90207,80.18791
+CS-00107,2025-10-12,Lakeside,Waste,High,Resolved,3,2025-10-15,12.95821,80.24278
+CS-00108,2025-08-31,Downtown,Water Leak,Low,Resolved,2,2025-09-02,13.01041,80.2549
+CS-00109,2025-06-22,Greenfield,Pothole,High,Open,,,13.04576,80.24046
+CS-00110,2025-09-15,Eastwood,Pothole,High,Open,15,,13.03255,80.31182
+CS-00111,2025-04-12,West End,Pothole,High,Open,9,,12.97261,80.31921
+CS-00112,2025-10-12,West End,Drainage,Low,Resolved,2,2025-10-14,13.02192,80.29236
+CS-00113,2025-07-22,,Water Leak,Medium,Resolved,2,2025-07-24,12.91055,80.2869
+CS-00114,2025-06-17,Lakeside,Pothole,Medium,Open,3,,12.98584,80.21223
+CS-00115,2025-07-04,Riverside,Pothole,Medium,Resolved,7,2025-07-11,13.03864,80.24856
+CS-00116,2025-07-27,Downtown,Streetlight,Low,Resolved,0,2025-07-27,12.95946,80.20975
+CS-00117,2025-01-14,West End,Waste,Low,Resolved,1,2025-01-15,13.04402,80.28334
+CS-00118,2025-02-21,Hillview,Streetlight,Medium,Open,5,,12.9331,80.17921
+CS-00119,2025-03-31,Northside,Waste,Medium,Resolved,2,2025-04-02,12.91585,80.18683
+CS-00120,2025-02-11,Riverside,Drainage,Medium,Resolved,5,2025-02-16,12.97871,80.15658
+CS-00121,2025-06-10,Hillview,Waste,Low,Resolved,1,2025-06-11,13.03609,80.25352
+CS-00122,2025-09-01,Greenfield,Water Leak,Medium,Resolved,2,2025-09-03,12.94669,80.26705
+CS-00123,2025-08-27,Lakeside,Pothole,Medium,Open,15,,13.02002,80.15057
+CS-00124,2025-06-21,Eastwood,Drainage,Medium,Open,7,,12.92538,80.23683
+CS-00125,2025-11-09,West End,Drainage,High,Resolved,5,2025-11-14,13.01184,80.21407
+CS-00126,2025-07-26,Downtown,Water Leak,Low,Resolved,3,2025-07-29,12.98355,80.2847
+CS-00127,2025-01-29,Lakeside,Streetlight,Medium,Resolved,2,2025-01-31,12.92625,80.15661
+CS-00128,2025-10-07,Riverside,Pothole,Low,Open,15,,13.00771,80.15826
+CS-00129,2025-07-29,Greenfield,Graffiti,Critical,Open,20,,13.00706,80.25544
+CS-00130,2025-08-20,Riverside,Water Leak,Medium,Resolved,1,2025-08-21,12.97732,80.25058
+CS-00131,2025-07-26,Eastwood,Waste,Medium,Resolved,0,2025-07-26,12.93382,80.29129
+CS-00132,2025-07-22,Greenfield,Streetlight,High,Resolved,4,2025-07-26,12.91984,80.25069
+CS-00133,2025-02-03,Eastwood,Streetlight,Medium,Resolved,7,2025-02-10,13.04359,80.31139
+CS-00134,2025-07-24,Lakeside,Graffiti,High,Resolved,2,2025-07-26,12.99837,80.20345
+CS-00135,2025-10-18,Riverside,Water Leak,Low,Open,2,,13.02139,80.21765
+CS-00136,2025-04-21,West End,Water Leak,Low,Resolved,2,2025-04-23,13.00455,80.3162
+CS-00137,2025-08-09,Riverside,Water Leak,Critical,Resolved,1,2025-08-10,13.02442,80.16828
+CS-00138,2025-01-12,Riverside,Waste,High,Resolved,3,2025-01-15,12.92437,80.2853
+CS-00139,2025-05-07,Riverside,Waste,Medium,Resolved,3,2025-05-10,12.97454,80.15197
+CS-00140,2025-06-09,Northside,Pothole,High,Open,12,,13.00007,80.23271
+CS-00141,2025-12-25,Northside,Graffiti,Low,Open,20,,12.91551,80.17608
+CS-00142,2025-03-20,West End,Waste,Medium,Resolved,2,2025-03-22,12.92249,80.25181
+CS-00143,2025-04-11,West End,Waste,High,Resolved,2,2025-04-13,12.9951,80.28569
+CS-00144,2025-05-30,West End,Waste,Low,Resolved,0,2025-05-30,13.03031,80.15562
+CS-00145,2025-12-29,Northside,Pothole,Medium,Resolved,10,2026-01-08,12.99906,80.17784
+CS-00146,2025-11-08,Downtown,Streetlight,Low,Resolved,3,2025-11-11,12.90543,80.20824
+CS-00147,2025-01-13,Downtown,Waste,Medium,Resolved,4,2025-01-17,13.04556,80.19349
+CS-00148,2025-03-27,Greenfield,Pothole,High,Resolved,6,2025-04-02,12.92093,80.21515
+CS-00149,2025-10-27,Hillview,Graffiti,Low,Resolved,2,2025-10-29,12.93488,80.31182
+CS-00150,2025-01-22,Downtown,Waste,Critical,Resolved,1,2025-01-23,13.04625,80.16721
+CS-00151,2025-11-09,West End,Waste,High,Resolved,0,2025-11-09,13.01565,80.22196
+CS-00152,2025-04-13,Northside,Waste,High,Open,3,,13.04049,80.22771
+CS-00153,2025-12-01,Downtown,Graffiti,Medium,Resolved,1,2025-12-02,13.02099,80.19766
+CS-00154,2025-04-18,Northside,Waste,Low,Resolved,4,2025-04-22,12.99776,80.19735
+CS-00155,2025-06-08,Downtown,Graffiti,Low,Resolved,5,2025-06-13,12.94268,80.27151
+CS-00156,2025-08-30,West End,Drainage,Low,Resolved,4,2025-09-03,12.94903,80.25503
+CS-00157,2025-02-16,Lakeside,Water Leak,Medium,Resolved,1,2025-02-17,13.04209,80.28818
+CS-00158,2025-07-23,Downtown,Waste,Low,Resolved,1,2025-07-24,13.02909,80.21886
+CS-00159,2025-07-04,Eastwood,Water Leak,High,Resolved,0,2025-07-04,12.95392,80.25314
+CS-00160,2025-10-14,Greenfield,Streetlight,Low,Open,7,,12.95599,80.30191
+CS-00161,2025-12-30,Lakeside,Waste,Medium,Resolved,1,2025-12-31,12.94465,80.29473
+CS-00162,2025-08-31,West End,Streetlight,Low,Resolved,6,2025-09-06,12.94892,80.3064
+CS-00163,2025-05-30,Downtown,Waste,High,Resolved,0,2025-05-30,13.0291,80.19573
+CS-00164,2025-05-29,West End,Pothole,Low,Resolved,6,2025-06-04,12.90158,80.31752
+CS-00165,2025-06-02,Downtown,Waste,Medium,Open,3,,12.96541,80.28879
+CS-00166,2025-10-25,Lakeside,Pothole,High,Open,9,,13.04143,80.28512
+CS-00167,2025-04-28,Riverside,Waste,Low,Resolved,3,2025-05-01,12.9814,80.26349
+CS-00168,2025-03-02,West End,Streetlight,Medium,Open,11,,12.96757,80.31716
+CS-00169,2025-05-03,Northside,Drainage,Low,Open,6,,12.94686,80.22507
+CS-00170,2025-01-09,Riverside,Pothole,High,Open,4,,12.91109,80.27606
+CS-00171,2025-02-08,Hillview,Water Leak,Medium,Resolved,2,2025-02-10,12.93367,80.2688
+CS-00172,2025-02-02,West End,Streetlight,Medium,Resolved,4,2025-02-06,12.91357,80.27446
+CS-00173,2025-10-09,Riverside,Pothole,High,Resolved,8,2025-10-17,12.919,80.27775
+CS-00174,2025-09-21,Lakeside,Waste,Medium,Open,5,,12.92453,80.18243
+CS-00175,2025-09-12,Hillview,Pothole,Medium,Open,5,,12.9453,80.20934
+CS-00176,2025-06-18,Downtown,Pothole,High,Resolved,10,2025-06-28,12.90165,80.21668
+CS-00177,2025-09-19,Eastwood,Waste,Medium,Resolved,4,2025-09-23,13.04252,80.27716
+CS-00178,2025-02-28,Eastwood,Waste,Low,Resolved,2,2025-03-02,12.91857,80.27176
+CS-00179,2025-11-25,West End,Streetlight,Medium,Resolved,4,2025-11-29,12.95747,80.29167
+CS-00180,2025-07-02,Riverside,Pothole,Medium,Resolved,2,2025-07-04,13.03193,80.28405
+CS-00181,2025-12-09,Downtown,Pothole,Low,Open,13,,12.91599,80.25133
+CS-00182,2025-02-25,Lakeside,Pothole,Critical,Open,12,,12.97254,80.17379
+CS-00183,2025-07-01,Lakeside,Streetlight,Medium,Resolved,11,2025-07-12,13.02672,80.25803
+CS-00184,2025-09-12,Hillview,Waste,Medium,Resolved,1,2025-09-13,12.98354,80.3008
+CS-00185,2025-06-30,Lakeside,Streetlight,Medium,Open,8,,12.93155,80.25934
+CS-00186,2025-06-12,Greenfield,Waste,Low,Open,2,,13.01033,80.30226
+CS-00187,2025-03-02,Greenfield,Pothole,Critical,Resolved,7,2025-03-09,13.0022,80.31984
+CS-00188,2025-05-20,Greenfield,Drainage,Medium,Resolved,5,2025-05-25,12.95433,80.21106
+CS-00189,2025-03-29,Eastwood,Pothole,Medium,Open,12,,12.90694,80.27296
+CS-00190,2025-04-21,Riverside,Pothole,Medium,Resolved,0,2025-04-21,12.90118,80.24179
+CS-00191,2025-09-07,Downtown,Pothole,Medium,Open,8,,13.02381,80.22735
+CS-00192,2025-08-19,West End,Drainage,High,Resolved,2,2025-08-21,12.94823,80.19078
+CS-00193,2025-08-10,Downtown,Water Leak,Medium,Resolved,2,2025-08-12,12.92067,80.19181
+CS-00194,2025-05-13,Downtown,Water Leak,Medium,Resolved,2,2025-05-15,12.97778,80.18145
+CS-00195,2025-12-17,West End,Drainage,Critical,Resolved,4,2025-12-21,13.03812,80.25735
+CS-00196,2025-02-01,Riverside,Pothole,High,Resolved,1,2025-02-02,12.90127,80.17415
+CS-00197,2025-05-06,Downtown,Drainage,Critical,Resolved,3,2025-05-09,12.90842,80.22334
+CS-00198,2025-02-13,Hillview,Pothole,Medium,Resolved,10,2025-02-23,12.96256,80.23897
+CS-00199,2025-05-04,Hillview,Water Leak,Medium,Open,2,,13.00139,80.2245
+CS-00200,2025-12-18,Downtown,Waste,Medium,Resolved,6,2025-12-24,12.97142,80.29534
+CS-00201,2025-05-14,Northside,Waste,Low,Resolved,3,2025-05-17,13.03463,80.22534
+CS-00202,2025-11-28,Riverside,Drainage,High,Resolved,7,2025-12-05,12.90661,80.16408
+CS-00203,2025-06-30,Greenfield,Pothole,High,Open,5,,12.95102,80.31867
+CS-00204,2025-09-13,,Drainage,Critical,Resolved,7,2025-09-20,12.9527,80.29365
+CS-00205,2025-06-16,Northside,Waste,Low,Resolved,3,2025-06-19,12.95102,80.26221
+CS-00206,2025-04-08,Greenfield,Water Leak,Medium,Resolved,1,2025-04-09,12.97315,80.27858
+CS-00207,2025-10-06,Northside,Drainage,Medium,Resolved,5,2025-10-11,13.01859,80.17179
+CS-00208,2025-12-20,Riverside,Pothole,Low,Resolved,9,2025-12-29,12.94768,80.28021
+CS-00209,2025-04-07,Lakeside,Drainage,Medium,Open,7,,13.01167,80.18532
+CS-00210,2025-10-12,Downtown,Streetlight,Medium,Open,11,,12.92197,80.23313
+CS-00211,2025-04-06,Downtown,Water Leak,Low,Resolved,0,2025-04-06,12.98411,80.18026
+CS-00212,2025-09-19,Riverside,Pothole,Medium,Open,11,,12.95626,80.27814
+CS-00213,2025-10-15,West End,Streetlight,Critical,Resolved,,2025-10-19,12.98088,80.19181
+CS-00214,2025-06-14,Lakeside,Water Leak,High,Resolved,0,2025-06-14,12.91616,80.19305
+CS-00215,2025-09-26,Lakeside,Streetlight,Medium,Open,8,,13.04302,80.16857
+CS-00216,2025-04-10,Northside,Pothole,Medium,Open,11,,13.03593,80.2725
+CS-00217,2025-01-29,Northside,Waste,Low,Resolved,4,2025-02-02,13.02396,80.20029
+CS-00218,2025-02-05,Greenfield,Drainage,Medium,Resolved,2,2025-02-07,13.03392,80.23811
+CS-00219,2025-06-13,Downtown,Pothole,Critical,Open,8,,12.922,80.20648
+CS-00220,2025-11-26,Hillview,Water Leak,Medium,Resolved,0,2025-11-26,12.97556,80.2817
+CS-00221,2025-02-16,West End,Drainage,High,Resolved,7,2025-02-23,12.94769,80.1885
+CS-00222,2025-06-16,Northside,Pothole,Medium,Open,12,,13.03311,80.30994
+CS-00223,2025-09-14,Hillview,Pothole,Low,Open,12,,12.92842,80.20463
+CS-00224,2025-03-15,Downtown,Water Leak,Low,Resolved,1,2025-03-16,12.93299,80.16765
+CS-00225,2025-09-21,Riverside,Pothole,Medium,Open,8,,13.00301,80.19085
+CS-00226,2025-04-22,Eastwood,Streetlight,High,Resolved,8,2025-04-30,12.91333,80.16257
+CS-00227,2025-10-23,Eastwood,Water Leak,Low,Resolved,1,2025-10-24,13.00986,80.22969
+CS-00228,2025-07-31,West End,Streetlight,Medium,Resolved,8,2025-08-08,12.94022,80.19254
+CS-00229,2025-07-19,West End,Waste,Low,Resolved,2,2025-07-21,12.99914,80.30063
+CS-00230,2025-03-06,Lakeside,Water Leak,Critical,Resolved,1,2025-03-07,13.03096,80.23791
+CS-00231,2025-06-19,Lakeside,Streetlight,High,Open,7,,12.99144,80.18967
+CS-00232,2025-11-09,Eastwood,Pothole,Low,Resolved,4,2025-11-13,12.9319,80.22672
+CS-00233,2025-01-08,Northside,Streetlight,Low,Open,6,,12.90737,80.18332
+CS-00234,2025-10-04,Greenfield,Drainage,Critical,Open,8,,12.90669,80.18038
+CS-00235,2025-06-29,Lakeside,Water Leak,Medium,Resolved,0,2025-06-29,12.91332,80.20111
+CS-00236,2025-09-20,Downtown,Streetlight,High,Resolved,7,2025-09-27,12.98697,80.16841
+CS-00237,2025-08-31,Eastwood,Waste,Medium,Resolved,3,2025-09-03,12.95223,80.18207
+CS-00238,2025-06-07,Riverside,Pothole,Low,Open,18,,12.93647,80.30947
+CS-00239,2025-04-23,Northside,Waste,Low,Resolved,1,2025-04-24,12.9329,80.26336
+CS-00240,2025-08-17,West End,Pothole,Medium,Open,7,,13.04229,80.30659
+CS-00241,2025-02-21,Riverside,Drainage,Low,Resolved,7,2025-02-28,12.91782,80.19366
+CS-00242,2025-08-02,Greenfield,Waste,High,Resolved,4,2025-08-06,12.94572,80.29569
+CS-00243,2025-02-04,Hillview,Graffiti,High,Open,10,,12.97072,80.21159
+CS-00244,2025-08-26,Hillview,Pothole,Low,Resolved,10,2025-09-05,12.90007,80.17451
+CS-00245,2025-08-18,Riverside,Waste,Low,Resolved,1,2025-08-19,13.03814,80.2868
+CS-00246,2025-01-31,Downtown,Waste,Medium,Resolved,0,2025-01-31,12.91486,80.16014
+CS-00247,2025-10-04,Greenfield,Waste,Medium,Open,2,,13.00237,80.21882
+CS-00248,2025-06-01,Hillview,Graffiti,High,Open,17,,12.99433,80.28928
+CS-00249,2025-10-15,Eastwood,Drainage,Medium,Resolved,2,2025-10-17,13.02136,80.25492
+CS-00250,2025-01-16,Hillview,Drainage,High,Resolved,1,2025-01-17,12.99771,80.23807
+CS-00251,2025-03-07,Northside,Pothole,Medium,Resolved,9,2025-03-16,13.01541,80.21012
+CS-00252,2025-06-30,Hillview,Graffiti,Medium,Resolved,12,2025-07-12,12.96319,80.16276
+CS-00253,2025-03-10,Northside,Pothole,Medium,Resolved,5,2025-03-15,12.97331,80.31847
+CS-00254,2025-05-01,Downtown,Drainage,High,Resolved,5,2025-05-06,13.00525,80.17971
+CS-00255,2025-08-30,Eastwood,Streetlight,Critical,Resolved,6,2025-09-05,12.98526,80.1934
+CS-00256,2025-02-22,Northside,Waste,High,Resolved,2,2025-02-24,12.97673,80.19011
+CS-00257,2025-09-05,Northside,Pothole,Medium,Open,10,,12.93083,80.30435
+CS-00258,2025-02-07,Northside,Pothole,High,Open,10,,12.93872,80.27983
+CS-00259,2025-03-05,Riverside,Waste,Critical,Open,2,,12.95377,80.22775
+CS-00260,2025-08-03,Greenfield,Drainage,Low,Resolved,5,2025-08-08,12.90139,80.31242
+CS-00261,2025-10-17,Northside,Graffiti,Medium,Resolved,0,2025-10-17,12.9626,80.15897
+CS-00262,2025-03-04,West End,Drainage,Medium,Resolved,11,2025-03-15,12.90042,80.30192
+CS-00263,2025-04-20,Hillview,Pothole,High,Resolved,6,2025-04-26,12.98475,80.16027
+CS-00264,2025-12-04,Downtown,Streetlight,Medium,Open,5,,13.0056,80.21649
+CS-00265,2025-12-28,Northside,Waste,Medium,Resolved,0,2025-12-28,12.98432,80.15918
+CS-00266,2025-08-01,Hillview,Streetlight,Medium,Resolved,5,2025-08-06,13.00403,80.31982
+CS-00267,2025-06-13,Hillview,Waste,Critical,Open,3,,12.9,80.30545
+CS-00268,2025-05-07,Eastwood,Waste,Medium,Open,4,,12.90892,80.24942
+CS-00269,2025-08-12,Hillview,Streetlight,Medium,Open,6,,13.00477,80.18703
+CS-00270,2025-08-04,Northside,Pothole,Medium,Resolved,10,2025-08-14,13.02044,80.19705
+CS-00271,2025-04-18,Riverside,Streetlight,Medium,Open,10,,13.00766,80.22642
+CS-00272,2025-01-09,Greenfield,Water Leak,Medium,Open,0,,12.99945,80.20487
+CS-00273,2025-02-25,Downtown,Pothole,Low,Resolved,9,2025-03-06,13.00611,80.15362
+CS-00274,2025-12-16,Greenfield,Drainage,Critical,Resolved,1,2025-12-17,13.01094,80.26156
+CS-00275,2025-06-02,Eastwood,Streetlight,High,Resolved,1,2025-06-03,13.00866,80.25428
+CS-00276,2025-06-26,Greenfield,Graffiti,Low,Resolved,2,2025-06-28,13.0107,80.30373
+CS-00277,2025-06-20,Eastwood,Water Leak,High,Resolved,1,2025-06-21,12.9111,80.23107
+CS-00278,2025-10-13,Riverside,Water Leak,Medium,Open,1,,12.90949,80.2086
+CS-00279,2025-01-24,Downtown,Water Leak,High,Resolved,2,2025-01-26,12.95417,80.23696
+CS-00280,2025-01-31,Downtown,Drainage,Low,Resolved,0,2025-01-31,12.97914,80.1831
+CS-00281,2025-04-11,Greenfield,Water Leak,High,Resolved,3,2025-04-14,13.01439,80.25634
+CS-00282,2025-06-27,Northside,Waste,High,Resolved,2,2025-06-29,12.95021,80.28091
+CS-00283,2025-09-02,Northside,Pothole,High,Resolved,11,2025-09-13,12.94127,80.17609
+CS-00284,2025-06-29,Downtown,Streetlight,Medium,Resolved,12,2025-07-11,13.01722,80.20413
+CS-00285,2025-06-11,Downtown,Pothole,Medium,Open,4,,12.9374,80.29753
+CS-00286,2025-12-09,Hillview,Waste,High,Resolved,2,2025-12-11,13.02313,80.23594
+CS-00287,2025-02-28,Riverside,Pothole,Medium,Resolved,11,2025-03-11,12.92657,80.24041
+CS-00288,2025-07-28,Lakeside,Streetlight,Medium,Resolved,6,2025-08-03,12.95392,80.27281
+CS-00289,2025-07-17,Northside,Pothole,Low,Resolved,12,2025-07-29,12.96016,80.24824
+CS-00290,2025-06-22,West End,Water Leak,High,Resolved,1,2025-06-23,12.94493,80.16183
+CS-00291,2025-10-22,Riverside,Graffiti,Low,Open,18,,12.9005,80.28667
+CS-00292,2025-04-08,Riverside,Graffiti,High,Open,12,,12.93533,80.30688
+CS-00293,2025-12-15,Hillview,Waste,Low,Open,3,,12.95065,80.15906
+CS-00294,2025-05-02,Lakeside,Streetlight,Low,Resolved,7,2025-05-09,12.94704,80.17061
+CS-00295,2025-07-18,Hillview,Streetlight,Medium,Resolved,5,2025-07-23,13.01783,80.26934
+CS-00296,2025-07-10,Downtown,Streetlight,Medium,Open,8,,12.90711,80.25276
+CS-00297,2025-11-07,Downtown,Water Leak,Medium,Resolved,3,2025-11-10,12.95834,80.21503
+CS-00298,2025-06-10,West End,Pothole,Low,Open,5,,12.90563,80.24167
+CS-00299,2025-04-14,Downtown,Drainage,Medium,Resolved,3,2025-04-17,13.0396,80.26957
+CS-00300,2025-01-08,Greenfield,Pothole,High,Open,,,13.01853,80.23576
+CS-00301,2025-05-13,Eastwood,Graffiti,Low,Open,14,,13.04732,80.17383
+CS-00302,2025-10-29,Eastwood,Streetlight,High,Open,2,,13.03652,80.1652
+CS-00303,2025-01-04,Hillview,Waste,High,Open,5,,12.94737,80.22461
+CS-00304,2025-11-24,Greenfield,Water Leak,Critical,Resolved,2,2025-11-26,13.00374,80.30689
+CS-00305,2025-07-18,Northside,Pothole,Medium,Resolved,14,2025-08-01,12.94598,80.24482
+CS-00306,2025-02-21,Northside,Graffiti,Low,Resolved,13,2025-03-06,13.03323,80.2109
+CS-00307,2025-04-21,West End,Streetlight,Critical,Resolved,3,2025-04-24,12.96161,80.30448
+CS-00308,2025-07-22,Eastwood,Pothole,Medium,Open,14,,12.95638,80.21607
+CS-00309,2025-04-26,Downtown,Pothole,Medium,Resolved,6,2025-05-02,13.03711,80.23655
+CS-00310,2025-02-09,Riverside,Graffiti,Low,Open,4,,13.02551,80.1698
+CS-00311,2025-09-01,Greenfield,Waste,Critical,Open,2,,13.04496,80.27536
+CS-00312,2025-09-03,Hillview,Drainage,High,Resolved,7,2025-09-10,12.90997,80.26905
+CS-00313,2025-02-13,Eastwood,Graffiti,Critical,Resolved,11,2025-02-24,12.9365,80.28502
+CS-00314,2025-04-13,Riverside,Water Leak,Medium,Resolved,1,2025-04-14,12.94513,80.20528
+CS-00315,2025-03-31,Downtown,Waste,Low,Resolved,5,2025-04-05,12.96365,80.22413
+CS-00316,2025-08-29,Eastwood,Water Leak,Low,Resolved,2,2025-08-31,12.97097,80.17862
+CS-00317,2025-09-24,Downtown,Drainage,Low,Open,6,,12.94372,80.31397
+CS-00318,2025-09-23,Eastwood,Pothole,Low,Open,12,,13.01857,80.16463
+CS-00319,2025-12-09,West End,Waste,Low,Open,4,,12.93349,80.26033
+CS-00320,2025-10-08,Northside,Waste,High,Open,3,,13.00448,80.26989
+CS-00321,2025-04-28,Northside,Waste,Medium,Resolved,0,2025-04-28,13.02777,80.17682
+CS-00322,2025-02-09,Downtown,Water Leak,Low,Resolved,0,2025-02-09,12.99055,80.2121
+CS-00323,2025-08-13,Hillview,Streetlight,High,Open,5,,12.95312,80.15733
+CS-00324,2025-12-01,West End,Streetlight,Medium,Resolved,9,2025-12-10,12.92818,80.24462
+CS-00325,2025-12-22,Downtown,Waste,Low,Resolved,2,2025-12-24,12.92015,80.31914
+CS-00326,2025-03-26,Hillview,Pothole,Medium,Resolved,7,2025-04-02,13.01163,80.22308
+CS-00327,2025-03-28,Eastwood,Waste,High,Resolved,2,2025-03-30,12.97037,80.3183
+CS-00328,2025-01-14,Eastwood,Drainage,High,Resolved,4,2025-01-18,12.90695,80.17146
+CS-00329,2025-02-21,Lakeside,Streetlight,Low,Resolved,4,2025-02-25,13.04758,80.21672
+CS-00330,2025-07-22,Northside,Waste,Medium,Open,5,,13.0007,80.30333
+CS-00331,2025-07-19,Downtown,Graffiti,Low,Open,9,,13.02663,80.29904
+CS-00332,2025-05-16,West End,Pothole,Medium,Resolved,11,2025-05-27,12.96573,80.20501
+CS-00333,2025-04-24,Downtown,Waste,High,Open,5,,13.04332,80.26536
+CS-00334,2025-10-30,West End,Waste,Medium,Resolved,4,2025-11-03,12.92993,80.30065
+CS-00335,2025-06-17,Downtown,Drainage,Low,Resolved,3,2025-06-20,12.92777,80.28037
+CS-00336,2025-10-23,Northside,Water Leak,Medium,Resolved,3,2025-10-26,13.03355,80.25684
+CS-00337,2025-12-18,Downtown,Water Leak,Low,Open,0,,13.03376,80.17594
+CS-00338,2025-04-26,Riverside,Pothole,Medium,Resolved,1,2025-04-27,12.97485,80.16241
+CS-00339,2025-03-15,Downtown,Pothole,Medium,Open,4,,12.91887,80.25449
+CS-00340,2025-12-14,Northside,Water Leak,High,Open,2,,12.94578,80.23505
+CS-00341,2025-08-20,Hillview,Waste,Critical,Resolved,4,2025-08-24,13.01312,80.19047
+CS-00342,2025-04-17,Downtown,Drainage,High,Resolved,4,2025-04-21,13.0269,80.19977
+CS-00343,2025-08-15,Riverside,Graffiti,High,Open,10,,12.95215,80.21665
+CS-00344,2025-07-07,Northside,Waste,Medium,Open,0,,12.90919,80.23424
+CS-00345,2025-11-27,Riverside,Water Leak,Critical,Resolved,2,2025-11-29,12.99986,80.21634
+CS-00346,2025-04-04,Downtown,Drainage,Medium,Resolved,3,2025-04-07,13.01092,80.21584
+CS-00347,2025-12-28,West End,Streetlight,Critical,Resolved,0,2025-12-28,12.9636,80.16967
+CS-00348,2025-12-08,Downtown,Water Leak,Medium,Open,1,,12.98746,80.29715
+CS-00349,2025-03-07,Hillview,Drainage,Medium,Resolved,1,2025-03-08,13.04811,80.25356
+CS-00350,2025-03-02,Lakeside,Waste,High,Resolved,4,2025-03-06,12.93675,80.17484
+CS-00351,2025-07-14,Northside,Drainage,High,Resolved,5,2025-07-19,12.98595,80.22206
+CS-00352,2025-01-17,Northside,Pothole,Medium,Open,1,,12.99164,80.22084
+CS-00353,2025-04-20,Northside,Water Leak,Critical,Resolved,3,2025-04-23,12.98237,80.25211
+CS-00354,2025-06-08,West End,Graffiti,Low,Resolved,6,2025-06-14,13.03037,80.25351
+CS-00355,2025-12-20,Northside,Water Leak,Low,Resolved,2,2025-12-22,12.99075,80.25969
+CS-00356,2025-12-29,Hillview,Streetlight,High,Open,8,,12.97618,80.26864
+CS-00357,2025-02-25,Greenfield,Water Leak,Critical,Resolved,1,2025-02-26,12.91845,80.16757
+CS-00358,2025-11-22,Hillview,Pothole,High,Open,13,,13.00548,80.20184
+CS-00359,2025-02-03,Eastwood,Pothole,Medium,Resolved,4,2025-02-07,12.91982,80.15295
+CS-00360,2025-10-01,Lakeside,Waste,Critical,Resolved,1,2025-10-02,12.90399,80.22729
+CS-00361,2025-11-05,Northside,Streetlight,Medium,Open,10,,12.97328,80.223
+CS-00362,2025-11-22,Riverside,Waste,High,Open,3,,12.98587,80.27484
+CS-00363,2025-03-23,Downtown,Waste,Medium,Resolved,2,2025-03-25,13.04986,80.17841
+CS-00364,2025-11-23,Lakeside,Drainage,Medium,Resolved,7,2025-11-30,13.00685,80.25735
+CS-00365,2025-02-12,Eastwood,Waste,Medium,Resolved,4,2025-02-16,13.02729,80.20214
+CS-00366,2025-07-09,Hillview,Waste,High,Resolved,3,2025-07-12,12.95196,80.21493
+CS-00367,2025-06-21,Downtown,Waste,Low,Resolved,1,2025-06-22,12.97634,80.27228
+CS-00368,2025-04-26,Lakeside,Pothole,High,Resolved,11,2025-05-07,13.04614,80.16216
+CS-00369,2025-01-09,Eastwood,Water Leak,Medium,Resolved,1,2025-01-10,12.96261,80.20827
+CS-00370,2025-10-09,Eastwood,Waste,Low,Resolved,4,2025-10-13,13.02109,80.21652
+CS-00371,2025-05-03,Lakeside,Pothole,Medium,Resolved,4,2025-05-07,12.9789,80.27168
+CS-00372,2025-08-30,Riverside,Drainage,Medium,Resolved,4,2025-09-03,12.93359,80.18387
+CS-00373,2025-05-30,Riverside,Graffiti,Low,Resolved,7,2025-06-06,12.98706,80.31106
+CS-00374,2025-05-17,West End,Water Leak,High,Resolved,1,2025-05-18,12.93271,80.31962
+CS-00375,2025-11-20,Northside,Drainage,Medium,Resolved,2,2025-11-22,12.90045,80.28921
+CS-00376,2025-02-04,Downtown,Drainage,Low,Resolved,2,2025-02-06,12.93538,80.20095
+CS-00377,2025-09-26,Downtown,Waste,Medium,Open,1,,12.92897,80.26286
+CS-00378,2025-09-30,Northside,Water Leak,Medium,Resolved,2,2025-10-02,12.95564,80.16414
+CS-00379,2025-05-19,Hillview,Streetlight,High,Resolved,6,2025-05-25,13.03329,80.29812
+CS-00380,2025-04-06,West End,Waste,Low,Open,0,,12.95818,80.23772
+CS-00381,2025-01-02,Riverside,Waste,Medium,Resolved,2,2025-01-04,13.02678,80.17999
+CS-00382,2025-12-08,Riverside,Pothole,Medium,Open,11,,12.98334,80.20566
+CS-00383,2025-12-12,Riverside,Water Leak,Medium,Resolved,2,2025-12-14,12.90114,80.28613
+CS-00384,2025-03-29,West End,Graffiti,High,Resolved,9,2025-04-07,12.92831,80.29794
+CS-00385,2025-01-12,Lakeside,Graffiti,Medium,Resolved,11,2025-01-23,13.03969,80.23835
+CS-00386,2025-02-14,Lakeside,Waste,Low,Resolved,1,2025-02-15,12.99063,80.23165
+CS-00387,2025-01-25,Riverside,Pothole,Medium,Resolved,8,2025-02-02,13.03943,80.27762
+CS-00388,2025-10-31,Downtown,Streetlight,High,Resolved,3,2025-11-03,12.94652,80.29045
+CS-00389,2025-11-22,Riverside,Streetlight,Medium,Resolved,1,2025-11-23,13.00748,80.28002
+CS-00390,2025-02-25,Eastwood,Drainage,High,Resolved,6,2025-03-03,13.0158,80.21535
+CS-00391,2025-09-30,Eastwood,Drainage,High,Resolved,9,2025-10-09,13.04635,80.25913
+CS-00392,2025-03-07,West End,Drainage,Medium,Resolved,5,2025-03-12,12.90273,80.29575
+CS-00393,2025-05-15,Eastwood,Drainage,Medium,Open,4,,13.04284,80.1758
+CS-00394,2025-08-07,Downtown,Drainage,Low,Resolved,4,2025-08-11,12.95874,80.21598
+CS-00395,2025-09-20,Riverside,Streetlight,Medium,Resolved,7,2025-09-27,13.0257,80.15963
+CS-00396,2025-11-16,Riverside,Pothole,High,Open,15,,12.98171,80.21951
+CS-00397,2025-01-17,Northside,Pothole,High,Open,2,,12.9847,80.28129
+CS-00398,2025-03-13,Downtown,Waste,High,Open,5,,12.95391,80.18349
+CS-00399,2025-04-13,Greenfield,Waste,High,Resolved,3,2025-04-16,13.02427,80.24212
+CS-00400,2025-04-24,Riverside,Pothole,High,Open,1,,12.9396,80.15622
+CS-00401,2025-12-31,Downtown,Drainage,Medium,Resolved,4,2026-01-04,12.97384,80.3026
+CS-00402,2025-10-11,Eastwood,Pothole,Critical,Open,4,,12.98403,80.2894
+CS-00403,2025-04-27,Greenfield,Drainage,Low,Resolved,6,2025-05-03,13.01138,80.23915
+CS-00404,2025-12-21,Downtown,Graffiti,Low,Resolved,6,2025-12-27,12.97075,80.26998
+CS-00405,2025-07-02,Hillview,Water Leak,Low,Resolved,2,2025-07-04,13.00204,80.16767
+CS-00406,2025-07-02,Lakeside,Water Leak,High,Resolved,2,2025-07-04,12.97279,80.29369
+CS-00407,2025-06-08,West End,Waste,Medium,Resolved,3,2025-06-11,12.9989,80.27159
+CS-00408,2025-02-22,West End,Water Leak,Medium,Resolved,1,2025-02-23,13.00112,80.17039
+CS-00409,2025-12-08,Northside,Pothole,High,Resolved,6,2025-12-14,13.00642,80.31672
+CS-00410,2025-01-06,Lakeside,Drainage,Medium,Resolved,6,2025-01-12,13.02349,80.15383
+CS-00411,2025-03-05,Riverside,Waste,Medium,Resolved,0,2025-03-05,12.98111,80.25685
+CS-00412,2025-03-25,Lakeside,Waste,High,Resolved,3,2025-03-28,12.92899,80.1792
+CS-00413,2025-04-12,Eastwood,Water Leak,Low,Resolved,1,2025-04-13,13.00195,80.27227
+CS-00414,2025-02-18,Northside,Water Leak,Critical,Open,2,,12.91157,80.16197
+CS-00415,2025-01-07,Northside,Streetlight,Medium,Resolved,5,2025-01-12,12.93284,80.16379
+CS-00416,2025-09-05,West End,Water Leak,Low,Open,4,,13.01882,80.22927
+CS-00417,2025-12-20,Eastwood,Pothole,Medium,Open,0,,12.96526,80.31898
+CS-00418,2025-02-14,Northside,Water Leak,Low,Resolved,2,2025-02-16,12.97471,80.19701
+CS-00419,2025-04-19,Greenfield,Waste,Critical,Resolved,0,2025-04-19,13.04811,80.25413
+CS-00420,2025-07-04,Hillview,Waste,Medium,Resolved,0,2025-07-04,12.93528,80.23816
+CS-00421,2025-12-05,Eastwood,Pothole,High,Resolved,12,2025-12-17,12.90293,80.29316
+CS-00422,2025-09-11,Eastwood,Waste,Medium,Open,3,,12.91671,80.19906
+CS-00423,2025-10-07,Northside,Waste,Low,Resolved,3,2025-10-10,12.93668,80.24434
+CS-00424,2025-08-01,Greenfield,Streetlight,High,Resolved,8,2025-08-09,13.00889,80.31161
+CS-00425,2025-06-02,Riverside,Pothole,Critical,Resolved,0,2025-06-02,13.01637,80.20654
+CS-00426,2025-03-14,Hillview,Pothole,Medium,Resolved,0,2025-03-14,12.98482,80.2247
+CS-00427,2025-11-12,Riverside,Streetlight,High,Resolved,1,2025-11-13,12.93826,80.3011
+CS-00428,2025-10-21,Eastwood,Pothole,High,Open,5,,12.97826,80.20652
+CS-00429,2025-01-10,Downtown,Water Leak,Low,Resolved,1,2025-01-11,12.90224,80.21471
+CS-00430,2025-09-19,Downtown,Drainage,Medium,Resolved,6,2025-09-25,13.00227,80.2017
+CS-00431,2025-01-31,Greenfield,Waste,Medium,Resolved,3,2025-02-03,12.99214,80.28762
+CS-00432,2025-09-27,Eastwood,Drainage,High,Resolved,5,2025-10-02,12.90327,80.30817
+CS-00433,2025-10-29,Eastwood,Pothole,High,Resolved,10,2025-11-08,13.02255,80.25729
+CS-00434,2025-02-17,Lakeside,Pothole,Low,Resolved,8,2025-02-25,13.01451,80.25602
+CS-00435,2025-06-08,Lakeside,Water Leak,Low,Resolved,1,2025-06-09,12.94623,80.2163
+CS-00436,2025-02-15,Hillview,Graffiti,Medium,Open,11,,12.99531,80.15212
+CS-00437,2025-07-27,Downtown,Graffiti,Low,Open,20,,12.99022,80.17957
+CS-00438,2025-12-05,West End,Pothole,High,Resolved,3,2025-12-08,12.92148,80.17506
+CS-00439,2025-01-30,Hillview,Graffiti,Low,Open,17,,12.92899,80.1697
+CS-00440,2025-05-26,Riverside,Waste,High,Resolved,5,2025-05-31,13.00248,80.26119
+CS-00441,2025-12-22,Northside,Waste,High,Open,5,,13.04003,80.17318
+CS-00442,2025-04-20,Hillview,Pothole,Medium,Resolved,9,2025-04-29,12.98644,80.16456
+CS-00443,2025-02-18,Eastwood,Drainage,Low,Resolved,0,2025-02-18,12.98517,80.21504
+CS-00444,2025-06-28,Eastwood,Pothole,Medium,Open,10,,12.997,80.19233
+CS-00445,2025-07-05,Lakeside,Graffiti,Medium,Resolved,11,2025-07-16,12.96609,80.1748
+CS-00446,2025-08-30,West End,Water Leak,Medium,Resolved,2,2025-09-01,12.90813,80.17484
+CS-00447,2025-04-25,Riverside,Water Leak,Low,Resolved,0,2025-04-25,12.95948,80.19355
+CS-00448,2025-12-15,Riverside,Water Leak,Critical,Open,0,,13.03504,80.24126
+CS-00449,2025-07-10,Riverside,Drainage,Medium,Resolved,3,2025-07-13,13.02074,80.27888
+CS-00450,2025-04-15,Northside,Pothole,Medium,Resolved,8,2025-04-23,13.03911,80.29497
+CS-00451,2025-12-17,Greenfield,Pothole,Medium,Open,21,,12.92292,80.27774
+CS-00452,2025-12-04,Hillview,Streetlight,Medium,Resolved,0,2025-12-04,12.97589,80.2568
+CS-00453,2025-07-02,Downtown,Waste,Medium,Resolved,0,2025-07-02,12.98771,80.3043
+CS-00454,2025-01-10,Downtown,Pothole,Low,Resolved,14,2025-01-24,12.93149,80.23836
+CS-00455,2025-08-06,Hillview,Pothole,Medium,Open,0,,12.93015,80.25767
+CS-00456,2025-07-22,Northside,Waste,Low,Resolved,0,2025-07-22,13.0173,80.21998
+CS-00457,2025-02-24,Eastwood,Pothole,Low,Open,12,,13.00078,80.20566
+CS-00458,2025-08-20,Eastwood,Pothole,Medium,Resolved,10,2025-08-30,12.99708,80.20639
+CS-00459,2025-11-03,West End,Drainage,Critical,Open,0,,12.94005,80.17521
+CS-00460,2025-02-08,Downtown,Waste,Medium,Resolved,3,2025-02-11,12.97602,80.28542
+CS-00461,2025-09-22,West End,Drainage,Low,Resolved,8,2025-09-30,12.90346,80.15941
+CS-00462,2025-02-21,Riverside,Drainage,Medium,Open,2,,12.91949,80.2647
+CS-00463,2025-10-01,West End,Pothole,High,Resolved,0,2025-10-01,12.97774,80.29696
+CS-00464,2025-06-02,Northside,Water Leak,Medium,Resolved,1,2025-06-03,12.94645,80.23456
+CS-00465,2025-01-03,Eastwood,Streetlight,Low,Resolved,6,2025-01-09,13.04485,80.16193
+CS-00466,2025-12-19,Eastwood,Water Leak,Medium,Resolved,,2025-12-20,12.97072,80.22283
+CS-00467,2025-03-02,Downtown,Pothole,Medium,Open,10,,12.91253,80.20835
+CS-00468,2025-08-06,Northside,Pothole,Critical,Open,19,,12.90268,80.31754
+CS-00469,2025-03-08,Downtown,Pothole,Medium,Resolved,8,2025-03-16,13.00879,80.26752
+CS-00470,2025-12-07,Riverside,Streetlight,High,Resolved,5,2025-12-12,12.92573,80.27263
+CS-00471,2025-09-27,Northside,Drainage,Medium,Open,3,,12.92817,80.23769
+CS-00472,2025-10-21,Lakeside,Water Leak,High,Resolved,2,2025-10-23,12.96357,80.2706
+CS-00473,2025-06-07,Riverside,Water Leak,Low,Resolved,3,2025-06-10,12.93961,80.27284
+CS-00474,2025-06-20,Hillview,Drainage,High,Resolved,3,2025-06-23,12.99249,80.16128
+CS-00475,2025-08-20,Lakeside,Water Leak,Medium,Resolved,2,2025-08-22,12.97285,80.18784
+CS-00476,2025-10-14,Northside,Pothole,Medium,Open,8,,12.91672,80.1522
+CS-00477,2025-11-06,West End,Drainage,Medium,Resolved,3,2025-11-09,13.01771,80.23667
+CS-00478,2025-01-07,Hillview,Waste,High,Open,4,,12.96388,80.29889
+CS-00479,2025-08-31,West End,Pothole,High,Resolved,3,2025-09-03,12.99163,80.25362
+CS-00480,2025-02-09,Riverside,Streetlight,Low,Resolved,2,2025-02-11,12.90059,80.23504
+CS-00481,2025-04-16,Riverside,Drainage,Medium,Resolved,6,2025-04-22,12.99396,80.30741
+CS-00482,2025-10-30,Northside,Waste,Medium,Resolved,2,2025-11-01,12.94243,80.17928
+CS-00483,2025-04-02,Eastwood,Streetlight,Medium,Open,7,,12.97416,80.16268
+CS-00484,2025-10-18,Lakeside,Pothole,High,Open,2,,12.94466,80.30594
+CS-00485,2025-06-18,Lakeside,Pothole,Low,Resolved,0,2025-06-18,13.04944,80.30347
+CS-00486,2025-03-26,Northside,Pothole,High,Resolved,19,2025-04-14,12.93463,80.26611
+CS-00487,2025-05-02,Greenfield,Water Leak,Medium,Resolved,0,2025-05-02,13.03693,80.19182
+CS-00488,2025-07-13,Downtown,Drainage,Medium,Resolved,2,2025-07-15,13.03769,80.31486
+CS-00489,2025-10-07,Lakeside,Pothole,Critical,Open,12,,12.96315,80.28011
+CS-00490,2025-08-10,Northside,Waste,High,Resolved,0,2025-08-10,12.9456,80.26456
+CS-00491,2025-12-07,Lakeside,Pothole,High,Resolved,7,2025-12-14,12.95716,80.18789
+CS-00492,2025-11-13,Hillview,Pothole,High,Resolved,11,2025-11-24,13.0484,80.23723
+CS-00493,2025-10-02,Northside,Streetlight,Medium,Open,7,,12.99282,80.28984
+CS-00494,2025-08-09,Northside,Water Leak,Critical,Open,3,,12.98172,80.29624
+CS-00495,2025-04-16,Hillview,Water Leak,High,Resolved,1,2025-04-17,12.90539,80.24544
+CS-00496,2025-05-31,Downtown,Waste,Medium,Resolved,2,2025-06-02,13.02718,80.23887
+CS-00497,2025-02-13,Eastwood,Streetlight,High,Resolved,9,2025-02-22,12.91257,80.26861
+CS-00498,2025-05-17,Lakeside,Pothole,Medium,Open,10,,12.90705,80.2398
+CS-00499,2025-12-05,Eastwood,Pothole,Medium,Resolved,6,2025-12-11,12.94123,80.22101
+CS-00500,2025-06-05,Riverside,Drainage,High,Resolved,10,2025-06-15,12.97137,80.16452
+CS-00501,2025-02-11,Riverside,Graffiti,High,Resolved,10,2025-02-21,13.03429,80.17143
+CS-00502,2025-08-26,Northside,Drainage,Low,Open,8,,13.01851,80.27925
+CS-00503,2025-12-18,Lakeside,Drainage,High,Resolved,8,2025-12-26,12.92964,80.15419
+CS-00504,2025-11-13,Downtown,Water Leak,Critical,Open,1,,12.95581,80.15889
+CS-00505,2025-04-11,Downtown,Drainage,High,Resolved,7,2025-04-18,13.01704,80.30379
+CS-00506,2025-06-15,Downtown,Waste,Low,Resolved,6,2025-06-21,12.97906,80.26968
+CS-00507,2025-07-13,Lakeside,Pothole,Low,Open,11,,12.92617,80.15072
+CS-00508,2025-04-01,Northside,Pothole,Low,Resolved,6,2025-04-07,12.95941,80.20305
+CS-00509,2025-04-09,Hillview,Pothole,High,Open,7,,12.99389,80.27976
+CS-00510,2025-03-28,Greenfield,Pothole,Low,Open,9,,13.04598,80.22099
+CS-00511,2025-12-30,Hillview,Waste,Low,Resolved,2,2026-01-01,12.99927,80.2297
+CS-00512,2025-09-30,Lakeside,Water Leak,Medium,Resolved,1,2025-10-01,12.90243,80.228
+CS-00513,2025-11-03,Hillview,Graffiti,Low,Resolved,8,2025-11-11,13.00575,80.18436
+CS-00514,2025-10-26,Lakeside,Streetlight,Medium,Resolved,8,2025-11-03,12.93763,80.27264
+CS-00515,2025-12-17,Northside,Pothole,Low,Open,8,,13.02932,80.16751
+CS-00516,2025-02-08,Greenfield,Water Leak,Low,Resolved,2,2025-02-10,12.95758,80.23623
+CS-00517,2025-11-18,Eastwood,Waste,High,Resolved,3,2025-11-21,12.92994,80.17889
+CS-00518,2025-01-25,Eastwood,Pothole,Low,Open,6,,12.97019,80.15791
+CS-00519,2025-06-23,Hillview,Waste,High,Resolved,1,2025-06-24,12.93828,80.17435
+CS-00520,2025-08-05,Lakeside,Waste,Medium,Resolved,2,2025-08-07,12.93537,80.29779
+CS-00521,2025-05-11,Greenfield,Waste,Low,Open,3,,12.98599,80.17995
+CS-00522,2025-02-23,Eastwood,Graffiti,High,Resolved,8,2025-03-03,13.0151,80.19732
+CS-00523,2025-03-12,Riverside,Graffiti,Medium,Resolved,3,2025-03-15,13.02524,80.17348
+CS-00524,2025-10-29,Riverside,Water Leak,Low,Resolved,2,2025-10-31,12.95965,80.27504
+CS-00525,2025-04-27,Riverside,Pothole,Low,Resolved,1,2025-04-28,12.91002,80.22573
+CS-00526,2025-04-24,Riverside,Graffiti,Medium,Open,16,,12.9726,80.31042
+CS-00527,2025-12-04,Northside,Water Leak,High,Open,1,,12.96507,80.26294
+CS-00528,2025-02-22,Northside,Pothole,Medium,Resolved,0,2025-02-22,12.92955,80.24034
+CS-00529,2025-12-01,Greenfield,Water Leak,Medium,Resolved,1,2025-12-02,13.03442,80.26163
+CS-00530,2025-12-03,Riverside,Streetlight,Medium,Resolved,6,2025-12-09,13.04612,80.15687
+CS-00531,2025-08-07,Lakeside,Waste,Low,Resolved,0,2025-08-07,12.90776,80.31161
+CS-00532,2025-03-02,West End,Pothole,Medium,Resolved,1,2025-03-03,13.01936,80.31259
+CS-00533,2025-02-26,Northside,Streetlight,Low,Resolved,12,2025-03-10,12.99686,80.19694
+CS-00534,2025-04-14,Downtown,Pothole,Low,Open,7,,12.93922,80.25681
+CS-00535,2025-07-30,Downtown,Pothole,Critical,Resolved,9,2025-08-08,12.99527,80.18433
+CS-00536,2025-02-26,Lakeside,Pothole,Medium,Resolved,7,2025-03-05,12.9193,80.24307
+CS-00537,2025-06-16,Downtown,Drainage,Low,Resolved,3,2025-06-19,12.91041,80.28103
+CS-00538,2025-02-12,Eastwood,Waste,High,Open,0,,13.04902,80.30977
+CS-00539,2025-07-17,Lakeside,Waste,Medium,Resolved,2,2025-07-19,12.99546,80.20767
+CS-00540,2025-01-08,Lakeside,Waste,Low,Resolved,,2025-01-11,12.93798,80.2679
+CS-00541,2025-09-16,Downtown,Drainage,High,Resolved,5,2025-09-21,12.96751,80.27179
+CS-00542,2025-01-21,Northside,Streetlight,Medium,Open,9,,13.04251,80.1876
+CS-00543,2025-03-13,Downtown,Drainage,Low,Open,2,,12.96581,80.25694
+CS-00544,2025-03-05,Northside,Waste,Low,Resolved,5,2025-03-10,13.03507,80.26142
+CS-00545,2025-10-31,Downtown,Pothole,Medium,Resolved,8,2025-11-08,13.03032,80.27989
+CS-00546,2025-01-20,Eastwood,Streetlight,Medium,Resolved,8,2025-01-28,12.95162,80.31999
+CS-00547,2025-06-06,Lakeside,Waste,High,Resolved,1,2025-06-07,13.0044,80.15684
+CS-00548,2025-08-04,Eastwood,Graffiti,Medium,Open,12,,12.99907,80.18439
+CS-00549,2025-07-08,West End,Drainage,Medium,Open,7,,13.01568,80.17466
+CS-00550,2025-09-06,Downtown,Streetlight,Critical,Resolved,2,2025-09-08,12.95489,80.17625
+CS-00551,2025-10-21,Hillview,Drainage,Medium,Resolved,7,2025-10-28,12.90784,80.22722
+CS-00552,2025-05-24,West End,Streetlight,Medium,Resolved,0,2025-05-24,12.92566,80.29935
+CS-00553,2025-10-30,Hillview,Waste,Medium,Resolved,4,2025-11-03,12.99248,80.22628
+CS-00554,2025-04-27,Lakeside,Streetlight,Medium,Resolved,6,2025-05-03,13.01627,80.26364
+CS-00555,2025-12-26,Riverside,Pothole,Medium,Resolved,0,2025-12-26,13.01341,80.214
+CS-00556,2025-07-04,Northside,Graffiti,Medium,Open,17,,12.98755,80.20434
+CS-00557,2025-09-26,Downtown,Pothole,Low,Resolved,5,2025-10-01,12.91271,80.29182
+CS-00558,2025-11-16,Riverside,Waste,High,Resolved,1,2025-11-17,12.90259,80.26144
+CS-00559,2025-10-17,Lakeside,Streetlight,High,Resolved,5,2025-10-22,13.01732,80.20965
+CS-00560,2025-11-07,Riverside,Pothole,Medium,Open,11,,12.98241,80.30541
+CS-00561,2025-07-15,Greenfield,Pothole,Low,Open,5,,13.01741,80.23475
+CS-00562,2025-01-16,Eastwood,Water Leak,Medium,Open,1,,12.92442,80.18201
+CS-00563,2025-06-29,Downtown,Pothole,Medium,Open,16,,12.96111,80.23215
+CS-00564,2025-03-08,Downtown,Streetlight,Medium,Open,8,,13.03788,80.2647
+CS-00565,2025-11-21,West End,Waste,Low,Resolved,1,2025-11-22,12.92574,80.21241
+CS-00566,2025-03-28,West End,Waste,Medium,Resolved,,2025-03-30,12.90923,80.29344
+CS-00567,2025-03-25,Riverside,Pothole,Low,Open,10,,12.99802,80.24063
+CS-00568,2025-04-02,Downtown,Graffiti,Low,Resolved,13,2025-04-15,12.98918,80.22952
+CS-00569,2025-08-23,Greenfield,Drainage,Low,Resolved,2,2025-08-25,13.0428,80.29598
+CS-00570,2025-07-28,Downtown,Pothole,Low,Open,11,,13.03597,80.2287
+CS-00571,2025-12-13,Lakeside,Drainage,Medium,Resolved,0,2025-12-13,13.01241,80.22045
+CS-00572,2025-06-01,Downtown,Streetlight,Medium,Open,12,,12.90287,80.16763
+CS-00573,2025-04-14,Northside,Water Leak,High,Resolved,0,2025-04-14,12.97206,80.21162
+CS-00574,2025-01-18,Eastwood,Water Leak,Low,Open,0,,13.03442,80.2175
+CS-00575,2025-01-03,Eastwood,Water Leak,Medium,Resolved,2,2025-01-05,12.96505,80.18071
+CS-00576,2025-05-17,Eastwood,Graffiti,Medium,Open,11,,13.04432,80.24993
+CS-00577,2025-12-04,Riverside,Streetlight,Low,Open,4,,12.99787,80.17445
+CS-00578,2025-07-11,Lakeside,Streetlight,Low,Resolved,9,2025-07-20,12.91642,80.18803
+CS-00579,2025-11-23,Eastwood,Waste,Medium,Resolved,2,2025-11-25,12.97639,80.24539
+CS-00580,2025-02-07,Eastwood,Pothole,Low,Resolved,5,2025-02-12,13.00434,80.19573
+CS-00581,2025-02-04,Riverside,Water Leak,High,Resolved,2,2025-02-06,12.90981,80.25874
+CS-00582,2025-11-01,Northside,Pothole,Low,Open,13,,12.9517,80.26739
+CS-00583,2025-02-08,West End,Waste,High,Open,2,,13.00756,80.20122
+CS-00584,2025-01-19,Downtown,Pothole,High,Resolved,9,2025-01-28,12.92356,80.16486
+CS-00585,2025-05-28,West End,Pothole,Low,Open,3,,12.95225,80.23321
+CS-00586,2025-12-04,Northside,Water Leak,Low,Open,4,,13.00349,80.16579
+CS-00587,2025-09-09,Lakeside,Water Leak,Medium,Open,1,,13.01633,80.23759
+CS-00588,2025-02-06,Eastwood,Waste,High,Resolved,4,2025-02-10,12.97778,80.27346
+CS-00589,2025-11-02,Hillview,Pothole,High,Resolved,9,2025-11-11,13.04353,80.25546
+CS-00590,2025-11-04,Eastwood,Waste,Medium,Open,3,,13.0388,80.22621
+CS-00591,2025-10-20,Northside,Waste,High,Resolved,4,2025-10-24,12.97102,80.3108
+CS-00592,2025-11-26,Hillview,Water Leak,Critical,Resolved,0,2025-11-26,12.92404,80.1673
+CS-00593,2025-03-29,West End,Streetlight,High,Resolved,11,2025-04-09,13.01594,80.2996
+CS-00594,2025-12-24,Greenfield,Streetlight,Critical,Resolved,5,2025-12-29,12.93647,80.28602
+CS-00595,2025-04-28,,Streetlight,High,Open,4,,13.02642,80.22136
+CS-00596,2025-10-20,West End,Drainage,Critical,Resolved,8,2025-10-28,12.98807,80.17599
+CS-00597,2025-07-31,Hillview,Graffiti,Medium,Resolved,6,2025-08-06,12.95911,80.1765
+CS-00598,2025-10-12,West End,Streetlight,Low,Resolved,5,2025-10-17,12.98346,80.30671
+CS-00599,2025-08-18,Riverside,Streetlight,Medium,Open,0,,12.97992,80.18973
+CS-00600,2025-08-23,West End,Pothole,High,Open,12,,13.03871,80.2986
+CS-00601,2025-08-13,West End,Drainage,High,Resolved,5,2025-08-18,12.93215,80.23556
+CS-00602,2025-10-12,Lakeside,Waste,High,Resolved,3,2025-10-15,13.03922,80.22849
+CS-00603,2025-09-27,Riverside,Waste,Low,Resolved,2,2025-09-29,12.9047,80.25532
+CS-00604,2025-02-19,Riverside,Drainage,Low,Resolved,0,2025-02-19,13.01538,80.18656
+CS-00605,2025-10-29,Hillview,Water Leak,High,Resolved,3,2025-11-01,13.03795,80.22282
+CS-00606,2025-07-15,Eastwood,Pothole,Medium,Resolved,9,2025-07-24,12.95911,80.30954
+CS-00607,2025-04-28,Greenfield,Pothole,Medium,Resolved,0,2025-04-28,12.91096,80.1905
+CS-00608,2025-07-07,Riverside,Pothole,Medium,Open,11,,13.0207,80.30667
+CS-00609,2025-12-19,Downtown,Streetlight,Low,Resolved,9,2025-12-28,13.02643,80.31902
+CS-00610,2025-11-10,Greenfield,Pothole,High,Resolved,8,2025-11-18,12.95044,80.15882
+CS-00611,2025-11-01,Northside,Drainage,Medium,Resolved,4,2025-11-05,12.97779,80.24033
+CS-00612,2025-06-18,Downtown,Drainage,High,Resolved,4,2025-06-22,13.02142,80.17921
+CS-00613,2025-10-14,West End,Streetlight,High,Open,8,,12.92881,80.25569
+CS-00614,2025-05-21,Greenfield,Water Leak,Medium,Resolved,0,2025-05-21,12.99435,80.31822
+CS-00615,2025-09-08,Hillview,Waste,Medium,Resolved,5,2025-09-13,12.96459,80.30247
+CS-00616,2025-08-22,Downtown,Pothole,Medium,Open,7,,12.92616,80.30722
+CS-00617,2025-04-02,Northside,Water Leak,High,Resolved,3,2025-04-05,13.02472,80.18627
+CS-00618,2025-04-08,Lakeside,Pothole,Low,Resolved,5,2025-04-13,12.9487,80.24219
+CS-00619,2025-01-23,Downtown,Pothole,High,Resolved,5,2025-01-28,13.04016,80.18992
+CS-00620,2025-02-21,Downtown,Waste,High,Open,3,,12.98534,80.3029
+CS-00621,2025-06-08,Downtown,Pothole,Medium,Open,7,,12.97718,80.1825
+CS-00622,2025-06-24,Eastwood,Waste,Medium,Resolved,1,2025-06-25,12.9635,80.17617
+CS-00623,2025-03-02,Hillview,Water Leak,Medium,Open,2,,12.9601,80.15207
+CS-00624,2025-06-02,Greenfield,Graffiti,High,Open,8,,13.02269,80.18093
+CS-00625,2025-08-09,Greenfield,Streetlight,Critical,Open,3,,13.00163,80.18226
+CS-00626,2025-03-26,Downtown,Graffiti,Medium,Open,14,,13.01605,80.16317
+CS-00627,2025-05-04,Riverside,Waste,Medium,Resolved,2,2025-05-06,12.96316,80.29752
+CS-00628,2025-05-15,Eastwood,Graffiti,Low,Resolved,2,2025-05-17,12.93922,80.2826
+CS-00629,2025-07-04,Northside,Streetlight,Low,Open,9,,12.91303,80.19326
+CS-00630,2025-05-14,Downtown,Waste,Medium,Resolved,5,2025-05-19,13.0165,80.28315
+CS-00631,2025-09-26,Downtown,Drainage,Critical,Resolved,2,2025-09-28,12.96229,80.22177
+CS-00632,2025-04-30,Northside,Waste,Low,Resolved,3,2025-05-03,12.97638,80.28184
+CS-00633,2025-06-08,Eastwood,Pothole,Medium,Open,12,,12.9704,80.20491
+CS-00634,2025-05-19,Greenfield,Waste,Low,Open,4,,12.96467,80.24599
+CS-00635,2025-03-08,Northside,Waste,High,Resolved,1,2025-03-09,13.00258,80.21487
+CS-00636,2025-09-08,Eastwood,Waste,Medium,Resolved,3,2025-09-11,12.99131,80.1819
+CS-00637,2025-03-27,Greenfield,Streetlight,Low,Open,6,,13.04581,80.24956
+CS-00638,2025-04-19,Greenfield,Drainage,Medium,Open,8,,12.92084,80.27764
+CS-00639,2025-10-17,Hillview,Waste,Medium,Open,3,,12.98603,80.27803
+CS-00640,2025-12-13,Riverside,Streetlight,High,Open,16,,12.90949,80.21057
+CS-00641,2025-09-02,Hillview,Waste,Medium,Resolved,4,2025-09-06,13.02119,80.23818
+CS-00642,2025-12-01,Downtown,Graffiti,Medium,Resolved,0,2025-12-01,12.99245,80.27984
+CS-00643,2025-11-08,Riverside,Pothole,High,Open,10,,12.96426,80.15926
+CS-00644,2025-06-25,Downtown,Pothole,Low,Resolved,2,2025-06-27,13.02034,80.16222
+CS-00645,2025-10-09,Eastwood,Streetlight,High,Open,6,,12.96825,80.21396
+CS-00646,2025-04-30,Riverside,Water Leak,Medium,Resolved,3,2025-05-03,12.93417,80.18799
+CS-00647,2025-06-18,Downtown,Graffiti,High,Resolved,3,2025-06-21,12.97088,80.21369
+CS-00648,2025-07-15,Greenfield,Streetlight,High,Resolved,6,2025-07-21,12.91062,80.16594
+CS-00649,2025-12-17,Downtown,Graffiti,Low,Open,18,,13.03468,80.25064
+CS-00650,2025-11-06,Downtown,Waste,Medium,Resolved,1,2025-11-07,13.00964,80.2642
+CS-00651,2025-06-28,Northside,Pothole,Medium,Resolved,0,2025-06-28,13.01405,80.28461
+CS-00652,2025-08-27,Riverside,Pothole,High,Resolved,6,2025-09-02,13.03117,80.26059
+CS-00653,2025-03-15,Downtown,Pothole,Critical,Open,10,,13.01874,80.21738
+CS-00654,2025-10-21,Riverside,Waste,Low,Resolved,3,2025-10-24,12.96478,80.30894
+CS-00655,2025-07-21,Downtown,Streetlight,Medium,Resolved,12,2025-08-02,12.9178,80.27348
+CS-00656,2025-07-14,Greenfield,Waste,Medium,Resolved,1,2025-07-15,12.956,80.23971
+CS-00657,2025-10-07,Lakeside,Streetlight,Critical,Open,5,,13.04011,80.18516
+CS-00658,2025-08-20,Eastwood,Streetlight,Medium,Resolved,6,2025-08-26,13.04236,80.26033
+CS-00659,2025-01-27,West End,Water Leak,Medium,Resolved,1,2025-01-28,13.01518,80.25059
+CS-00660,2025-04-16,Hillview,Water Leak,Low,Open,3,,12.93066,80.26617
+CS-00661,2025-03-06,Lakeside,Waste,Medium,Resolved,0,2025-03-06,12.92917,80.28279
+CS-00662,2025-09-26,West End,Waste,Medium,Resolved,3,2025-09-29,13.03197,80.30556
+CS-00663,2025-01-13,Hillview,Streetlight,Medium,Resolved,6,2025-01-19,12.92129,80.31134
+CS-00664,2025-03-15,Lakeside,Streetlight,Low,Open,8,,12.98762,80.25713
+CS-00665,2025-08-07,Greenfield,Waste,Medium,Resolved,4,2025-08-11,12.95674,80.31421
+CS-00666,2025-09-11,Eastwood,Waste,Low,Resolved,4,2025-09-15,12.9453,80.30494
+CS-00667,2025-07-03,Northside,Water Leak,Low,Resolved,1,2025-07-04,13.00161,80.15044
+CS-00668,2025-11-11,Northside,Water Leak,Medium,Resolved,3,2025-11-14,13.04394,80.25839
+CS-00669,2025-12-02,Eastwood,Pothole,Critical,Open,11,,13.01665,80.18034
+CS-00670,2025-02-18,Eastwood,Waste,Low,Resolved,4,2025-02-22,12.97292,80.20018
+CS-00671,2025-12-14,Riverside,Drainage,Medium,Resolved,4,2025-12-18,12.96611,80.20058
+CS-00672,2025-08-13,Eastwood,Pothole,Low,Resolved,6,2025-08-19,13.03615,80.23213
+CS-00673,2025-08-21,Eastwood,Drainage,High,Resolved,2,2025-08-23,12.98672,80.15185
+CS-00674,2025-02-04,Hillview,Pothole,Low,Open,17,,12.9745,80.19009
+CS-00675,2025-08-15,,Streetlight,Medium,Resolved,3,2025-08-18,13.00243,80.15495
+CS-00676,2025-09-22,Downtown,Waste,Medium,Resolved,4,2025-09-26,12.93557,80.26059
+CS-00677,2025-07-31,Greenfield,Pothole,Medium,Open,6,,12.90956,80.30118
+CS-00678,2025-01-31,Hillview,Drainage,Medium,Resolved,1,2025-02-01,13.02827,80.31962
+CS-00679,2025-07-10,Lakeside,Streetlight,High,Resolved,10,2025-07-20,12.99109,80.22625
+CS-00680,2025-12-08,Hillview,Drainage,Low,Resolved,6,2025-12-14,12.92473,80.19422
+CS-00681,2025-09-22,Hillview,Waste,High,Resolved,3,2025-09-25,12.94471,80.29503
+CS-00682,2025-02-20,Downtown,Drainage,Low,Resolved,4,2025-02-24,13.04849,80.16924
+CS-00683,2025-12-17,Riverside,Drainage,Low,Resolved,2,2025-12-19,12.99516,80.31562
+CS-00684,2025-12-16,Downtown,Streetlight,High,Resolved,2,2025-12-18,12.99542,80.27152
+CS-00685,2025-03-03,West End,Pothole,Medium,Resolved,7,2025-03-10,12.91082,80.23567
+CS-00686,2025-10-20,Lakeside,Water Leak,Medium,Resolved,1,2025-10-21,13.04535,80.16643
+CS-00687,2025-05-29,Riverside,Streetlight,Medium,Resolved,11,2025-06-09,13.03392,80.15309
+CS-00688,2025-08-05,Eastwood,Drainage,Critical,Resolved,4,2025-08-09,12.98217,80.24257
+CS-00689,2025-06-12,Downtown,Waste,Medium,Open,5,,12.94641,80.22035
+CS-00690,2025-10-13,Downtown,Waste,Medium,Open,2,,13.00471,80.29325
+CS-00691,2025-12-30,Downtown,Pothole,Critical,Resolved,0,2025-12-30,13.02501,80.25919
+CS-00692,2025-10-18,Northside,Water Leak,Medium,Resolved,3,2025-10-21,13.01792,80.22342
+CS-00693,2025-12-06,Lakeside,Drainage,High,Open,8,,13.04656,80.18842
+CS-00694,2025-12-12,,Pothole,Low,Open,8,,12.99553,80.23167
+CS-00695,2025-02-02,Hillview,Water Leak,Low,Open,2,,12.94818,80.17771
+CS-00696,2025-04-03,West End,Drainage,High,Resolved,8,2025-04-11,12.97469,80.26339
+CS-00697,2025-09-21,Downtown,Pothole,Low,Open,10,,13.02245,80.25297
+CS-00698,2025-08-04,Downtown,Pothole,High,Resolved,7,2025-08-11,12.9398,80.28771
+CS-00699,2025-01-19,Hillview,Water Leak,Low,Open,3,,12.93471,80.22642
+CS-00700,2025-02-04,Downtown,Water Leak,Medium,Open,3,,13.00873,80.19737
+CS-00701,2025-07-09,Lakeside,Pothole,Medium,Open,6,,12.96666,80.29219
+CS-00702,2025-08-13,Northside,Graffiti,Low,Open,6,,13.02249,80.26747
+CS-00703,2025-03-03,West End,Streetlight,High,Resolved,4,2025-03-07,12.92155,80.27014
+CS-00704,2025-03-04,Hillview,Drainage,Low,Resolved,7,2025-03-11,12.95035,80.23977
+CS-00705,2025-02-17,Downtown,Drainage,Low,Resolved,5,2025-02-22,12.94021,80.29892
+CS-00706,2025-07-26,Downtown,Graffiti,High,Open,10,,13.00468,80.18872
+CS-00707,2025-01-03,Lakeside,Streetlight,High,Open,8,,13.0139,80.21829
+CS-00708,2025-07-28,Downtown,Waste,Low,Resolved,1,2025-07-29,12.9684,80.28536
+CS-00709,2025-06-23,Riverside,Streetlight,Medium,Open,5,,12.9717,80.1726
+CS-00710,2025-06-20,Riverside,Pothole,Low,Resolved,6,2025-06-26,12.9198,80.28738
+CS-00711,2025-09-05,Downtown,Water Leak,Medium,Resolved,1,2025-09-06,13.00527,80.20994
+CS-00712,2025-07-10,Greenfield,Pothole,High,Resolved,5,2025-07-15,13.04885,80.17134
+CS-00713,2025-09-23,Greenfield,Streetlight,Medium,Resolved,3,2025-09-26,13.01669,80.16346
+CS-00714,2025-10-06,Riverside,Pothole,High,Open,6,,12.93347,80.29331
+CS-00715,2025-12-02,Hillview,Waste,High,Resolved,3,2025-12-05,12.99347,80.28236
+CS-00716,2025-10-19,Downtown,Waste,Medium,Resolved,4,2025-10-23,12.94424,80.19897
+CS-00717,2025-07-08,Northside,Water Leak,Medium,Resolved,3,2025-07-11,12.90453,80.16978
+CS-00718,2025-06-29,Eastwood,Graffiti,Medium,Open,14,,12.92697,80.19203
+CS-00719,2025-03-28,Lakeside,Pothole,Medium,Open,,,12.91539,80.18621
+CS-00720,2025-08-07,Northside,Drainage,Medium,Open,6,,12.92939,80.27462
+CS-00721,2025-02-20,Downtown,Drainage,Medium,Resolved,6,2025-02-26,13.01934,80.18665
+CS-00722,2025-12-06,Eastwood,Waste,Medium,Resolved,0,2025-12-06,12.94392,80.18674
+CS-00723,2025-11-05,Hillview,Water Leak,Medium,Resolved,2,2025-11-07,13.01356,80.15549
+CS-00724,2025-02-13,Northside,Waste,Medium,Resolved,4,2025-02-17,13.04233,80.25147
+CS-00725,2025-10-14,Riverside,Pothole,Low,Resolved,8,2025-10-22,12.98614,80.26713
+CS-00726,2025-02-12,Greenfield,Streetlight,Medium,Open,7,,12.97281,80.26109
+CS-00727,2025-09-21,Riverside,Pothole,Low,Resolved,6,2025-09-27,13.01252,80.24666
+CS-00728,2025-02-02,Downtown,Drainage,Low,Resolved,9,2025-02-11,12.91456,80.31423
+CS-00729,2025-06-28,Downtown,Drainage,Low,Resolved,1,2025-06-29,12.96423,80.23037
+CS-00730,2025-08-29,Riverside,Graffiti,Low,Resolved,8,2025-09-06,12.97482,80.29622
+CS-00731,2025-09-24,Eastwood,Streetlight,Low,Resolved,8,2025-10-02,13.02466,80.25982
+CS-00732,2025-06-02,Hillview,Streetlight,Medium,Resolved,5,2025-06-07,13.02213,80.16431
+CS-00733,2025-12-03,West End,Drainage,High,Resolved,0,2025-12-03,13.02724,80.28772
+CS-00734,2025-10-10,West End,Waste,Medium,Resolved,1,2025-10-11,13.00468,80.24935
+CS-00735,2025-03-18,Lakeside,Pothole,Medium,Open,5,,12.97958,80.2611
+CS-00736,2025-09-02,Riverside,Streetlight,Medium,Open,5,,13.02418,80.18064
+CS-00737,2025-09-24,Riverside,Waste,Medium,Resolved,2,2025-09-26,13.03099,80.22437
+CS-00738,2025-05-02,Lakeside,Waste,High,Resolved,2,2025-05-04,12.97207,80.2997
+CS-00739,2025-09-27,Downtown,Pothole,High,Resolved,13,2025-10-10,13.04785,80.18662
+CS-00740,2025-11-24,Greenfield,Streetlight,Low,Resolved,1,2025-11-25,13.03122,80.15002
+CS-00741,2025-10-26,Greenfield,Waste,Medium,Resolved,5,2025-10-31,12.97657,80.19378
+CS-00742,2025-10-06,Northside,Pothole,Low,Open,7,,12.91039,80.23288
+CS-00743,2025-08-20,Eastwood,Pothole,Low,Resolved,0,2025-08-20,12.93367,80.28962
+CS-00744,2025-04-09,Downtown,Waste,Medium,Open,2,,13.01646,80.25936
+CS-00745,2025-10-18,Downtown,Drainage,Medium,Resolved,4,2025-10-22,12.91667,80.30624
+CS-00746,2025-05-13,Eastwood,Waste,Medium,Resolved,3,2025-05-16,12.97047,80.22745
+CS-00747,2025-07-14,Downtown,Water Leak,High,Resolved,2,2025-07-16,12.99073,80.21644
+CS-00748,2025-04-25,Greenfield,Graffiti,Low,Resolved,16,2025-05-11,13.03175,80.18934
+CS-00749,2025-04-25,Lakeside,Waste,High,Resolved,2,2025-04-27,13.02707,80.18707
+CS-00750,2025-02-27,Hillview,Graffiti,High,Resolved,16,2025-03-15,13.01464,80.27514
+CS-00751,2025-12-17,Downtown,Water Leak,Medium,Resolved,2,2025-12-19,12.96115,80.16366
+CS-00752,2025-02-23,Downtown,Streetlight,Medium,Resolved,1,2025-02-24,12.92134,80.19126
+CS-00753,2025-02-01,Downtown,Pothole,Medium,Resolved,10,2025-02-11,13.00045,80.3006
+CS-00754,2025-12-08,Northside,Pothole,Medium,Resolved,3,2025-12-11,12.92719,80.24808
+CS-00755,2025-07-22,Lakeside,Drainage,Medium,Open,9,,12.9842,80.15792
+CS-00756,2025-06-09,Riverside,Graffiti,Medium,Open,9,,13.0471,80.26972
+CS-00757,2025-09-27,Downtown,Drainage,High,Resolved,4,2025-10-01,12.98255,80.23614
+CS-00758,2025-05-20,Hillview,Drainage,Medium,Resolved,11,2025-05-31,12.99683,80.29527
+CS-00759,2025-02-16,Riverside,Pothole,Medium,Resolved,7,2025-02-23,13.00164,80.26601
+CS-00760,2025-09-24,Northside,Graffiti,High,Resolved,7,2025-10-01,13.02456,80.15076
+CS-00761,2025-03-06,Downtown,Streetlight,Low,Resolved,4,2025-03-10,12.96525,80.18498
+CS-00762,2025-07-21,West End,Graffiti,Medium,Resolved,10,2025-07-31,12.97463,80.19385
+CS-00763,2025-12-13,Greenfield,Pothole,High,Resolved,8,2025-12-21,12.9264,80.26938
+CS-00764,2025-12-08,Downtown,Waste,Medium,Open,3,,12.9922,80.23658
+CS-00765,2025-05-12,Lakeside,Graffiti,Medium,Open,4,,12.94436,80.27707
+CS-00766,2025-10-12,Hillview,Graffiti,Medium,Resolved,5,2025-10-17,12.97614,80.23719
+CS-00767,2025-08-12,Hillview,Water Leak,Low,Resolved,0,2025-08-12,13.01498,80.20566
+CS-00768,2025-06-24,Downtown,Waste,Medium,Resolved,1,2025-06-25,12.90264,80.16762
+CS-00769,2025-02-21,Northside,Waste,Low,Resolved,5,2025-02-26,12.98459,80.18445
+CS-00770,2025-05-18,Hillview,Drainage,Low,Resolved,7,2025-05-25,12.92602,80.21813
+CS-00771,2025-08-26,Downtown,Waste,High,Resolved,7,2025-09-02,12.94191,80.24375
+CS-00772,2025-12-27,West End,Waste,Medium,Resolved,1,2025-12-28,12.90521,80.30957
+CS-00773,2025-01-02,Greenfield,Streetlight,Low,Resolved,8,2025-01-10,12.92542,80.19075
+CS-00774,2025-09-19,Northside,Waste,Critical,Resolved,2,2025-09-21,13.04799,80.26323
+CS-00775,2025-11-05,Greenfield,Streetlight,Critical,Resolved,0,2025-11-05,13.04978,80.17593
+CS-00776,2025-12-14,Lakeside,Waste,Medium,Resolved,2,2025-12-16,13.00798,80.27134
+CS-00777,2025-06-04,Greenfield,Graffiti,Low,Resolved,19,2025-06-23,12.99178,80.15193
+CS-00778,2025-02-13,Riverside,Drainage,Medium,Resolved,1,2025-02-14,13.01655,80.26151
+CS-00779,2025-04-09,Hillview,Drainage,Low,Resolved,0,2025-04-09,13.03448,80.17775
+CS-00780,2025-11-07,Eastwood,Streetlight,Medium,Open,10,,12.9779,80.18066
+CS-00781,2025-11-17,Greenfield,Waste,Low,Open,3,,12.90529,80.24501
+CS-00782,2025-08-21,Hillview,Water Leak,Medium,Resolved,1,2025-08-22,13.00641,80.21382
+CS-00783,2025-02-14,Greenfield,Graffiti,Medium,Resolved,7,2025-02-21,13.04769,80.23012
+CS-00784,2025-02-14,Downtown,Streetlight,Medium,Resolved,3,2025-02-17,12.93871,80.20251
+CS-00785,2025-06-24,Northside,Water Leak,Medium,Open,3,,12.96952,80.31209
+CS-00786,2025-08-03,Downtown,Water Leak,Medium,Resolved,1,2025-08-04,12.95419,80.19941
+CS-00787,2025-01-12,Eastwood,Water Leak,High,Open,3,,12.95857,80.24215
+CS-00788,2025-09-08,Eastwood,Water Leak,Medium,Resolved,2,2025-09-10,13.00821,80.29524
+CS-00789,2025-07-18,West End,Pothole,Critical,Resolved,2,2025-07-20,12.95676,80.26291
+CS-00790,2025-01-05,Riverside,Streetlight,Medium,Resolved,0,2025-01-05,13.04116,80.20487
+CS-00791,2025-02-04,Greenfield,Streetlight,Medium,Open,9,,13.01845,80.24391
+CS-00792,2025-06-15,Lakeside,Pothole,Low,Open,10,,12.90415,80.16411
+CS-00793,2025-09-21,Downtown,Drainage,Critical,Resolved,4,2025-09-25,13.02278,80.24277
+CS-00794,2025-10-29,Greenfield,Water Leak,Critical,Resolved,3,2025-11-01,13.01593,80.22334
+CS-00795,2025-06-07,West End,Pothole,High,Resolved,1,2025-06-08,12.97747,80.27885
+CS-00796,2025-04-18,Eastwood,Graffiti,High,Resolved,19,2025-05-07,12.97452,80.29414
+CS-00797,2025-12-20,Downtown,Water Leak,Critical,Resolved,0,2025-12-20,13.02533,80.18393
+CS-00798,2025-06-17,Greenfield,Graffiti,Medium,Resolved,5,2025-06-22,12.96372,80.16386
+CS-00799,2025-04-26,Lakeside,Waste,High,Resolved,2,2025-04-28,12.92392,80.21639
+CS-00800,2025-06-11,Greenfield,Drainage,Medium,Resolved,4,2025-06-15,12.94693,80.24081
+CS-00801,2025-01-05,Lakeside,Waste,High,Resolved,2,2025-01-07,12.93978,80.21406
+CS-00802,2025-04-21,Lakeside,Streetlight,Medium,Open,3,,13.00216,80.25686
+CS-00803,2025-07-08,Riverside,Pothole,Medium,Open,10,,12.92683,80.23596
+CS-00804,2025-12-02,West End,Water Leak,Critical,Resolved,3,2025-12-05,12.99672,80.30923
+CS-00805,2025-09-27,Eastwood,Water Leak,Medium,Resolved,1,2025-09-28,12.9699,80.2196
+CS-00806,2025-10-13,Lakeside,Streetlight,High,Resolved,4,2025-10-17,13.02595,80.16402
+CS-00807,2025-07-18,Northside,Streetlight,Low,Resolved,5,2025-07-23,12.97275,80.20133
+CS-00808,2025-02-10,Riverside,Graffiti,Medium,Resolved,12,2025-02-22,13.03947,80.253
+CS-00809,2025-05-23,Hillview,Water Leak,Medium,Resolved,1,2025-05-24,13.03507,80.19352
+CS-00810,2025-12-30,Downtown,Waste,High,Resolved,1,2025-12-31,12.92779,80.19573
+CS-00811,2025-01-17,Greenfield,Drainage,Medium,Open,9,,13.00292,80.20773
+CS-00812,2025-11-17,Riverside,Water Leak,Medium,Resolved,0,2025-11-17,12.93219,80.27684
+CS-00813,2025-09-07,Lakeside,Drainage,Medium,Resolved,1,2025-09-08,13.0235,80.30982
+CS-00814,2025-04-14,Hillview,Drainage,High,Resolved,0,2025-04-14,12.99536,80.20956
+CS-00815,2025-10-11,Downtown,Drainage,Medium,Open,3,,12.94412,80.18323
+CS-00816,2025-11-02,Greenfield,Graffiti,Medium,Resolved,10,2025-11-12,12.93737,80.22151
+CS-00817,2025-01-16,Riverside,Streetlight,Medium,Open,7,,12.96444,80.20981
+CS-00818,2025-02-08,West End,Pothole,Medium,Resolved,5,2025-02-13,13.02011,80.3183
+CS-00819,2025-08-31,West End,Streetlight,Low,Open,8,,13.01942,80.22886
+CS-00820,2025-12-31,Hillview,Graffiti,High,Resolved,16,2026-01-16,12.90501,80.26548
+CS-00821,2025-01-09,Northside,Streetlight,Critical,Resolved,4,2025-01-13,12.94534,80.30534
+CS-00822,2025-08-31,Downtown,Drainage,Medium,Resolved,5,2025-09-05,12.96343,80.25694
+CS-00823,2025-02-19,Greenfield,Pothole,Low,Open,8,,12.98784,80.19239
+CS-00824,2025-08-26,Eastwood,Waste,Low,Resolved,3,2025-08-29,12.92243,80.25326
+CS-00825,2025-08-16,Eastwood,Streetlight,Medium,Resolved,2,2025-08-18,12.95029,80.21832
+CS-00826,2025-02-03,Northside,Waste,High,Resolved,3,2025-02-06,13.03284,80.2218
+CS-00827,2025-09-06,Riverside,Pothole,High,Resolved,0,2025-09-06,12.97148,80.31649
+CS-00828,2025-11-24,Hillview,Pothole,Medium,Resolved,6,2025-11-30,13.01162,80.19736
+CS-00829,2025-11-12,Northside,Graffiti,Medium,Open,3,,12.97272,80.22972
+CS-00830,2025-01-11,Riverside,Streetlight,Low,Open,7,,12.96975,80.17718
+CS-00831,2025-03-31,Lakeside,Pothole,Critical,Resolved,7,2025-04-07,12.99329,80.18035
+CS-00832,2025-03-29,Northside,Pothole,Medium,Open,11,,12.9389,80.25259
+CS-00833,2025-06-15,Greenfield,Streetlight,Low,Resolved,8,2025-06-23,12.93747,80.27767
+CS-00834,2025-02-22,Downtown,Pothole,Critical,Resolved,0,2025-02-22,13.0484,80.2582
+CS-00835,2025-11-08,Hillview,Water Leak,Medium,Open,4,,13.03035,80.20598
+CS-00836,2025-10-11,Greenfield,Graffiti,Medium,Open,7,,13.01066,80.16014
+CS-00837,2025-10-23,Hillview,Waste,Low,Open,5,,12.92057,80.22994
+CS-00838,2025-03-14,Downtown,Streetlight,Low,Open,5,,12.90453,80.23573
+CS-00839,2025-01-06,Eastwood,Pothole,High,Resolved,8,2025-01-14,12.92631,80.28101
+CS-00840,2025-11-29,Greenfield,Waste,High,Open,2,,13.04066,80.25885
+CS-00841,2025-04-16,Downtown,Drainage,Low,Resolved,1,2025-04-17,13.02244,80.29811
+CS-00842,2025-08-28,Downtown,Streetlight,Medium,Resolved,9,2025-09-06,12.97846,80.28311
+CS-00843,2025-11-28,Northside,Drainage,Medium,Resolved,1,2025-11-29,13.04532,80.2122
+CS-00844,2025-01-14,Lakeside,Waste,Medium,Open,2,,12.92199,80.25748
+CS-00845,2025-01-02,Greenfield,Waste,Medium,Open,0,,12.98387,80.27704
+CS-00846,2025-01-02,West End,Streetlight,Medium,Open,4,,12.92748,80.31267
+CS-00847,2025-02-27,Greenfield,Streetlight,Low,Open,5,,12.94596,80.2218
+CS-00848,2025-01-19,Eastwood,Drainage,Medium,Resolved,7,2025-01-26,13.04102,80.26021
+CS-00849,2025-10-27,Eastwood,Pothole,Critical,Resolved,1,2025-10-28,13.03024,80.21675
+CS-00850,2025-08-10,Riverside,Drainage,High,Resolved,2,2025-08-12,12.91527,80.27543
+CS-00851,2025-12-24,West End,Drainage,Medium,Resolved,1,2025-12-25,12.93743,80.30504
+CS-00852,2025-10-20,Downtown,Streetlight,Low,Open,2,,12.98918,80.30627
+CS-00853,2025-12-18,Hillview,Waste,Critical,Resolved,3,2025-12-21,12.9092,80.1767
+CS-00854,2025-03-29,Hillview,Streetlight,High,Resolved,2,2025-03-31,12.98251,80.1847
+CS-00855,2025-04-16,Riverside,Waste,High,Open,6,,12.98767,80.27834
+CS-00856,2025-11-07,Eastwood,Graffiti,Low,Open,13,,12.94365,80.25727
+CS-00857,2025-03-31,Northside,Streetlight,Medium,Resolved,3,2025-04-03,12.94397,80.30387
+CS-00858,2025-01-21,Lakeside,Drainage,High,Resolved,4,2025-01-25,12.93436,80.20335
+CS-00859,2025-09-02,Lakeside,Water Leak,Medium,Open,0,,13.04035,80.29416
+CS-00860,2025-10-20,Lakeside,Streetlight,Medium,Resolved,5,2025-10-25,12.95833,80.26624
+CS-00861,2025-12-20,Riverside,Water Leak,Low,Open,1,,12.98779,80.18323
+CS-00862,2025-12-05,Downtown,Streetlight,Medium,Resolved,1,2025-12-06,12.94524,80.1715
+CS-00863,2025-02-13,Downtown,Drainage,Low,Resolved,5,2025-02-18,13.0054,80.26946
+CS-00864,2025-10-09,Northside,Pothole,High,Resolved,4,2025-10-13,12.91522,80.17694
+CS-00865,2025-11-05,Northside,Drainage,High,Resolved,4,2025-11-09,12.91075,80.28504
+CS-00866,2025-09-12,Northside,Graffiti,Low,Resolved,6,2025-09-18,13.01164,80.24471
+CS-00867,2025-10-27,Lakeside,Drainage,Low,Resolved,8,2025-11-04,13.009,80.23107
+CS-00868,2025-11-02,Northside,Streetlight,Medium,Open,10,,12.93975,80.19684
+CS-00869,2025-06-12,Northside,Graffiti,Medium,Open,20,,12.95326,80.31725
+CS-00870,2025-01-15,Hillview,Waste,Medium,Open,2,,13.04359,80.27277
+CS-00871,2025-06-16,West End,Graffiti,Medium,Resolved,13,2025-06-29,12.91565,80.28227
+CS-00872,2025-03-15,Greenfield,Pothole,Low,Resolved,0,2025-03-15,12.92747,80.28068
+CS-00873,2025-02-11,West End,Waste,Low,Resolved,3,2025-02-14,12.96451,80.24928
+CS-00874,2025-02-15,Hillview,Waste,High,Resolved,5,2025-02-20,12.94231,80.30975
+CS-00875,2025-09-12,West End,Waste,High,Resolved,4,2025-09-16,12.99735,80.24925
+CS-00876,2025-07-04,Eastwood,Waste,High,Resolved,1,2025-07-05,13.00359,80.23841
+CS-00877,2025-07-17,Greenfield,Graffiti,High,Resolved,0,2025-07-17,12.97896,80.19653
+CS-00878,2025-09-29,Riverside,Waste,High,Resolved,6,2025-10-05,12.99168,80.1979
+CS-00879,2025-07-20,Riverside,Water Leak,Critical,Open,1,,12.96501,80.27527
+CS-00880,2025-08-18,Eastwood,Pothole,Medium,Resolved,3,2025-08-21,13.01406,80.20691
+CS-00881,2025-02-01,Downtown,Graffiti,High,Open,14,,12.90631,80.27388
+CS-00882,2025-11-07,Greenfield,Graffiti,High,Resolved,7,2025-11-14,12.94693,80.31196
+CS-00883,2025-06-13,Downtown,Waste,Low,Resolved,3,2025-06-16,13.00266,80.22468
+CS-00884,2025-02-26,Downtown,Water Leak,High,Resolved,1,2025-02-27,12.94945,80.16655
+CS-00885,2025-10-24,Downtown,Drainage,Low,Resolved,6,2025-10-30,12.91178,80.26331
+CS-00886,2025-09-26,Hillview,Graffiti,Critical,Open,6,,12.95175,80.15162
+CS-00887,2025-01-20,Riverside,Waste,Medium,Resolved,4,2025-01-24,13.00672,80.28379
+CS-00888,2025-03-12,West End,Streetlight,Low,Open,4,,12.9183,80.23936
+CS-00889,2025-01-06,Hillview,Graffiti,Medium,Resolved,6,2025-01-12,13.00869,80.23325
+CS-00890,2025-04-09,Northside,Waste,Medium,Resolved,3,2025-04-12,13.01632,80.24681
+CS-00891,2025-02-06,Greenfield,Graffiti,Medium,Resolved,12,2025-02-18,12.9953,80.23779
+CS-00892,2025-09-17,Downtown,Waste,Low,Resolved,3,2025-09-20,12.93664,80.20504
+CS-00893,2025-07-10,Downtown,Graffiti,High,Open,14,,13.02079,80.19786
+CS-00894,2025-12-24,West End,Pothole,Critical,Open,13,,12.93217,80.2206
+CS-00895,2025-10-01,Lakeside,Pothole,Medium,Open,10,,13.03587,80.30213
+CS-00896,2025-08-12,Downtown,Drainage,Medium,Resolved,5,2025-08-17,13.006,80.17301
+CS-00897,2025-07-05,Eastwood,Drainage,Medium,Resolved,1,2025-07-06,12.90821,80.20521
+CS-00898,2025-01-20,Downtown,Drainage,Low,Resolved,8,2025-01-28,13.01989,80.18269
+CS-00899,2025-01-26,Eastwood,Drainage,Medium,Open,8,,12.97597,80.22261
+CS-00900,2025-08-13,West End,Waste,Low,Open,2,,12.9679,80.17269
+CS-00901,2025-01-02,West End,Waste,Medium,Open,4,,12.96308,80.27934
+CS-00902,2025-01-16,West End,Pothole,Medium,Resolved,10,2025-01-26,12.99099,80.16759
+CS-00903,2025-03-21,Northside,Streetlight,Medium,Open,12,,13.00869,80.26309
+CS-00904,2025-11-19,West End,Waste,Medium,Resolved,7,2025-11-26,13.0344,80.19551
+CS-00905,2025-06-17,West End,Drainage,Medium,Resolved,5,2025-06-22,12.94094,80.23027
+CS-00906,2025-09-16,West End,Pothole,High,Open,10,,12.99462,80.184
+CS-00907,2025-05-31,Northside,Pothole,High,Resolved,9,2025-06-09,13.00295,80.27414
+CS-00908,2025-03-05,Riverside,Waste,Critical,Open,2,,13.00122,80.31121
+CS-00909,2025-05-16,Riverside,Pothole,High,Open,12,,12.97395,80.1877
+CS-00910,2025-02-03,Northside,Waste,Medium,Resolved,4,2025-02-07,12.95865,80.31204
+CS-00911,2025-10-09,Downtown,Water Leak,Medium,Resolved,1,2025-10-10,13.01436,80.2053
+CS-00912,2025-03-08,Riverside,Waste,High,Open,5,,12.945,80.24483
+CS-00913,2025-05-18,Greenfield,Water Leak,High,Resolved,2,2025-05-20,12.93121,80.26927
+CS-00914,2025-12-24,Downtown,Drainage,Low,Open,3,,12.98187,80.18388
+CS-00915,2025-08-05,Hillview,Streetlight,Medium,Resolved,5,2025-08-10,12.94014,80.22561
+CS-00916,2025-06-17,Eastwood,Water Leak,Medium,Resolved,2,2025-06-19,12.90498,80.16153
+CS-00917,2025-07-18,Greenfield,Waste,Low,Resolved,5,2025-07-23,12.90774,80.2685
+CS-00918,2025-10-14,Eastwood,Pothole,High,Resolved,7,2025-10-21,13.00425,80.22082
+CS-00919,2025-04-03,Eastwood,Waste,Medium,Resolved,0,2025-04-03,13.04597,80.30158
+CS-00920,2025-08-21,West End,Drainage,Low,Open,4,,12.9682,80.19658
+CS-00921,2025-11-15,Lakeside,Water Leak,Critical,Resolved,2,2025-11-17,12.92206,80.30701
+CS-00922,2025-07-28,Eastwood,Waste,Low,Open,1,,13.02271,80.17398
+CS-00923,2025-06-12,Eastwood,Streetlight,Medium,Resolved,6,2025-06-18,12.93922,80.25318
+CS-00924,2025-02-22,West End,Graffiti,Low,Resolved,11,2025-03-05,13.04934,80.20233
+CS-00925,2025-04-01,Greenfield,Water Leak,High,Resolved,0,2025-04-01,12.98449,80.1809
+CS-00926,2025-12-12,Northside,Streetlight,Medium,Resolved,0,2025-12-12,12.93489,80.16597
+CS-00927,2025-07-17,Eastwood,Drainage,High,Resolved,6,2025-07-23,12.9744,80.26146
+CS-00928,2025-04-20,Eastwood,Water Leak,Medium,Resolved,1,2025-04-21,12.95031,80.18964
+CS-00929,2025-06-02,Lakeside,Water Leak,Low,Resolved,2,2025-06-04,13.01692,80.24738
+CS-00930,2025-07-30,Eastwood,Pothole,Medium,Resolved,6,2025-08-05,12.91587,80.3165
+CS-00931,2025-07-16,Eastwood,Pothole,Medium,Resolved,5,2025-07-21,13.02855,80.20371
+CS-00932,2025-09-13,Lakeside,Drainage,Critical,Resolved,1,2025-09-14,13.0151,80.15594
+CS-00933,2025-04-04,Riverside,Streetlight,Low,Open,8,,13.0292,80.17428
+CS-00934,2025-08-25,Downtown,Waste,Critical,Resolved,5,2025-08-30,13.03425,80.17028
+CS-00935,2025-06-11,Downtown,Streetlight,Critical,Open,7,,12.93447,80.22876
+CS-00936,2025-12-10,Northside,Pothole,Medium,Resolved,13,2025-12-23,12.97815,80.27659
+CS-00937,2025-02-27,Northside,Graffiti,Medium,Open,14,,13.02749,80.2004
+CS-00938,2025-02-24,Riverside,Pothole,High,Resolved,8,2025-03-04,12.95661,80.17479
+CS-00939,2025-06-18,Greenfield,Graffiti,Low,Resolved,11,2025-06-29,12.90906,80.25893
+CS-00940,2025-07-05,Greenfield,Streetlight,Medium,Open,6,,12.94375,80.2012
+CS-00941,2025-09-10,Northside,Waste,Medium,Resolved,3,2025-09-13,12.93629,80.24778
+CS-00942,2025-05-28,Eastwood,Pothole,Medium,Open,7,,13.03051,80.30874
+CS-00943,2025-11-30,Downtown,Graffiti,Low,Resolved,7,2025-12-07,12.96958,80.19953
+CS-00944,2025-06-23,Lakeside,Pothole,Medium,Open,9,,13.00253,80.23712
+CS-00945,2025-02-17,Downtown,Pothole,High,Open,8,,13.04432,80.28716
+CS-00946,2025-02-13,West End,Graffiti,Medium,Resolved,7,2025-02-20,12.94488,80.26759
+CS-00947,2025-12-22,Downtown,Waste,High,Open,3,,13.01418,80.27775
+CS-00948,2025-02-18,West End,Waste,Low,Resolved,1,2025-02-19,12.90341,80.28134
+CS-00949,2025-12-12,Riverside,Waste,High,Resolved,1,2025-12-13,12.91562,80.24179
+CS-00950,2025-04-12,Greenfield,Drainage,High,Resolved,,2025-04-15,12.92428,80.24113
+CS-00951,2025-02-04,Downtown,Waste,Medium,Open,2,,12.94686,80.27221
+CS-00952,2025-04-22,Lakeside,Pothole,Critical,Open,11,,12.96045,80.2686
+CS-00953,2025-08-13,Eastwood,Waste,Medium,Resolved,3,2025-08-16,12.97155,80.26391
+CS-00954,2025-06-06,Greenfield,Pothole,Low,Resolved,13,2025-06-19,12.9368,80.21496
+CS-00955,2025-10-14,Hillview,Waste,Medium,Open,3,,12.90993,80.29085
+CS-00956,2025-08-12,Lakeside,Pothole,Low,Open,8,,13.00163,80.19015
+CS-00957,2025-05-27,Downtown,Pothole,Low,Resolved,1,2025-05-28,12.90355,80.17647
+CS-00958,2025-08-20,Downtown,Waste,High,Resolved,2,2025-08-22,13.02142,80.20868
+CS-00959,2025-12-21,Downtown,Drainage,Critical,Resolved,5,2025-12-26,13.03937,80.19315
+CS-00960,2025-05-31,Downtown,Pothole,Medium,Resolved,10,2025-06-10,13.00656,80.26274
+CS-00961,2025-02-26,West End,Pothole,Medium,Resolved,8,2025-03-06,12.98939,80.18927
+CS-00962,2025-05-30,Lakeside,Drainage,Medium,Open,2,,12.99855,80.2616
+CS-00963,2025-11-03,Lakeside,Drainage,High,Open,7,,12.99783,80.23725
+CS-00964,2025-03-21,Eastwood,Water Leak,Medium,Resolved,2,2025-03-23,13.03976,80.17592
+CS-00965,2025-12-13,West End,Waste,Low,Resolved,3,2025-12-16,13.04465,80.19393
+CS-00966,2025-08-03,Hillview,Waste,Low,Open,4,,12.96401,80.23869
+CS-00967,2025-08-08,Lakeside,Pothole,Medium,Resolved,0,2025-08-08,12.99256,80.27463
+CS-00968,2025-04-26,Downtown,Pothole,Low,Open,2,,13.02042,80.2177
+CS-00969,2025-12-02,Eastwood,Waste,Medium,Resolved,2,2025-12-04,12.90016,80.18958
+CS-00970,2025-01-14,Hillview,Streetlight,Medium,Open,2,,12.97905,80.20016
+CS-00971,2025-04-20,Downtown,Waste,Low,Open,2,,12.99793,80.16617
+CS-00972,2025-06-02,Riverside,Water Leak,Medium,Resolved,3,2025-06-05,13.00758,80.15428
+CS-00973,2025-06-24,Lakeside,Waste,High,Resolved,4,2025-06-28,12.95532,80.31543
+CS-00974,2025-06-23,Lakeside,Waste,Low,Resolved,3,2025-06-26,12.94435,80.16639
+CS-00975,2025-02-23,Lakeside,Graffiti,Medium,Open,13,,12.92732,80.17123
+CS-00976,2025-03-24,Greenfield,Drainage,Medium,Resolved,6,2025-03-30,12.98367,80.29806
+CS-00977,2025-02-04,Downtown,Waste,Critical,Resolved,3,2025-02-07,13.0379,80.2628
+CS-00978,2025-07-28,Downtown,Streetlight,High,Resolved,13,2025-08-10,13.0344,80.22413
+CS-00979,2025-05-09,Eastwood,Waste,Medium,Open,4,,12.95399,80.26033
+CS-00980,2025-07-26,Eastwood,Pothole,High,Open,13,,12.93868,80.30895
+CS-00981,2025-08-04,Eastwood,Water Leak,Low,Resolved,2,2025-08-06,13.01832,80.16689
+CS-00982,2025-09-14,West End,Pothole,Medium,Resolved,5,2025-09-19,13.00875,80.19143
+CS-00983,2025-07-19,Riverside,Waste,Medium,Resolved,1,2025-07-20,12.9758,80.29625
+CS-00984,2025-08-25,Greenfield,Streetlight,Medium,Resolved,3,2025-08-28,12.95835,80.28271
+CS-00985,2025-08-03,Riverside,Pothole,Medium,Resolved,6,2025-08-09,12.91857,80.31902
+CS-00986,2025-08-27,Riverside,Pothole,High,Resolved,5,2025-09-01,13.01777,80.20336
+CS-00987,2025-08-14,Northside,Waste,Medium,Resolved,2,2025-08-16,12.99262,80.31063
+CS-00988,2025-04-26,Downtown,Drainage,Low,Open,3,,12.95653,80.20843
+CS-00989,2025-03-31,Hillview,Water Leak,Critical,Resolved,1,2025-04-01,13.03782,80.27157
+CS-00990,2025-10-15,Riverside,Waste,High,Resolved,5,2025-10-20,12.99895,80.30007
+CS-00991,2025-05-06,Downtown,Pothole,High,Resolved,5,2025-05-11,13.03939,80.17903
+CS-00992,2025-07-20,Greenfield,Streetlight,High,Resolved,5,2025-07-25,12.97116,80.18496
+CS-00993,2025-03-13,Eastwood,Pothole,Medium,Resolved,0,2025-03-13,12.96819,80.24876
+CS-00994,2025-06-07,Northside,Streetlight,High,Resolved,8,2025-06-15,13.04059,80.29345
+CS-00995,2025-07-13,Downtown,Graffiti,Medium,Open,13,,13.04397,80.16342
+CS-00996,2025-08-17,Downtown,Waste,High,Resolved,4,2025-08-21,13.04412,80.29465
+CS-00997,2025-07-12,West End,Waste,High,Resolved,2,2025-07-14,13.02283,80.20833
+CS-00998,2025-05-12,Downtown,Pothole,Low,Open,13,,12.96936,80.21906
+CS-00999,2025-12-18,Northside,Pothole,Medium,Open,5,,12.93154,80.20778
+CS-01000,2025-07-07,Northside,Waste,Low,Resolved,4,2025-07-11,12.95752,80.30495
+CS-01001,2025-10-23,West End,Drainage,Medium,Open,6,,13.04074,80.17224
+CS-01002,2025-09-26,Northside,Waste,Low,Open,2,,12.95453,80.24763
+CS-01003,2025-07-23,Hillview,Streetlight,Medium,Resolved,10,2025-08-02,13.01351,80.17518
+CS-01004,2025-11-20,Downtown,Water Leak,High,Resolved,2,2025-11-22,13.03845,80.30786
+CS-01005,2025-02-16,West End,Pothole,Critical,Resolved,8,2025-02-24,13.04556,80.28565
+CS-01006,2025-12-03,Riverside,Pothole,Critical,Open,10,,13.04215,80.18975
+CS-01007,2025-11-07,Riverside,Waste,Medium,Open,2,,12.98326,80.20062
+CS-01008,2025-07-03,Northside,Water Leak,Low,Resolved,2,2025-07-05,12.97378,80.21486
+CS-01009,2025-09-25,Hillview,Waste,Medium,Resolved,5,2025-09-30,13.04815,80.21892
+CS-01010,2025-07-09,Hillview,Water Leak,High,Resolved,2,2025-07-11,12.93273,80.28895
+CS-01011,2025-04-09,Northside,Drainage,High,Resolved,4,2025-04-13,12.92813,80.24597
+CS-01012,2025-10-19,Downtown,Graffiti,Medium,Resolved,0,2025-10-19,13.04448,80.22275
+CS-01013,2025-03-31,Lakeside,Drainage,Medium,Open,4,,13.00338,80.27231
+CS-01014,2025-04-25,Eastwood,Graffiti,Medium,Resolved,7,2025-05-02,12.98045,80.22784
+CS-01015,2025-07-09,Downtown,Drainage,Medium,Open,6,,12.91981,80.1718
+CS-01016,2025-11-02,Downtown,Graffiti,Medium,Resolved,9,2025-11-11,12.97699,80.16827
+CS-01017,2025-05-21,West End,Water Leak,High,Open,1,,13.04163,80.20541
+CS-01018,2025-06-30,Greenfield,Graffiti,Medium,Open,10,,12.99043,80.25249
+CS-01019,2025-01-16,West End,Drainage,High,Resolved,2,2025-01-18,12.96069,80.17292
+CS-01020,2025-02-12,Lakeside,Streetlight,Low,Resolved,11,2025-02-23,12.98267,80.24352
+CS-01021,2025-01-21,Eastwood,Water Leak,Medium,Resolved,5,2025-01-26,13.03292,80.19583
+CS-01022,2025-01-27,Downtown,Streetlight,High,Resolved,4,2025-01-31,13.03693,80.26822
+CS-01023,2025-11-14,Eastwood,Drainage,High,Resolved,7,2025-11-21,12.96001,80.1548
+CS-01024,2025-11-04,Riverside,Waste,Medium,Resolved,4,2025-11-08,12.99121,80.22973
+CS-01025,2025-10-27,Downtown,Graffiti,Critical,Resolved,8,2025-11-04,12.94188,80.15888
+CS-01026,2025-01-21,Northside,Graffiti,High,Resolved,3,2025-01-24,12.96766,80.20619
+CS-01027,2025-01-29,Riverside,Drainage,Low,Resolved,6,2025-02-04,12.93298,80.15265
+CS-01028,2025-04-13,Greenfield,Waste,High,Resolved,0,2025-04-13,12.97972,80.22975
+CS-01029,2025-07-26,Northside,Water Leak,Medium,Resolved,1,2025-07-27,12.98674,80.28039
+CS-01030,2025-05-02,Riverside,Graffiti,Medium,Open,17,,12.95068,80.16704
+CS-01031,2025-06-27,West End,Drainage,High,Resolved,2,2025-06-29,12.94082,80.27499
+CS-01032,2025-03-05,West End,Drainage,Low,Resolved,5,2025-03-10,12.92265,80.24931
+CS-01033,2025-09-24,Greenfield,Streetlight,Low,Resolved,3,2025-09-27,12.92093,80.23578
+CS-01034,2025-04-25,Hillview,Streetlight,Low,Resolved,2,2025-04-27,13.00672,80.25191
+CS-01035,2025-01-25,Greenfield,Pothole,High,Resolved,8,2025-02-02,12.93325,80.2071
+CS-01036,2025-09-29,Northside,Drainage,Low,Resolved,5,2025-10-04,12.9177,80.27076
+CS-01037,2025-11-26,Eastwood,Waste,Critical,Resolved,4,2025-11-30,13.04983,80.28254
+CS-01038,2025-01-06,West End,Water Leak,Low,Resolved,2,2025-01-08,12.93899,80.2823
+CS-01039,2025-06-09,Downtown,Graffiti,High,Open,6,,13.03441,80.19581
+CS-01040,2025-10-29,Northside,Waste,Low,Resolved,2,2025-10-31,12.99138,80.26116
+CS-01041,2025-09-15,Downtown,Pothole,High,Resolved,8,2025-09-23,13.00726,80.17518
+CS-01042,2025-11-09,Riverside,Pothole,Low,Resolved,11,2025-11-20,12.98414,80.23422
+CS-01043,2025-06-01,Riverside,Drainage,High,Open,5,,12.92712,80.15045
+CS-01044,2025-05-16,Downtown,Streetlight,Medium,Resolved,3,2025-05-19,13.02706,80.18291
+CS-01045,2025-09-16,Hillview,Pothole,Medium,Open,3,,13.0242,80.25739
+CS-01046,2025-02-26,Lakeside,Water Leak,Medium,Resolved,1,2025-02-27,12.95245,80.29864
+CS-01047,2025-03-29,Downtown,Waste,Medium,Resolved,3,2025-04-01,13.01458,80.15833
+CS-01048,2025-08-08,Lakeside,Drainage,Low,Resolved,5,2025-08-13,12.98146,80.24495
+CS-01049,2025-09-01,Northside,Waste,Medium,Resolved,2,2025-09-03,13.03636,80.25825
+CS-01050,2025-02-13,Lakeside,Pothole,Critical,Resolved,7,2025-02-20,13.02042,80.30851
+CS-01051,2025-07-05,Lakeside,Pothole,Critical,Resolved,3,2025-07-08,12.90615,80.26137
+CS-01052,2025-05-14,Northside,Streetlight,High,Resolved,6,2025-05-20,13.03189,80.16752
+CS-01053,2025-07-03,Greenfield,Streetlight,Medium,Open,9,,13.04528,80.17495
+CS-01054,2025-12-16,Lakeside,Graffiti,Medium,Open,9,,13.01132,80.25808
+CS-01055,2025-01-28,Lakeside,Streetlight,Low,Resolved,0,2025-01-28,12.91799,80.18666
+CS-01056,2025-12-30,Lakeside,Waste,Medium,Open,1,,13.02111,80.30781
+CS-01057,2025-06-14,Eastwood,Waste,Medium,Resolved,3,2025-06-17,12.99712,80.30652
+CS-01058,2025-10-09,Northside,Waste,Medium,Resolved,2,2025-10-11,12.95082,80.31127
+CS-01059,2025-06-04,Hillview,Drainage,Medium,Resolved,6,2025-06-10,13.0326,80.1998
+CS-01060,2025-04-24,West End,Pothole,Medium,Open,9,,12.98484,80.27188
+CS-01061,2025-10-09,West End,Drainage,High,Open,3,,13.02794,80.26271
+CS-01062,2025-09-08,Riverside,Waste,Medium,Resolved,3,2025-09-11,13.00052,80.15605
+CS-01063,2025-02-22,Eastwood,Pothole,High,Resolved,6,2025-02-28,12.94328,80.19515
+CS-01064,2025-09-15,Downtown,Waste,Low,Open,5,,13.04625,80.18515
+CS-01065,2025-10-02,Greenfield,Pothole,Medium,Open,21,,12.98565,80.21304
+CS-01066,2025-05-22,Northside,Graffiti,Low,Resolved,8,2025-05-30,12.97751,80.31202
+CS-01067,2025-12-04,Greenfield,Streetlight,Low,Resolved,4,2025-12-08,12.96053,80.29375
+CS-01068,2025-08-22,Hillview,Waste,Medium,Resolved,5,2025-08-27,12.92045,80.19988
+CS-01069,2025-05-02,Eastwood,Water Leak,Medium,Resolved,2,2025-05-04,13.00293,80.24011
+CS-01070,2025-01-04,Eastwood,Water Leak,Low,Resolved,2,2025-01-06,12.96462,80.18269
+CS-01071,2025-09-04,Downtown,Drainage,Medium,Resolved,7,2025-09-11,13.04019,80.19716
+CS-01072,2025-03-18,Lakeside,Drainage,High,Resolved,9,2025-03-27,13.04476,80.16105
+CS-01073,2025-10-04,Greenfield,Water Leak,Medium,Resolved,2,2025-10-06,13.01515,80.25924
+CS-01074,2025-07-11,Riverside,Graffiti,High,Resolved,8,2025-07-19,12.93637,80.26168
+CS-01075,2025-06-20,Downtown,Graffiti,High,Resolved,6,2025-06-26,13.0074,80.29255
+CS-01076,2025-03-01,Downtown,Streetlight,Low,Open,7,,12.90306,80.29816
+CS-01077,2025-09-17,Eastwood,Water Leak,Medium,Resolved,1,2025-09-18,13.02396,80.17721
+CS-01078,2025-03-02,Lakeside,Pothole,Medium,Resolved,7,2025-03-09,12.97404,80.27632
+CS-01079,2025-06-02,Greenfield,Graffiti,Low,Open,17,,13.04051,80.1729
+CS-01080,2025-11-02,Downtown,Drainage,Critical,Open,7,,12.95666,80.21353
+CS-01081,2025-12-02,Hillview,Pothole,Low,Resolved,12,2025-12-14,12.93948,80.23764
+CS-01082,2025-12-28,Riverside,Graffiti,High,Open,4,,13.04926,80.15841
+CS-01083,2025-12-16,Hillview,Drainage,High,Resolved,2,2025-12-18,12.9796,80.17665
+CS-01084,2025-07-22,Downtown,Waste,High,Resolved,,2025-07-24,13.02948,80.19609
+CS-01085,2025-03-15,West End,Streetlight,Low,Resolved,5,2025-03-20,13.03666,80.17168
+CS-01086,2025-11-03,Lakeside,Drainage,High,Resolved,7,2025-11-10,12.97777,80.3088
+CS-01087,2025-10-20,Downtown,Drainage,Low,Resolved,7,2025-10-27,12.96836,80.19901
+CS-01088,2025-12-28,West End,Pothole,Low,Resolved,11,2026-01-08,12.98293,80.2352
+CS-01089,2025-08-26,Lakeside,Waste,High,Resolved,6,2025-09-01,13.02716,80.31941
+CS-01090,2025-02-21,Downtown,Water Leak,Medium,Resolved,1,2025-02-22,13.0447,80.24633
+CS-01091,2025-07-03,Northside,Waste,High,Resolved,0,2025-07-03,12.94925,80.21995
+CS-01092,2025-06-13,West End,Waste,Low,Resolved,4,2025-06-17,13.01079,80.30806
+CS-01093,2025-11-04,Riverside,Pothole,Medium,Open,11,,12.94281,80.18782
+CS-01094,2025-05-24,Northside,Pothole,Low,Resolved,9,2025-06-02,12.99164,80.18052
+CS-01095,2025-04-30,Eastwood,Streetlight,Medium,Open,7,,13.02072,80.24101
+CS-01096,2025-01-30,Greenfield,Water Leak,Medium,Resolved,1,2025-01-31,13.03297,80.22264
+CS-01097,2025-11-01,Downtown,Water Leak,Medium,Resolved,1,2025-11-02,12.96731,80.28549
+CS-01098,2025-10-03,Riverside,Graffiti,Medium,Resolved,9,2025-10-12,12.95546,80.15714
+CS-01099,2025-01-16,Hillview,Waste,Low,Open,2,,12.93802,80.25501
+CS-01100,2025-06-08,Eastwood,Waste,High,Resolved,4,2025-06-12,12.92001,80.27082
+CS-01101,2025-06-25,Hillview,Pothole,High,Resolved,10,2025-07-05,12.95474,80.31523
+CS-01102,2025-06-21,Riverside,Pothole,Medium,Open,14,,13.0308,80.17478
+CS-01103,2025-12-02,Lakeside,Waste,High,Resolved,0,2025-12-02,12.96282,80.19186
+CS-01104,2025-02-24,West End,Pothole,High,Open,7,,12.94759,80.30852
+CS-01105,2025-04-22,Northside,Pothole,Medium,Resolved,3,2025-04-25,13.01087,80.25721
+CS-01106,2025-03-08,Hillview,Pothole,Medium,Open,9,,12.93234,80.15647
+CS-01107,2025-03-31,Eastwood,Water Leak,High,Resolved,1,2025-04-01,12.93844,80.16315
+CS-01108,2025-11-28,Northside,Water Leak,Medium,Resolved,3,2025-12-01,13.04039,80.28352
+CS-01109,2025-12-10,Downtown,Drainage,High,Open,7,,12.91224,80.24647
+CS-01110,2025-01-17,West End,Graffiti,High,Open,16,,12.96219,80.24612
+CS-01111,2025-08-19,Northside,Streetlight,Low,Resolved,6,2025-08-25,12.98651,80.29958
+CS-01112,2025-03-26,Downtown,Pothole,High,Open,2,,12.93454,80.19099
+CS-01113,2025-03-12,Northside,Streetlight,Low,Resolved,4,2025-03-16,12.94215,80.17727
+CS-01114,2025-04-17,Riverside,Pothole,Low,Open,10,,12.93328,80.25435
+CS-01115,2025-03-12,Riverside,Waste,Low,Open,1,,12.95178,80.30001
+CS-01116,2025-06-28,Eastwood,Waste,Medium,Resolved,3,2025-07-01,13.03478,80.19509
+CS-01117,2025-12-30,Downtown,Waste,Critical,Open,3,,12.96474,80.26582
+CS-01118,2025-08-03,Northside,Waste,Medium,Open,4,,12.96267,80.1759
+CS-01119,2025-09-21,West End,Water Leak,Medium,Resolved,1,2025-09-22,12.95799,80.17922
+CS-01120,2025-06-30,Riverside,Graffiti,High,Open,13,,13.04462,80.30326
+CS-01121,2025-01-06,West End,Graffiti,High,Open,0,,12.91759,80.17005
+CS-01122,2025-01-31,Northside,Water Leak,Medium,Resolved,1,2025-02-01,13.03078,80.15414
+CS-01123,2025-04-09,Northside,Streetlight,Low,Resolved,4,2025-04-13,12.94907,80.28174
+CS-01124,2025-03-30,Downtown,Pothole,Medium,Resolved,12,2025-04-11,13.04348,80.21163
+CS-01125,2025-11-03,Riverside,Water Leak,High,Open,1,,12.94728,80.21743
+CS-01126,2025-11-04,Riverside,Streetlight,Medium,Resolved,9,2025-11-13,12.91243,80.28598
+CS-01127,2025-11-08,Hillview,Waste,Medium,Open,0,,12.97801,80.18059
+CS-01128,2025-08-21,Riverside,Waste,Medium,Resolved,0,2025-08-21,12.93418,80.26056
+CS-01129,2025-07-23,Eastwood,Drainage,Critical,Open,4,,13.01295,80.2033
+CS-01130,2025-08-25,West End,Water Leak,Critical,Resolved,0,2025-08-25,12.9986,80.16773
+CS-01131,2025-05-29,Northside,Streetlight,Medium,Resolved,2,2025-05-31,13.00297,80.26687
+CS-01132,2025-09-02,Eastwood,Water Leak,High,Resolved,0,2025-09-02,12.92902,80.20417
+CS-01133,2025-10-17,Riverside,Waste,Medium,Resolved,2,2025-10-19,13.00629,80.29732
+CS-01134,2025-10-06,Riverside,Streetlight,Medium,Open,7,,12.9467,80.30624
+CS-01135,2025-08-13,Northside,Waste,Low,Resolved,0,2025-08-13,13.0498,80.29434
+CS-01136,2025-01-22,Greenfield,Waste,Low,Open,4,,13.00977,80.2048
+CS-01137,2025-09-22,Lakeside,Water Leak,Medium,Resolved,1,2025-09-23,12.98856,80.19022
+CS-01138,2025-05-14,Northside,Pothole,High,Resolved,8,2025-05-22,13.03007,80.30178
+CS-01139,2025-09-29,West End,Graffiti,Medium,Open,11,,12.9884,80.227
+CS-01140,2025-07-16,Greenfield,Waste,Medium,Resolved,3,2025-07-19,12.98291,80.27032
+CS-01141,2025-11-18,Downtown,Water Leak,Medium,Open,2,,12.9356,80.29062
+CS-01142,2025-05-04,Greenfield,Water Leak,High,Resolved,2,2025-05-06,13.00172,80.19721
+CS-01143,2025-12-06,West End,Water Leak,Medium,Resolved,2,2025-12-08,12.9562,80.17025
+CS-01144,2025-11-05,Lakeside,Streetlight,Low,Resolved,5,2025-11-10,12.90646,80.25622
+CS-01145,2025-05-01,Lakeside,Drainage,High,Resolved,4,2025-05-05,13.02241,80.25033
+CS-01146,2025-06-26,Northside,Streetlight,Medium,Open,2,,12.90778,80.19593
+CS-01147,2025-07-13,Riverside,Water Leak,Low,Open,1,,13.00085,80.2494
+CS-01148,2025-10-08,Eastwood,Water Leak,Medium,Resolved,1,2025-10-09,12.92351,80.28436
+CS-01149,2025-09-09,Northside,Waste,High,Resolved,1,2025-09-10,12.96489,80.2095
+CS-01150,2025-11-07,Riverside,Waste,High,Resolved,3,2025-11-10,13.02886,80.19119
+CS-01151,2025-05-16,Lakeside,Waste,High,Resolved,2,2025-05-18,12.91416,80.27325
+CS-01152,2025-07-04,Northside,Waste,High,Resolved,2,2025-07-06,13.00007,80.2836
+CS-01153,2025-06-07,Riverside,Waste,Critical,Resolved,2,2025-06-09,12.99189,80.31223
+CS-01154,2025-11-28,Hillview,Waste,Medium,Open,1,,13.03013,80.17509
+CS-01155,2025-04-22,Downtown,Streetlight,High,Open,7,,12.92591,80.30117
+CS-01156,2025-08-03,Eastwood,Pothole,Low,Resolved,1,2025-08-04,13.01997,80.28007
+CS-01157,2025-02-13,Lakeside,Graffiti,Critical,Resolved,3,2025-02-16,12.96752,80.26932
+CS-01158,2025-11-07,Eastwood,Waste,Medium,Resolved,3,2025-11-10,12.9643,80.20322
+CS-01159,2025-05-21,Northside,Water Leak,High,Resolved,0,2025-05-21,12.95427,80.15377
+CS-01160,2025-05-05,Northside,Pothole,High,Resolved,0,2025-05-05,12.95784,80.23628
+CS-01161,2025-08-01,Lakeside,Streetlight,High,Open,7,,12.97799,80.19858
+CS-01162,2025-07-02,Downtown,Pothole,Low,Resolved,12,2025-07-14,12.91602,80.19927
+CS-01163,2025-11-06,Eastwood,Water Leak,High,Resolved,0,2025-11-06,12.96376,80.30761
+CS-01164,2025-07-13,Northside,Waste,Low,Resolved,2,2025-07-15,12.9978,80.176
+CS-01165,2025-07-08,Riverside,Drainage,Medium,Open,10,,12.97473,80.30882
+CS-01166,2025-02-08,Lakeside,Waste,Medium,Resolved,3,2025-02-11,12.92487,80.23565
+CS-01167,2025-01-09,Eastwood,Streetlight,Medium,Resolved,1,2025-01-10,12.95446,80.29251
+CS-01168,2025-05-26,Lakeside,Waste,Medium,Open,2,,12.96644,80.19821
+CS-01169,2025-12-31,Downtown,Water Leak,High,Resolved,1,2026-01-01,13.00033,80.25777
+CS-01170,2025-12-01,Eastwood,Streetlight,Low,Open,9,,13.03511,80.24462
+CS-01171,2025-08-18,Hillview,Waste,Medium,Resolved,0,2025-08-18,12.98256,80.30711
+CS-01172,2025-08-19,Riverside,Pothole,Critical,Resolved,13,2025-09-01,13.00146,80.18048
+CS-01173,2025-05-23,Downtown,Pothole,Critical,Resolved,6,2025-05-29,12.91158,80.18478
+CS-01174,2025-03-06,Hillview,Pothole,Medium,Resolved,8,2025-03-14,13.04317,80.31132
+CS-01175,2025-01-04,Riverside,Drainage,High,Resolved,1,2025-01-05,12.94728,80.16665
+CS-01176,2025-05-04,Eastwood,Waste,Medium,Resolved,2,2025-05-06,12.95314,80.2579
+CS-01177,2025-04-26,Lakeside,Pothole,High,Open,7,,12.93343,80.1603
+CS-01178,2025-03-11,Downtown,Drainage,Medium,Resolved,4,2025-03-15,12.9127,80.16309
+CS-01179,2025-04-05,Downtown,Pothole,Low,Resolved,7,2025-04-12,13.01851,80.25152
+CS-01180,2025-01-10,Northside,Waste,Low,Resolved,4,2025-01-14,12.93607,80.24373
+CS-01181,2025-08-10,Riverside,Water Leak,Medium,Resolved,1,2025-08-11,12.9424,80.24741
+CS-01182,2025-12-05,Downtown,Drainage,Critical,Open,7,,12.92727,80.23052
+CS-01183,2025-09-10,West End,Water Leak,Medium,Resolved,0,2025-09-10,13.04623,80.2762
+CS-01184,2025-06-13,Downtown,Streetlight,Low,Open,1,,13.01716,80.31867
+CS-01185,2025-06-03,West End,Drainage,Medium,Resolved,4,2025-06-07,13.03948,80.19688
+CS-01186,2025-04-23,Downtown,Pothole,Critical,Resolved,5,2025-04-28,13.02926,80.20498
+CS-01187,2025-02-21,Riverside,Drainage,Low,Open,1,,13.03594,80.20492
+CS-01188,2025-08-07,Riverside,Graffiti,Medium,Open,21,,12.97186,80.27976
+CS-01189,2025-07-26,Greenfield,Drainage,High,Resolved,7,2025-08-02,12.92558,80.20916
+CS-01190,2025-01-03,Eastwood,Waste,Medium,Open,4,,12.94903,80.26505
+CS-01191,2025-06-01,Riverside,Pothole,Low,Resolved,3,2025-06-04,12.94387,80.2258
+CS-01192,2025-04-12,Hillview,Water Leak,High,Resolved,1,2025-04-13,13.00757,80.25333
+CS-01193,2025-03-04,Eastwood,Streetlight,High,Resolved,2,2025-03-06,12.90385,80.29093
+CS-01194,2025-09-14,Downtown,Streetlight,Medium,Resolved,6,2025-09-20,12.92131,80.23739
+CS-01195,2025-07-11,Lakeside,Drainage,High,Resolved,4,2025-07-15,13.00243,80.23078
+CS-01196,2025-08-20,Riverside,Water Leak,Medium,Resolved,0,2025-08-20,12.91852,80.19539
+CS-01197,2025-09-18,Northside,Waste,High,Resolved,3,2025-09-21,12.90724,80.2377
+CS-01198,2025-12-25,Eastwood,Waste,High,Resolved,5,2025-12-30,12.91638,80.19461
+CS-01199,2025-10-21,Northside,Pothole,Medium,Resolved,11,2025-11-01,13.0036,80.29341
+CS-01200,2025-08-15,Downtown,Pothole,Medium,Resolved,4,2025-08-19,12.9209,80.21611
+CS-01201,2025-11-17,Greenfield,Pothole,High,Resolved,10,2025-11-27,12.92195,80.17195
+CS-01202,2025-06-24,Northside,Graffiti,Medium,Open,12,,12.93455,80.19079
+CS-01203,2025-12-26,Hillview,Water Leak,Low,Resolved,1,2025-12-27,13.01264,80.24088
+CS-01204,2025-10-05,Lakeside,Streetlight,Medium,Open,6,,12.93005,80.30577
+CS-01205,2025-08-26,West End,Waste,Medium,Resolved,0,2025-08-26,12.90531,80.2011
+CS-01206,2025-11-26,Greenfield,Water Leak,Medium,Resolved,2,2025-11-28,13.03588,80.19495
+CS-01207,2025-07-08,Greenfield,Graffiti,Low,Resolved,9,2025-07-17,13.03145,80.21912
+CS-01208,2025-09-21,Lakeside,Drainage,Medium,Resolved,4,2025-09-25,12.92772,80.31452
+CS-01209,2025-04-14,Riverside,Streetlight,Critical,Open,12,,12.9398,80.29369
+CS-01210,2025-12-18,Downtown,Graffiti,Medium,Resolved,4,2025-12-22,12.92828,80.17544
+CS-01211,2025-08-16,Eastwood,Streetlight,Medium,Open,3,,13.00793,80.25434
+CS-01212,2025-10-13,Eastwood,Streetlight,Medium,Resolved,7,2025-10-20,12.9375,80.28462
+CS-01213,2025-06-18,Downtown,Drainage,Critical,Open,9,,13.03972,80.28056
+CS-01214,2025-11-13,West End,Waste,Critical,Resolved,1,2025-11-14,13.02415,80.2331
+CS-01215,2025-01-28,Northside,Waste,Medium,Resolved,1,2025-01-29,12.98826,80.27441
+CS-01216,2025-02-11,Lakeside,Waste,Medium,Resolved,1,2025-02-12,12.90134,80.24921
+CS-01217,2025-07-05,Downtown,Streetlight,Medium,Resolved,5,2025-07-10,13.03255,80.18425
+CS-01218,2025-09-25,Northside,Streetlight,Medium,Resolved,4,2025-09-29,13.00916,80.15953
+CS-01219,2025-10-23,Northside,Water Leak,Critical,Resolved,4,2025-10-27,13.01819,80.21281
+CS-01220,2025-06-10,Downtown,Waste,High,Resolved,2,2025-06-12,12.91077,80.16053
+CS-01221,2025-08-26,Downtown,Pothole,Low,Resolved,9,2025-09-04,13.00628,80.21715
+CS-01222,2025-07-21,Northside,Drainage,Medium,Resolved,8,2025-07-29,13.02069,80.29091
+CS-01223,2025-12-17,Downtown,Waste,Low,Resolved,3,2025-12-20,13.0435,80.29353
+CS-01224,2025-08-27,Downtown,Drainage,Medium,Resolved,2,2025-08-29,12.98707,80.15579
+CS-01225,2025-06-02,Riverside,Pothole,Medium,Open,9,,12.97621,80.16182
+CS-01226,2025-12-20,Riverside,Streetlight,Medium,Resolved,1,2025-12-21,12.96381,80.26388
+CS-01227,2025-02-09,Riverside,Streetlight,Critical,Resolved,7,2025-02-16,13.00519,80.235
+CS-01228,2025-12-26,Downtown,Graffiti,Low,Resolved,5,2025-12-31,13.03812,80.17539
+CS-01229,2025-02-26,Northside,Pothole,Medium,Resolved,11,2025-03-09,12.98996,80.28694
+CS-01230,2025-04-16,Northside,Drainage,Medium,Open,6,,12.93409,80.1868
+CS-01231,2025-10-27,Downtown,Streetlight,Critical,Open,6,,12.90264,80.16329
+CS-01232,2025-09-25,Greenfield,Streetlight,High,Resolved,7,2025-10-02,12.99287,80.27742
+CS-01233,2025-12-21,Lakeside,Streetlight,Medium,Open,8,,13.02969,80.25338
+CS-01234,2025-10-01,Lakeside,Pothole,Critical,Resolved,1,2025-10-02,12.9099,80.21706
+CS-01235,2025-08-21,Eastwood,Streetlight,Low,Resolved,4,2025-08-25,12.95964,80.26776
+CS-01236,2025-05-07,Eastwood,Waste,High,Open,0,,13.04101,80.30493
+CS-01237,2025-01-02,Downtown,Waste,Critical,Resolved,0,2025-01-02,12.97525,80.15581
+CS-01238,2025-02-15,Greenfield,Water Leak,Critical,Open,3,,12.9331,80.25671
+CS-01239,2025-04-19,Greenfield,Streetlight,Low,Open,6,,12.95305,80.18709
+CS-01240,2025-01-15,Hillview,Pothole,Medium,Resolved,8,2025-01-23,12.96122,80.2306
+CS-01241,2025-07-05,Hillview,Pothole,High,Open,14,,12.91759,80.22208
+CS-01242,2025-10-11,Riverside,Pothole,High,Resolved,3,2025-10-14,12.99912,80.2163
+CS-01243,2025-12-18,Greenfield,Pothole,Low,Resolved,9,2025-12-27,12.98882,80.18236
+CS-01244,2025-06-28,Hillview,Streetlight,High,Resolved,2,2025-06-30,12.99716,80.28645
+CS-01245,2025-11-16,Downtown,Pothole,Low,Open,15,,12.99162,80.21452
+CS-01246,2025-12-26,Lakeside,Drainage,Medium,Resolved,5,2025-12-31,12.9025,80.30082
+CS-01247,2025-11-10,Northside,Pothole,High,Open,7,,12.92617,80.21029
+CS-01248,2025-06-19,Lakeside,Pothole,Medium,Resolved,18,2025-07-07,12.92484,80.29275
+CS-01249,2025-04-29,Greenfield,Drainage,Medium,Resolved,8,2025-05-07,12.91469,80.24256
+CS-01250,2025-12-23,Northside,Waste,Medium,Open,2,,13.01032,80.21556
+CS-01251,2025-03-30,West End,Waste,Low,Resolved,3,2025-04-02,12.91802,80.26969
+CS-01252,2025-05-31,Northside,Drainage,Medium,Open,16,,13.00023,80.28373
+CS-01253,2025-01-28,Greenfield,Drainage,Low,Resolved,1,2025-01-29,12.92676,80.23206
+CS-01254,2025-10-17,Greenfield,Water Leak,High,Open,1,,12.91775,80.22232
+CS-01255,2025-08-26,West End,Pothole,Medium,Open,13,,12.92438,80.24816
+CS-01256,2025-01-31,Hillview,Streetlight,Low,Resolved,10,2025-02-10,12.97626,80.24948
+CS-01257,2025-03-23,Northside,Drainage,Low,Resolved,6,2025-03-29,12.99682,80.22233
+CS-01258,2025-07-22,Downtown,Drainage,Medium,Resolved,2,2025-07-24,13.02179,80.2788
+CS-01259,2025-07-17,Riverside,Pothole,Medium,Open,5,,12.91928,80.21795
+CS-01260,2025-10-20,Northside,Waste,Low,Resolved,2,2025-10-22,12.99243,80.22701
+CS-01261,2025-04-08,Riverside,Waste,High,Resolved,0,2025-04-08,13.01608,80.2529
+CS-01262,2025-12-04,Downtown,Pothole,Low,Open,12,,12.94686,80.31776
+CS-01263,2025-06-12,Riverside,Water Leak,Critical,Open,3,,12.91196,80.19432
+CS-01264,2025-10-28,Riverside,Waste,High,Resolved,5,2025-11-02,12.92339,80.18943
+CS-01265,2025-03-29,Hillview,Waste,Medium,Resolved,1,2025-03-30,12.91373,80.18007
+CS-01266,2025-01-14,Downtown,Pothole,Low,Open,3,,13.03308,80.26721
+CS-01267,2025-01-21,Hillview,Streetlight,High,Open,2,,12.95651,80.22635
+CS-01268,2025-05-17,Riverside,Pothole,Medium,Open,14,,12.9785,80.21606
+CS-01269,2025-12-14,Downtown,Waste,Medium,Resolved,3,2025-12-17,13.0153,80.1847
+CS-01270,2025-01-18,Eastwood,Pothole,High,Resolved,7,2025-01-25,12.95572,80.30149
+CS-01271,2025-05-15,Riverside,Drainage,Low,Open,6,,12.99737,80.22534
+CS-01272,2025-02-09,Downtown,Pothole,High,Resolved,7,2025-02-16,12.9115,80.25331
+CS-01273,2025-12-07,Eastwood,Streetlight,Low,Resolved,7,2025-12-14,12.97214,80.16913
+CS-01274,2025-09-04,Downtown,Pothole,High,Resolved,0,2025-09-04,12.91448,80.16836
+CS-01275,2025-10-06,Riverside,Pothole,Low,Resolved,7,2025-10-13,12.93724,80.16145
+CS-01276,2025-09-18,Eastwood,Pothole,Medium,Resolved,2,2025-09-20,12.944,80.21245
+CS-01277,2025-08-28,Riverside,Pothole,Critical,Resolved,12,2025-09-09,13.00764,80.23039
+CS-01278,2025-10-10,Hillview,Pothole,Medium,Resolved,2,2025-10-12,13.00112,80.19158
+CS-01279,2025-01-03,Downtown,Streetlight,Medium,Resolved,3,2025-01-06,13.01206,80.20945
+CS-01280,2025-11-12,Lakeside,Water Leak,Medium,Resolved,2,2025-11-14,12.90926,80.15106
+CS-01281,2025-09-28,Greenfield,Pothole,High,Resolved,7,2025-10-05,13.04909,80.20969
+CS-01282,2025-09-27,Lakeside,Waste,Medium,Open,3,,12.90816,80.17026
+CS-01283,2025-05-24,Hillview,Streetlight,Medium,Open,7,,13.02386,80.17183
+CS-01284,2025-10-20,Northside,Waste,Critical,Resolved,5,2025-10-25,13.01104,80.15077
+CS-01285,2025-05-20,Eastwood,Waste,Medium,Resolved,3,2025-05-23,12.98876,80.26838
+CS-01286,2025-01-18,Downtown,Pothole,Medium,Open,10,,12.96583,80.30832
+CS-01287,2025-11-28,Hillview,Waste,Medium,Resolved,1,2025-11-29,13.01357,80.25566
+CS-01288,2025-03-27,West End,Streetlight,Critical,Resolved,,2025-03-29,13.01098,80.16635
+CS-01289,2025-02-07,Downtown,Drainage,Low,Resolved,0,2025-02-07,12.92058,80.31824
+CS-01290,2025-08-15,Lakeside,Drainage,Critical,Open,8,,13.01889,80.31585
+CS-01291,2025-03-27,Northside,Drainage,High,Resolved,5,2025-04-01,12.91178,80.2296
+CS-01292,2025-11-10,Eastwood,Waste,High,Resolved,3,2025-11-13,12.97508,80.16834
+CS-01293,2025-06-11,Greenfield,Pothole,Medium,Resolved,3,2025-06-14,12.99676,80.27253
+CS-01294,2025-01-02,Northside,Waste,Critical,Resolved,1,2025-01-03,13.02325,80.31345
+CS-01295,2025-12-14,West End,Waste,Low,Resolved,3,2025-12-17,12.96947,80.28238
+CS-01296,2025-07-07,Hillview,Pothole,Medium,Resolved,4,2025-07-11,12.93553,80.25611
+CS-01297,2025-04-06,Northside,Pothole,Medium,Open,6,,12.9736,80.25384
+CS-01298,2025-09-05,Eastwood,Streetlight,Critical,Open,3,,12.93753,80.31625
+CS-01299,2025-07-13,Downtown,Waste,Low,Resolved,2,2025-07-15,12.97931,80.16243
+CS-01300,2025-01-11,West End,Pothole,High,Resolved,7,2025-01-18,12.96938,80.17542
+CS-01301,2025-10-05,Northside,Water Leak,High,Open,2,,13.01708,80.29124
+CS-01302,2025-05-27,Lakeside,Waste,High,Resolved,1,2025-05-28,12.93601,80.17467
+CS-01303,2025-09-13,Hillview,Drainage,Medium,Open,9,,12.93,80.21516
+CS-01304,2025-11-23,Downtown,Waste,Medium,Open,3,,12.97113,80.19785
+CS-01305,2025-08-11,Downtown,Streetlight,High,Open,2,,12.90758,80.19139
+CS-01306,2025-09-03,West End,Pothole,Low,Open,5,,12.9344,80.15437
+CS-01307,2025-04-03,Greenfield,Streetlight,Low,Resolved,10,2025-04-13,12.95306,80.24626
+CS-01308,2025-03-28,Riverside,Pothole,Medium,Resolved,10,2025-04-07,12.97314,80.21821
+CS-01309,2025-06-01,Downtown,Pothole,Medium,Resolved,9,2025-06-10,12.94042,80.24377
+CS-01310,2025-11-08,Northside,Water Leak,Medium,Resolved,1,2025-11-09,12.9841,80.20177
+CS-01311,2025-07-11,Lakeside,Waste,Medium,Resolved,3,2025-07-14,13.03176,80.31005
+CS-01312,2025-05-08,Riverside,Pothole,Medium,Resolved,6,2025-05-14,12.98156,80.25053
+CS-01313,2025-10-12,Hillview,Drainage,Low,Open,6,,12.94303,80.31341
+CS-01314,2025-11-08,Eastwood,Pothole,High,Open,12,,12.9093,80.2095
+CS-01315,2025-11-26,Lakeside,Streetlight,High,Open,4,,12.9205,80.15039
+CS-01316,2025-04-20,Northside,Streetlight,High,Resolved,7,2025-04-27,12.98418,80.28282
+CS-01317,2025-09-17,Northside,Waste,High,Open,2,,13.00256,80.29065
+CS-01318,2025-08-04,Lakeside,Streetlight,High,Open,2,,12.90745,80.15998
+CS-01319,2025-06-13,Lakeside,Pothole,Critical,Resolved,10,2025-06-23,12.92783,80.25631
+CS-01320,2025-05-25,Downtown,Water Leak,Medium,Open,1,,12.94786,80.26237
+CS-01321,2025-02-11,Riverside,Waste,High,Open,1,,12.94797,80.17477
+CS-01322,2025-04-11,Riverside,Pothole,Low,Open,5,,13.04376,80.24393
+CS-01323,2025-07-20,Riverside,Waste,Medium,Resolved,2,2025-07-22,12.93057,80.19134
+CS-01324,2025-11-20,Downtown,Drainage,Medium,Resolved,1,2025-11-21,12.90938,80.1528
+CS-01325,2025-11-13,Hillview,Graffiti,High,Open,13,,12.95295,80.29737
+CS-01326,2025-03-10,Downtown,Drainage,Medium,Resolved,1,2025-03-11,12.92017,80.23359
+CS-01327,2025-09-05,Greenfield,Water Leak,Medium,Open,1,,12.91899,80.28289
+CS-01328,2025-01-31,Northside,Water Leak,Medium,Resolved,2,2025-02-02,12.96112,80.27289
+CS-01329,2025-09-04,Northside,Streetlight,Medium,Resolved,7,2025-09-11,12.94596,80.31893
+CS-01330,2025-05-05,West End,Drainage,Low,Resolved,0,2025-05-05,12.91376,80.22445
+CS-01331,2025-06-14,Riverside,Streetlight,High,Resolved,7,2025-06-21,12.99065,80.22268
+CS-01332,2025-09-19,West End,Waste,Low,Resolved,1,2025-09-20,12.97525,80.1979
+CS-01333,2025-06-05,Northside,Water Leak,High,Open,4,,12.91156,80.25628
+CS-01334,2025-10-22,Lakeside,Streetlight,Critical,Open,10,,13.02941,80.23264
+CS-01335,2025-07-14,Greenfield,Pothole,Low,Open,7,,12.94271,80.27389
+CS-01336,2025-12-31,Hillview,Waste,Critical,Resolved,4,2026-01-04,13.04421,80.21061
+CS-01337,2025-08-21,Northside,Waste,High,Resolved,2,2025-08-23,13.03973,80.17224
+CS-01338,2025-04-19,Downtown,Graffiti,High,Resolved,1,2025-04-20,12.96511,80.29661
+CS-01339,2025-10-10,Riverside,Waste,High,Resolved,0,2025-10-10,12.93429,80.29077
+CS-01340,2025-05-29,Eastwood,Graffiti,Low,Resolved,14,2025-06-12,13.02523,80.20967
+CS-01341,2025-07-14,Downtown,Waste,Medium,Resolved,0,2025-07-14,12.95419,80.26736
+CS-01342,2025-02-19,Northside,Graffiti,High,Open,21,,12.92453,80.23371
+CS-01343,2025-02-13,Riverside,Pothole,Medium,Resolved,6,2025-02-19,12.98274,80.27937
+CS-01344,2025-07-29,Downtown,Drainage,High,Resolved,5,2025-08-03,12.97341,80.21632
+CS-01345,2025-03-10,Riverside,Streetlight,Critical,Resolved,4,2025-03-14,13.0275,80.24106
+CS-01346,2025-12-31,Downtown,Waste,Critical,Open,3,,13.00939,80.15983
+CS-01347,2025-11-09,Downtown,Waste,Medium,Open,5,,13.03142,80.17973
+CS-01348,2025-09-13,West End,Waste,Medium,Resolved,0,2025-09-13,13.01021,80.2829
+CS-01349,2025-09-26,Riverside,Waste,Low,Resolved,6,2025-10-02,12.99633,80.21487
+CS-01350,2025-08-06,Riverside,Water Leak,Low,Resolved,3,2025-08-09,12.97503,80.15597
+CS-01351,2025-01-23,Eastwood,Drainage,Medium,Open,5,,13.04813,80.1785
+CS-01352,2025-05-24,Greenfield,Water Leak,High,Open,2,,13.04387,80.21997
+CS-01353,2025-06-30,Riverside,Streetlight,High,Resolved,3,2025-07-03,13.02733,80.27205
+CS-01354,2025-12-01,West End,Waste,Medium,Resolved,3,2025-12-04,13.0163,80.21179
+CS-01355,2025-03-22,Lakeside,Graffiti,Low,Resolved,12,2025-04-03,12.98663,80.27668
+CS-01356,2025-07-01,Eastwood,Graffiti,High,Open,7,,12.93896,80.29587
+CS-01357,2025-05-06,Lakeside,Waste,High,Open,3,,13.03132,80.20799
+CS-01358,2025-02-19,Greenfield,Drainage,Low,Resolved,7,2025-02-26,12.90162,80.28606
+CS-01359,2025-02-07,Northside,Waste,Low,Resolved,4,2025-02-11,12.93412,80.17157
+CS-01360,2025-05-14,Riverside,Graffiti,Medium,Open,13,,12.96056,80.2206
+CS-01361,2025-01-31,West End,Drainage,High,Resolved,6,2025-02-06,12.98792,80.16659
+CS-01362,2025-01-25,Lakeside,Water Leak,Low,Resolved,1,2025-01-26,12.98413,80.15893
+CS-01363,2025-05-09,Riverside,Pothole,Low,Resolved,9,2025-05-18,12.92637,80.16097
+CS-01364,2025-03-15,Northside,Streetlight,Medium,Resolved,9,2025-03-24,12.91572,80.16781
+CS-01365,2025-07-22,Eastwood,Pothole,Medium,Resolved,8,2025-07-30,12.93335,80.29207
+CS-01366,2025-01-07,Northside,Graffiti,Low,Open,16,,12.95231,80.24243
+CS-01367,2025-04-21,Greenfield,Waste,Medium,Open,1,,12.90211,80.31106
+CS-01368,2025-06-15,Eastwood,Water Leak,Medium,Open,2,,13.00387,80.24146
+CS-01369,2025-12-18,Greenfield,Drainage,Medium,Open,7,,12.93716,80.25688
+CS-01370,2025-08-20,Hillview,Pothole,High,Open,13,,12.95271,80.18136
+CS-01371,2025-11-18,West End,Waste,Medium,Resolved,4,2025-11-22,12.95024,80.2419
+CS-01372,2025-05-06,West End,Water Leak,Critical,Resolved,2,2025-05-08,12.97677,80.2155
+CS-01373,2025-06-14,Greenfield,Waste,Low,Resolved,4,2025-06-18,13.02897,80.30834
+CS-01374,2025-06-03,Hillview,Pothole,Medium,Open,10,,12.92241,80.30877
+CS-01375,2025-11-20,Hillview,Pothole,Medium,Resolved,11,2025-12-01,12.95111,80.18374
+CS-01376,2025-12-17,Northside,Waste,Low,Resolved,3,2025-12-20,13.0038,80.25542
+CS-01377,2025-12-18,Eastwood,Water Leak,High,Resolved,0,2025-12-18,12.90663,80.25849
+CS-01378,2025-10-02,Downtown,Streetlight,Low,Resolved,7,2025-10-09,13.0245,80.24563
+CS-01379,2025-07-03,Hillview,Pothole,Low,Resolved,8,2025-07-11,13.04427,80.17114
+CS-01380,2025-07-17,West End,Streetlight,High,Resolved,4,2025-07-21,12.99115,80.26118
+CS-01381,2025-12-24,Riverside,Waste,High,Resolved,3,2025-12-27,13.04348,80.28584
+CS-01382,2025-04-14,Downtown,Waste,High,Open,6,,12.96196,80.20869
+CS-01383,2025-05-07,Riverside,Water Leak,Low,Resolved,1,2025-05-08,12.96225,80.23747
+CS-01384,2025-11-24,Greenfield,Waste,Low,Resolved,4,2025-11-28,12.91594,80.16978
+CS-01385,2025-05-22,Downtown,Streetlight,Medium,Open,5,,12.90532,80.30822
+CS-01386,2025-03-27,Northside,Drainage,High,Open,0,,12.93668,80.16862
+CS-01387,2025-07-24,Hillview,Streetlight,Medium,Open,7,,12.97172,80.18542
+CS-01388,2025-04-29,Greenfield,Water Leak,Medium,Resolved,1,2025-04-30,12.97615,80.20074
+CS-01389,2025-11-22,Downtown,Pothole,Medium,Open,14,,12.93264,80.29038
+CS-01390,2025-11-28,Downtown,Pothole,Low,Open,8,,12.99192,80.26911
+CS-01391,2025-04-22,Lakeside,Pothole,Medium,Open,3,,12.92718,80.15119
+CS-01392,2025-07-13,Greenfield,Graffiti,High,Open,1,,12.94893,80.18121
+CS-01393,2025-12-26,West End,Graffiti,Low,Open,3,,12.92936,80.27753
+CS-01394,2025-09-28,Downtown,Pothole,Medium,Resolved,5,2025-10-03,13.0045,80.21865
+CS-01395,2025-03-20,Downtown,Pothole,Medium,Resolved,0,2025-03-20,12.97749,80.15446
+CS-01396,2025-08-04,Northside,Waste,Medium,Resolved,3,2025-08-07,13.01042,80.31387
+CS-01397,2025-08-15,Greenfield,Streetlight,Medium,Resolved,5,2025-08-20,12.90859,80.17571
+CS-01398,2025-08-27,Northside,Water Leak,Low,Resolved,1,2025-08-28,12.9638,80.23678
+CS-01399,2025-01-10,Northside,Water Leak,Medium,Resolved,1,2025-01-11,13.04504,80.19221
+CS-01400,2025-04-20,Greenfield,Drainage,Medium,Resolved,7,2025-04-27,12.90804,80.27537
+CS-01401,2025-11-08,Lakeside,Waste,Medium,Resolved,3,2025-11-11,12.96276,80.28204
+CS-01402,2025-03-30,Greenfield,Water Leak,Low,Resolved,4,2025-04-03,12.90606,80.21753
+CS-01403,2025-04-20,Eastwood,Streetlight,Medium,Resolved,8,2025-04-28,12.922,80.26194
+CS-01404,2025-04-28,Eastwood,Waste,High,Resolved,4,2025-05-02,12.96938,80.30454
+CS-01405,2025-03-06,Riverside,Drainage,Medium,Resolved,,2025-03-09,12.92363,80.28852
+CS-01406,2025-02-26,Downtown,Pothole,Low,Open,16,,12.97781,80.22053
+CS-01407,2025-05-07,Eastwood,Water Leak,Low,Open,1,,13.03841,80.22505
+CS-01408,2025-11-16,Riverside,Water Leak,Medium,Resolved,0,2025-11-16,12.93006,80.30077
+CS-01409,2025-01-01,West End,Drainage,High,Resolved,4,2025-01-05,12.91608,80.15584
+CS-01410,2025-04-14,Hillview,Streetlight,High,Resolved,9,2025-04-23,13.02379,80.15388
+CS-01411,2025-01-23,Lakeside,Waste,Low,Resolved,1,2025-01-24,12.96904,80.18499
+CS-01412,2025-07-24,Northside,Graffiti,High,Resolved,10,2025-08-03,13.03239,80.2907
+CS-01413,2025-04-02,Riverside,Graffiti,Low,Resolved,4,2025-04-06,12.94592,80.17605
+CS-01414,2025-10-17,Downtown,Streetlight,High,Resolved,2,2025-10-19,12.99413,80.1985
+CS-01415,2025-08-02,Riverside,Graffiti,Low,Resolved,0,2025-08-02,13.0385,80.25694
+CS-01416,2025-10-14,Downtown,Waste,High,Resolved,5,2025-10-19,12.92575,80.18132
+CS-01417,2025-08-20,Downtown,Streetlight,Medium,Resolved,2,2025-08-22,13.02011,80.20153
+CS-01418,2025-06-10,Greenfield,Drainage,High,Open,8,,12.99473,80.22938
+CS-01419,2025-11-11,Eastwood,Waste,High,Resolved,4,2025-11-15,13.02194,80.18878
+CS-01420,2025-06-23,Lakeside,Streetlight,Medium,Open,3,,12.9256,80.31871
+CS-01421,2025-12-13,Northside,Drainage,Medium,Open,4,,12.96511,80.17779
+CS-01422,2025-12-30,Northside,Graffiti,Low,Resolved,12,2026-01-11,12.91933,80.29449
+CS-01423,2025-08-03,Riverside,Drainage,Medium,Resolved,6,2025-08-09,13.04401,80.22992
+CS-01424,2025-09-04,Northside,Waste,High,Resolved,2,2025-09-06,12.9094,80.17195
+CS-01425,2025-04-04,Downtown,Drainage,Critical,Resolved,9,2025-04-13,12.90982,80.17014
+CS-01426,2025-10-25,Lakeside,Pothole,Critical,Resolved,3,2025-10-28,13.03472,80.23505
+CS-01427,2025-09-03,Downtown,Streetlight,High,Resolved,4,2025-09-07,12.94511,80.2101
+CS-01428,2025-11-26,Downtown,Streetlight,Medium,Resolved,4,2025-11-30,12.98955,80.18988
+CS-01429,2025-04-08,Eastwood,Graffiti,High,Resolved,10,2025-04-18,12.94312,80.31302
+CS-01430,2025-10-15,Eastwood,Drainage,High,Open,8,,12.99731,80.22877
+CS-01431,2025-06-21,West End,Water Leak,Critical,Resolved,0,2025-06-21,12.92887,80.3079
+CS-01432,2025-03-09,Riverside,Water Leak,Low,Resolved,0,2025-03-09,12.96883,80.17788
+CS-01433,2025-03-04,Hillview,Waste,Low,Resolved,3,2025-03-07,12.98002,80.18119
+CS-01434,2025-07-25,Northside,Streetlight,Low,Open,9,,12.95005,80.25132
+CS-01435,2025-04-27,Riverside,Streetlight,Low,Resolved,6,2025-05-03,12.93776,80.19588
+CS-01436,2025-02-07,West End,Pothole,High,Resolved,4,2025-02-11,12.92103,80.18144
+CS-01437,2025-06-05,Hillview,Streetlight,Medium,Resolved,4,2025-06-09,13.00592,80.1661
+CS-01438,2025-08-27,Riverside,Drainage,Medium,Open,4,,12.92524,80.16297
+CS-01439,2025-04-27,Eastwood,Water Leak,Medium,Open,1,,12.94382,80.27804
+CS-01440,2025-12-15,Northside,Graffiti,High,Open,18,,12.95054,80.19797
+CS-01441,2025-10-12,Downtown,Waste,Low,Resolved,1,2025-10-13,12.96816,80.31633
+CS-01442,2025-07-07,Northside,Streetlight,High,Open,0,,13.00539,80.18113
+CS-01443,2025-12-08,Greenfield,Pothole,Medium,Resolved,6,2025-12-14,12.96419,80.21026
+CS-01444,2025-06-08,Downtown,Waste,Medium,Resolved,3,2025-06-11,13.03066,80.21373
+CS-01445,2025-02-20,Greenfield,Streetlight,High,Resolved,5,2025-02-25,13.00197,80.23503
+CS-01446,2025-01-14,Northside,Waste,Low,Resolved,2,2025-01-16,13.02577,80.29801
+CS-01447,2025-12-09,Hillview,Pothole,High,Resolved,8,2025-12-17,13.00745,80.29191
+CS-01448,2025-12-17,Hillview,Water Leak,Critical,Open,1,,12.92229,80.15169
+CS-01449,2025-09-27,Northside,Waste,Medium,Open,4,,13.04669,80.21957
+CS-01450,2025-02-07,Northside,Waste,Medium,Open,3,,13.01799,80.29075
+CS-01451,2025-04-18,Northside,Waste,High,Resolved,5,2025-04-23,12.98591,80.15003
+CS-01452,2025-01-15,Hillview,Streetlight,Medium,Open,6,,12.92478,80.24072
+CS-01453,2025-01-19,Downtown,Waste,Low,Resolved,2,2025-01-21,12.9259,80.19411
+CS-01454,2025-03-31,Eastwood,Streetlight,Low,Resolved,5,2025-04-05,12.99215,80.22017
+CS-01455,2025-07-28,Riverside,Streetlight,High,Resolved,8,2025-08-05,12.96243,80.22145
+CS-01456,2025-01-24,Greenfield,Pothole,Low,Resolved,6,2025-01-30,13.00138,80.2166
+CS-01457,2025-12-26,Eastwood,Drainage,Medium,Resolved,1,2025-12-27,12.95586,80.30163
+CS-01458,2025-06-16,Eastwood,Pothole,Medium,Open,13,,12.97693,80.2412
+CS-01459,2025-04-07,Lakeside,Streetlight,Medium,Resolved,5,2025-04-12,12.92819,80.30364
+CS-01460,2025-07-08,Downtown,Pothole,Low,Resolved,5,2025-07-13,12.92328,80.27355
+CS-01461,2025-10-16,Hillview,Streetlight,Medium,Open,9,,12.91135,80.20969
+CS-01462,2025-04-25,Northside,Waste,Medium,Resolved,5,2025-04-30,13.02295,80.23391
+CS-01463,2025-01-18,Eastwood,Drainage,High,Open,8,,12.98331,80.21628
+CS-01464,2025-01-19,Hillview,Waste,Medium,Open,6,,13.04207,80.29086
+CS-01465,2025-11-07,West End,Water Leak,Low,Resolved,3,2025-11-10,13.01242,80.18189
+CS-01466,2025-02-10,West End,Waste,Critical,Open,1,,13.01531,80.30919
+CS-01467,2025-08-20,Downtown,Pothole,Medium,Open,10,,12.97636,80.24867
+CS-01468,2025-05-21,Riverside,Waste,Low,Resolved,3,2025-05-24,13.02232,80.254
+CS-01469,2025-10-11,Riverside,Streetlight,High,Open,3,,13.04131,80.23786
+CS-01470,2025-01-23,Eastwood,Streetlight,High,Open,4,,13.00826,80.24426
+CS-01471,2025-11-24,Eastwood,Drainage,Medium,Resolved,5,2025-11-29,12.91584,80.2635
+CS-01472,2025-09-12,Downtown,Water Leak,Critical,Resolved,1,2025-09-13,12.99765,80.26136
+CS-01473,2025-06-13,Downtown,Drainage,High,Open,6,,12.91806,80.18641
+CS-01474,2025-03-17,Downtown,Waste,Medium,Resolved,0,2025-03-17,12.91158,80.24901
+CS-01475,2025-12-23,Riverside,Graffiti,High,Resolved,6,2025-12-29,13.00394,80.21029
+CS-01476,2025-04-21,Northside,Streetlight,Low,Open,6,,13.02522,80.2583
+CS-01477,2025-06-29,Hillview,Water Leak,High,Resolved,1,2025-06-30,12.92383,80.24313
+CS-01478,2025-05-24,West End,Drainage,Medium,Open,8,,12.91112,80.18055
+CS-01479,2025-03-26,Northside,Water Leak,Medium,Open,2,,13.03298,80.2749
+CS-01480,2025-06-02,West End,Drainage,High,Resolved,3,2025-06-05,12.91983,80.22769
+CS-01481,2025-02-25,Hillview,Water Leak,Medium,Resolved,3,2025-02-28,12.90526,80.24375
+CS-01482,2025-01-01,Downtown,Pothole,High,Resolved,0,2025-01-01,13.00816,80.26435
+CS-01483,2025-04-16,Downtown,Water Leak,Medium,Open,0,,13.02716,80.26099
+CS-01484,2025-02-10,Northside,Streetlight,Medium,Open,5,,12.97717,80.27732
+CS-01485,2025-06-01,Northside,Drainage,Low,Resolved,0,2025-06-01,12.98099,80.18515
+CS-01486,2025-11-11,Greenfield,Graffiti,Critical,Open,19,,12.95053,80.16877
+CS-01487,2025-03-01,Lakeside,Pothole,Critical,Resolved,6,2025-03-07,12.93577,80.26376
+CS-01488,2025-01-01,Northside,Pothole,Medium,Open,12,,13.01328,80.19012
+CS-01489,2025-02-10,Greenfield,Pothole,Low,Open,14,,13.02739,80.16948
+CS-01490,2025-07-05,Northside,Streetlight,Medium,Open,7,,12.94819,80.17231
+CS-01491,2025-04-11,West End,Pothole,Medium,Resolved,11,2025-04-22,12.94107,80.20318
+CS-01492,2025-06-28,Greenfield,Water Leak,Medium,Resolved,3,2025-07-01,12.94017,80.3186
+CS-01493,2025-01-11,Riverside,Streetlight,Medium,Resolved,5,2025-01-16,12.90759,80.17673
+CS-01494,2025-05-02,Northside,Graffiti,High,Resolved,7,2025-05-09,12.94216,80.20075
+CS-01495,2025-05-30,West End,Waste,High,Resolved,3,2025-06-02,12.90385,80.30652
+CS-01496,2025-06-07,Lakeside,Streetlight,Medium,Resolved,5,2025-06-12,13.01826,80.31376
+CS-01497,2025-07-21,Downtown,Pothole,Low,Resolved,1,2025-07-22,12.93839,80.1889
+CS-01498,2025-10-12,Downtown,Drainage,High,Resolved,4,2025-10-16,13.00352,80.29968
+CS-01499,2025-06-20,Northside,Pothole,Medium,Resolved,3,2025-06-23,12.98148,80.17362
+CS-01500,2025-11-04,Eastwood,Pothole,Medium,Open,0,,13.02562,80.27946
+CS-01501,2025-07-13,West End,Pothole,Low,Open,7,,13.04406,80.15221
+CS-01502,2025-04-06,Greenfield,Graffiti,Medium,Open,,,12.95509,80.21913
+CS-01503,2025-03-25,Greenfield,Pothole,Medium,Resolved,6,2025-03-31,12.91325,80.19205
+CS-01504,2025-04-28,Hillview,Water Leak,Medium,Resolved,0,2025-04-28,13.01245,80.26968
+CS-01505,2025-08-07,Hillview,Water Leak,High,Resolved,2,2025-08-09,12.9032,80.15273
+CS-01506,2025-03-30,Downtown,Graffiti,Critical,Resolved,9,2025-04-08,12.93344,80.22903
+CS-01507,2025-11-30,Eastwood,Pothole,Low,Resolved,14,2025-12-14,12.90799,80.26844
+CS-01508,2025-06-25,Downtown,Pothole,High,Resolved,2,2025-06-27,13.03472,80.15794
+CS-01509,2025-11-12,Downtown,Waste,Low,Resolved,0,2025-11-12,12.90079,80.30256
+CS-01510,2025-09-07,Lakeside,Pothole,Medium,Open,6,,12.97391,80.2114
+CS-01511,2025-05-02,West End,Water Leak,Low,Resolved,2,2025-05-04,12.9636,80.1781
+CS-01512,2025-03-25,Lakeside,Waste,High,Open,6,,12.99791,80.18833
+CS-01513,2025-09-29,Riverside,Waste,High,Open,4,,12.94346,80.20761
+CS-01514,2025-05-01,Eastwood,Pothole,Medium,Open,14,,13.03105,80.18372
+CS-01515,2025-04-01,Eastwood,Streetlight,Low,Open,7,,13.01015,80.2368
+CS-01516,2025-12-06,Northside,Pothole,Low,Resolved,9,2025-12-15,12.96484,80.2576
+CS-01517,2025-06-26,Downtown,Water Leak,Medium,Resolved,1,2025-06-27,12.9537,80.22368
+CS-01518,2025-01-18,Eastwood,Pothole,Medium,Open,8,,13.02238,80.2226
+CS-01519,2025-06-30,Northside,Drainage,Low,Resolved,6,2025-07-06,13.01356,80.28289
+CS-01520,2025-06-18,Lakeside,Water Leak,Medium,Resolved,1,2025-06-19,12.95985,80.20117
+CS-01521,2025-11-12,Northside,Pothole,Medium,Resolved,7,2025-11-19,12.95121,80.25587
+CS-01522,2025-09-17,Downtown,Pothole,High,Resolved,11,2025-09-28,12.90583,80.3018
+CS-01523,2025-03-11,Greenfield,Waste,Low,Resolved,4,2025-03-15,12.91226,80.18766
+CS-01524,2025-02-24,Northside,Pothole,Medium,Resolved,4,2025-02-28,12.90809,80.25538
+CS-01525,2025-08-09,Lakeside,Pothole,Medium,Resolved,1,2025-08-10,12.90366,80.31116
+CS-01526,2025-01-18,Greenfield,Drainage,High,Resolved,5,2025-01-23,12.92293,80.24007
+CS-01527,2025-04-27,Northside,Streetlight,Medium,Resolved,4,2025-05-01,13.02857,80.31607
+CS-01528,2025-02-20,West End,Pothole,Critical,Resolved,1,2025-02-21,13.01972,80.20271
+CS-01529,2025-01-08,West End,Streetlight,High,Open,9,,13.02684,80.24593
+CS-01530,2025-12-02,Greenfield,Waste,Medium,Resolved,3,2025-12-05,12.99357,80.20288
+CS-01531,2025-02-02,Hillview,Drainage,Low,Resolved,6,2025-02-08,12.99361,80.15063
+CS-01532,2025-01-04,Greenfield,Pothole,Medium,Resolved,9,2025-01-13,12.91859,80.31954
+CS-01533,2025-12-07,West End,Water Leak,Medium,Resolved,1,2025-12-08,13.00484,80.19081
+CS-01534,2025-03-10,Downtown,Graffiti,Low,Resolved,,2025-03-16,12.942,80.31543
+CS-01535,2025-10-26,West End,Pothole,Low,Open,3,,12.97789,80.26102
+CS-01536,2025-01-12,Lakeside,Pothole,High,Open,12,,13.04321,80.30367
+CS-01537,2025-02-26,West End,Waste,Medium,Resolved,5,2025-03-03,13.03059,80.31442
+CS-01538,2025-02-10,West End,Drainage,Medium,Resolved,4,2025-02-14,12.93498,80.24653
+CS-01539,2025-09-15,Riverside,Streetlight,Medium,Resolved,3,2025-09-18,13.0105,80.31995
+CS-01540,2025-08-15,Greenfield,Water Leak,Low,Resolved,1,2025-08-16,12.91561,80.28045
+CS-01541,2025-06-23,Lakeside,Graffiti,Medium,Open,17,,12.90401,80.23905
+CS-01542,2025-03-30,Downtown,Graffiti,Medium,Open,14,,12.90423,80.26134
+CS-01543,2025-02-02,Downtown,Streetlight,Medium,Resolved,0,2025-02-02,12.92554,80.18303
+CS-01544,2025-07-27,Eastwood,Streetlight,Low,Open,1,,13.00424,80.15188
+CS-01545,2025-03-26,Eastwood,Water Leak,Low,Resolved,1,2025-03-27,12.9545,80.19365
+CS-01546,2025-08-04,Eastwood,Waste,Medium,Resolved,4,2025-08-08,12.90239,80.22395
+CS-01547,2025-09-08,Northside,Drainage,Low,Open,5,,13.0482,80.18877
+CS-01548,2025-11-07,Riverside,Pothole,Medium,Resolved,,2025-11-09,12.98001,80.23739
+CS-01549,2025-06-30,West End,Pothole,Critical,Resolved,3,2025-07-03,12.95908,80.26185
+CS-01550,2025-01-02,West End,Graffiti,High,Open,11,,12.97783,80.26148
+CS-01551,2025-04-13,West End,Waste,Medium,Open,3,,12.978,80.30194
+CS-01552,2025-11-08,Greenfield,Pothole,Medium,Resolved,8,2025-11-16,12.97054,80.31427
+CS-01553,2025-07-14,West End,Pothole,Medium,Resolved,5,2025-07-19,12.99194,80.30142
+CS-01554,2025-08-14,Greenfield,Streetlight,Low,Resolved,2,2025-08-16,13.03284,80.25543
+CS-01555,2025-06-17,West End,Graffiti,Medium,Resolved,7,2025-06-24,12.94526,80.18498
+CS-01556,2025-03-01,Eastwood,Pothole,Medium,Open,11,,12.97305,80.31039
+CS-01557,2025-11-24,West End,Pothole,High,Open,14,,12.90055,80.17973
+CS-01558,2025-10-10,Northside,Streetlight,Low,Open,2,,13.02897,80.17574
+CS-01559,2025-12-30,Downtown,Drainage,High,Resolved,8,2026-01-07,12.94589,80.20399
+CS-01560,2025-11-09,Eastwood,Waste,High,Resolved,1,2025-11-10,12.94069,80.24751
+CS-01561,2025-04-17,Hillview,Drainage,Medium,Resolved,9,2025-04-26,13.04963,80.26585
+CS-01562,2025-04-03,West End,Drainage,Low,Resolved,6,2025-04-09,12.98766,80.15226
+CS-01563,2025-04-01,Northside,Waste,High,Resolved,2,2025-04-03,12.91846,80.28226
+CS-01564,2025-12-02,,Graffiti,Low,Resolved,6,2025-12-08,12.93983,80.17975
+CS-01565,2025-07-23,Downtown,Water Leak,High,Resolved,4,2025-07-27,12.95298,80.2004
+CS-01566,2025-06-15,Greenfield,Streetlight,Medium,Resolved,2,2025-06-17,13.04791,80.20475
+CS-01567,2025-12-20,Hillview,Waste,Critical,Resolved,3,2025-12-23,12.96459,80.20652
+CS-01568,2025-08-09,West End,Graffiti,Low,Open,10,,12.93452,80.27926
+CS-01569,2025-11-28,West End,Graffiti,Medium,Open,16,,12.98546,80.15696
+CS-01570,2025-12-26,Riverside,Graffiti,Medium,Resolved,2,2025-12-28,12.96071,80.18341
+CS-01571,2025-01-29,Riverside,Drainage,Medium,Resolved,3,2025-02-01,12.90824,80.15379
+CS-01572,2025-05-12,Hillview,Streetlight,High,Resolved,2,2025-05-14,13.02914,80.28231
+CS-01573,2025-09-25,Greenfield,Graffiti,High,Resolved,8,2025-10-03,12.90235,80.31723
+CS-01574,2025-10-24,Eastwood,Drainage,Critical,Resolved,6,2025-10-30,13.03477,80.26212
+CS-01575,2025-02-24,Riverside,Pothole,High,Resolved,6,2025-03-02,13.01878,80.25032
+CS-01576,2025-04-27,Northside,Pothole,Medium,Resolved,9,2025-05-06,12.91137,80.30437
+CS-01577,2025-07-20,Northside,Waste,High,Resolved,1,2025-07-21,13.00854,80.19334
+CS-01578,2025-10-19,Downtown,Drainage,Critical,Resolved,7,2025-10-26,13.01564,80.1613
+CS-01579,2025-02-11,Riverside,Waste,Low,Open,4,,12.99035,80.23669
+CS-01580,2025-08-08,Lakeside,Water Leak,Medium,Resolved,2,2025-08-10,12.98665,80.19426
+CS-01581,2025-04-19,Eastwood,Pothole,Critical,Open,4,,12.90745,80.22668
+CS-01582,2025-03-20,Downtown,Waste,Medium,Resolved,3,2025-03-23,12.90892,80.22757
+CS-01583,2025-07-08,Northside,Water Leak,Medium,Open,1,,13.00909,80.2042
+CS-01584,2025-06-01,Riverside,Pothole,Medium,Resolved,5,2025-06-06,12.91583,80.23268
+CS-01585,2025-08-21,Hillview,Drainage,Low,Resolved,4,2025-08-25,12.93628,80.21463
+CS-01586,2025-04-26,Riverside,Pothole,Low,Resolved,6,2025-05-02,12.97483,80.16922
+CS-01587,2025-10-28,Greenfield,Drainage,Low,Resolved,3,2025-10-31,12.92462,80.29734
+CS-01588,2025-01-29,Hillview,Pothole,Medium,Open,2,,13.01848,80.26922
+CS-01589,2025-11-11,Northside,Drainage,Medium,Resolved,0,2025-11-11,13.02111,80.15702
+CS-01590,2025-01-11,West End,Streetlight,Medium,Open,5,,13.02632,80.16968
+CS-01591,2025-09-26,Lakeside,Pothole,Medium,Resolved,7,2025-10-03,12.90744,80.16641
+CS-01592,2025-05-07,Riverside,Pothole,Low,Resolved,4,2025-05-11,12.96418,80.1605
+CS-01593,2025-05-20,Northside,Pothole,Medium,Open,9,,13.02704,80.16004
+CS-01594,2025-01-07,Lakeside,Streetlight,High,Open,6,,12.95448,80.17671
+CS-01595,2025-09-14,Hillview,Graffiti,High,Open,14,,13.00437,80.29414
+CS-01596,2025-03-02,Eastwood,Waste,Medium,Open,4,,12.98839,80.2908
+CS-01597,2025-08-29,Eastwood,Waste,Medium,Resolved,0,2025-08-29,12.95208,80.28313
+CS-01598,2025-09-22,Downtown,Streetlight,Medium,Resolved,7,2025-09-29,12.94146,80.2545
+CS-01599,2025-11-05,Hillview,Streetlight,Medium,Resolved,7,2025-11-12,12.99791,80.27299
+CS-01600,2025-09-16,Eastwood,Water Leak,Medium,Open,1,,12.92004,80.27554
+CS-01601,2025-04-21,Northside,Streetlight,High,Resolved,9,2025-04-30,13.02902,80.30118
+CS-01602,2025-09-27,West End,Water Leak,Medium,Resolved,1,2025-09-28,12.98647,80.2745
+CS-01603,2025-10-29,Lakeside,Drainage,High,Resolved,4,2025-11-02,12.91673,80.2752
+CS-01604,2025-04-26,Hillview,Waste,Medium,Resolved,1,2025-04-27,13.00553,80.28669
+CS-01605,2025-02-15,Downtown,Pothole,High,Resolved,12,2025-02-27,12.96467,80.24458
+CS-01606,2025-11-21,Northside,Pothole,Medium,Open,12,,12.93061,80.18621
+CS-01607,2025-02-23,Lakeside,Streetlight,Medium,Resolved,2,2025-02-25,13.04416,80.16437
+CS-01608,2025-08-05,Lakeside,Waste,Medium,Resolved,3,2025-08-08,13.00795,80.22124
+CS-01609,2025-03-28,Eastwood,Drainage,High,Resolved,6,2025-04-03,12.98895,80.16559
+CS-01610,2025-02-15,West End,Water Leak,High,Open,2,,13.02733,80.17878
+CS-01611,2025-10-11,Eastwood,Streetlight,High,Resolved,10,2025-10-21,12.98158,80.15405
+CS-01612,2025-02-22,Riverside,Graffiti,Low,Open,16,,12.96622,80.20104
+CS-01613,2025-09-02,Northside,Waste,Medium,Resolved,3,2025-09-05,12.92842,80.3149
+CS-01614,2025-09-10,Northside,Graffiti,Medium,Resolved,16,2025-09-26,12.92301,80.21442
+CS-01615,2025-01-22,Downtown,Pothole,Medium,Resolved,7,2025-01-29,12.9648,80.19095
+CS-01616,2025-03-05,Hillview,Water Leak,High,Open,4,,12.9684,80.21859
+CS-01617,2025-10-17,Northside,Drainage,Medium,Resolved,8,2025-10-25,13.01,80.20123
+CS-01618,2025-07-05,Downtown,Graffiti,Low,Resolved,0,2025-07-05,12.96631,80.26456
+CS-01619,2025-02-14,Eastwood,Drainage,Medium,Resolved,9,2025-02-23,12.98897,80.25786
+CS-01620,2025-12-28,Downtown,Waste,High,Resolved,3,2025-12-31,13.02488,80.15465
+CS-01621,2025-04-07,Downtown,Graffiti,Medium,Resolved,14,2025-04-21,13.049,80.23692
+CS-01622,2025-01-02,Eastwood,Streetlight,Medium,Open,1,,12.94838,80.15615
+CS-01623,2025-12-04,Riverside,Water Leak,High,Resolved,1,2025-12-05,13.03529,80.26515
+CS-01624,2025-01-07,West End,Pothole,Medium,Resolved,17,2025-01-24,13.02091,80.30909
+CS-01625,2025-07-21,Lakeside,Pothole,High,Resolved,3,2025-07-24,12.9102,80.30427
+CS-01626,2025-12-29,Downtown,Streetlight,High,Resolved,4,2026-01-02,12.95012,80.18497
+CS-01627,2025-07-30,Lakeside,Pothole,Low,Resolved,6,2025-08-05,12.93286,80.27625
+CS-01628,2025-08-02,Lakeside,Water Leak,Low,Resolved,0,2025-08-02,12.99966,80.28482
+CS-01629,2025-05-22,Hillview,Graffiti,Low,Resolved,6,2025-05-28,12.98329,80.29694
+CS-01630,2025-02-16,West End,Drainage,High,Resolved,1,2025-02-17,12.97423,80.19413
+CS-01631,2025-07-29,West End,Pothole,Medium,Resolved,13,2025-08-11,13.01453,80.22664
+CS-01632,2025-11-24,West End,Drainage,Medium,Resolved,3,2025-11-27,12.95,80.18766
+CS-01633,2025-02-03,West End,Pothole,Medium,Resolved,3,2025-02-06,12.95741,80.15413
+CS-01634,2025-11-18,Northside,Streetlight,Critical,Resolved,1,2025-11-19,13.02985,80.26203
+CS-01635,2025-06-01,Lakeside,Graffiti,High,Resolved,7,2025-06-08,13.04583,80.22335
+CS-01636,2025-07-15,West End,Pothole,Medium,Open,16,,13.01645,80.19218
+CS-01637,2025-03-02,Greenfield,Pothole,Critical,Resolved,8,2025-03-10,12.93256,80.29401
+CS-01638,2025-08-15,Riverside,Pothole,High,Open,7,,12.9169,80.23427
+CS-01639,2025-03-08,Northside,Streetlight,Low,Resolved,8,2025-03-16,12.93138,80.31909
+CS-01640,2025-04-10,Eastwood,Graffiti,Critical,Open,9,,12.96341,80.28487
+CS-01641,2025-09-21,Eastwood,Pothole,Medium,Resolved,7,2025-09-28,12.9355,80.29777
+CS-01642,2025-01-19,Riverside,Pothole,Low,Resolved,13,2025-02-01,13.03516,80.28147
+CS-01643,2025-06-13,Riverside,Streetlight,Medium,Resolved,8,2025-06-21,13.00061,80.16801
+CS-01644,2025-08-06,Downtown,Waste,Low,Open,2,,12.96251,80.16105
+CS-01645,2025-02-18,Eastwood,Water Leak,Medium,Resolved,1,2025-02-19,12.94107,80.30556
+CS-01646,2025-04-18,Riverside,Drainage,High,Resolved,8,2025-04-26,12.9571,80.17349
+CS-01647,2025-05-06,Lakeside,Graffiti,Critical,Resolved,1,2025-05-07,12.97141,80.21651
+CS-01648,2025-08-31,Downtown,Drainage,Medium,Resolved,1,2025-09-01,13.00707,80.25368
+CS-01649,2025-12-23,Downtown,Streetlight,Medium,Resolved,5,2025-12-28,12.9134,80.18602
+CS-01650,2025-11-02,Downtown,Graffiti,High,Resolved,8,2025-11-10,13.02732,80.1883
+CS-01651,2025-03-11,Eastwood,Pothole,High,Open,3,,12.91913,80.22926
+CS-01652,2025-01-07,Eastwood,Pothole,Low,Open,2,,12.93937,80.21135
+CS-01653,2025-01-19,West End,Water Leak,Critical,Resolved,0,2025-01-19,13.04904,80.26502
+CS-01654,2025-08-06,Lakeside,Pothole,Medium,Open,7,,12.92853,80.16276
+CS-01655,2025-02-27,Downtown,Drainage,Medium,Resolved,4,2025-03-03,12.91517,80.23309
+CS-01656,2025-03-26,West End,Water Leak,Low,Open,0,,12.99576,80.17962
+CS-01657,2025-11-06,Northside,Drainage,Medium,Open,5,,12.95897,80.25314
+CS-01658,2025-11-15,Downtown,Waste,High,Resolved,1,2025-11-16,12.91378,80.16976
+CS-01659,2025-11-03,Eastwood,Streetlight,High,Resolved,2,2025-11-05,12.90056,80.1836
+CS-01660,2025-04-03,Northside,Water Leak,Low,Resolved,,2025-04-04,12.91187,80.28666
+CS-01661,2025-08-15,West End,Waste,Low,Open,2,,12.97841,80.18998
+CS-01662,2025-08-11,West End,Streetlight,Medium,Open,6,,12.93463,80.2753
+CS-01663,2025-03-09,Greenfield,Water Leak,High,Resolved,1,2025-03-10,13.01663,80.19642
+CS-01664,2025-07-22,Eastwood,Drainage,Medium,Resolved,3,2025-07-25,13.02863,80.18995
+CS-01665,2025-07-11,West End,Water Leak,High,Resolved,0,2025-07-11,12.92172,80.20086
+CS-01666,2025-05-25,Riverside,Pothole,Low,Open,1,,12.95055,80.29976
+CS-01667,2025-10-02,Northside,Streetlight,Critical,Open,11,,12.92199,80.21752
+CS-01668,2025-09-05,Northside,Streetlight,Medium,Resolved,0,2025-09-05,12.943,80.19144
+CS-01669,2025-07-14,West End,Pothole,High,Resolved,4,2025-07-18,12.93588,80.24123
+CS-01670,2025-09-22,Lakeside,Waste,Low,Open,4,,13.01803,80.21556
+CS-01671,2025-10-06,Northside,Waste,Medium,Open,1,,12.95182,80.28433
+CS-01672,2025-07-26,Eastwood,Pothole,Low,Resolved,3,2025-07-29,12.97433,80.31838
+CS-01673,2025-04-08,Greenfield,Streetlight,Medium,Resolved,3,2025-04-11,13.00108,80.23952
+CS-01674,2025-10-04,Hillview,Pothole,Low,Resolved,4,2025-10-08,13.02334,80.2268
+CS-01675,2025-09-19,Eastwood,Streetlight,Medium,Open,3,,12.94518,80.20832
+CS-01676,2025-12-25,West End,Pothole,High,Resolved,6,2025-12-31,12.93138,80.31547
+CS-01677,2025-02-24,West End,Water Leak,Low,Resolved,1,2025-02-25,13.04677,80.23216
+CS-01678,2025-06-03,Hillview,Pothole,High,Resolved,9,2025-06-12,12.94802,80.18026
+CS-01679,2025-12-04,Northside,Drainage,Low,Open,3,,13.00066,80.31477
+CS-01680,2025-07-07,Lakeside,Pothole,Low,Open,0,,13.00168,80.31335
+CS-01681,2025-12-11,Northside,Streetlight,Low,Resolved,10,2025-12-21,12.9771,80.22407
+CS-01682,2025-01-05,Hillview,Waste,High,Resolved,4,2025-01-09,12.93427,80.20919
+CS-01683,2025-01-13,Northside,Waste,High,Resolved,3,2025-01-16,12.92122,80.26567
+CS-01684,2025-10-18,Downtown,Streetlight,Low,Resolved,3,2025-10-21,12.97305,80.29092
+CS-01685,2025-05-11,Northside,Graffiti,Medium,Open,11,,12.97664,80.23475
+CS-01686,2025-07-09,Riverside,Drainage,High,Resolved,5,2025-07-14,13.01601,80.20624
+CS-01687,2025-06-06,Riverside,Waste,Low,Resolved,4,2025-06-10,13.00648,80.20124
+CS-01688,2025-05-29,Downtown,Pothole,Low,Resolved,9,2025-06-07,13.03681,80.20552
+CS-01689,2025-12-09,Riverside,Water Leak,Medium,Resolved,4,2025-12-13,13.04563,80.17007
+CS-01690,2025-02-04,Riverside,Streetlight,Critical,Resolved,3,2025-02-07,13.00918,80.28237
+CS-01691,2025-10-09,Greenfield,Pothole,Low,Resolved,3,2025-10-12,12.91148,80.16784
+CS-01692,2025-11-21,Hillview,Graffiti,Low,Open,18,,12.96077,80.21771
+CS-01693,2025-08-28,West End,Streetlight,High,Resolved,4,2025-09-01,12.99132,80.29194
+CS-01694,2025-05-25,Northside,Water Leak,Critical,Resolved,0,2025-05-25,12.98853,80.2187
+CS-01695,2025-02-28,Downtown,Waste,High,Resolved,5,2025-03-05,12.92722,80.20011
+CS-01696,2025-09-07,Lakeside,Waste,Critical,Resolved,3,2025-09-10,12.98744,80.3112
+CS-01697,2025-06-21,Northside,Pothole,Critical,Open,16,,12.95245,80.17151
+CS-01698,2025-02-24,Riverside,Graffiti,Medium,Resolved,8,2025-03-04,12.95084,80.30043
+CS-01699,2025-05-12,Lakeside,Pothole,High,Open,11,,13.0251,80.16055
+CS-01700,2025-12-17,Lakeside,Graffiti,High,Resolved,8,2025-12-25,12.96329,80.2203
+CS-01701,2025-04-07,Riverside,Graffiti,Low,Resolved,3,2025-04-10,12.97911,80.25739
+CS-01702,2025-03-07,West End,Water Leak,Medium,Resolved,1,2025-03-08,12.98443,80.21291
+CS-01703,2025-09-06,Riverside,Pothole,Medium,Resolved,4,2025-09-10,12.98445,80.24088
+CS-01704,2025-03-14,Greenfield,Waste,Low,Resolved,1,2025-03-15,12.93197,80.18468
+CS-01705,2025-12-02,Northside,Streetlight,Low,Resolved,3,2025-12-05,12.98992,80.24674
+CS-01706,2025-11-10,Northside,Streetlight,Medium,Open,6,,12.95019,80.17287
+CS-01707,2025-12-25,West End,Drainage,High,Resolved,1,2025-12-26,12.99825,80.28534
+CS-01708,2025-11-30,Downtown,Waste,Critical,Resolved,3,2025-12-03,12.92185,80.24924
+CS-01709,2025-03-30,West End,Drainage,Medium,Resolved,2,2025-04-01,13.04912,80.23193
+CS-01710,2025-03-19,Riverside,Pothole,Medium,Open,6,,13.01581,80.15929
+CS-01711,2025-05-06,Hillview,Waste,Medium,Resolved,5,2025-05-11,12.96259,80.23496
+CS-01712,2025-06-21,Hillview,Pothole,Medium,Open,10,,12.9452,80.24581
+CS-01713,2025-11-18,Eastwood,Water Leak,Critical,Open,2,,12.95817,80.19516
+CS-01714,2025-09-25,Greenfield,Pothole,Low,Resolved,15,2025-10-10,13.00818,80.26519
+CS-01715,2025-08-24,Downtown,Waste,Low,Resolved,2,2025-08-26,12.99831,80.16305
+CS-01716,2025-11-17,Eastwood,Graffiti,Low,Open,0,,13.00531,80.18548
+CS-01717,2025-08-24,Downtown,Streetlight,Medium,Resolved,6,2025-08-30,13.03335,80.27538
+CS-01718,2025-05-19,Hillview,Pothole,Medium,Open,6,,12.96844,80.17503
+CS-01719,2025-05-31,Hillview,Pothole,Low,Resolved,19,2025-06-19,13.00043,80.19174
+CS-01720,2025-07-08,Lakeside,Streetlight,Medium,Open,3,,12.96623,80.26065
+CS-01721,2025-02-02,Hillview,Waste,High,Resolved,2,2025-02-04,12.99571,80.2739
+CS-01722,2025-09-28,Lakeside,Pothole,Medium,Resolved,3,2025-10-01,12.97122,80.15875
+CS-01723,2025-08-27,Downtown,Water Leak,High,Open,2,,13.0165,80.17152
+CS-01724,2025-09-24,Lakeside,Waste,Medium,Open,3,,12.90079,80.22584
+CS-01725,2025-07-14,Eastwood,Streetlight,High,Resolved,5,2025-07-19,12.93236,80.25078
+CS-01726,2025-10-13,Riverside,Waste,Critical,Resolved,1,2025-10-14,12.94447,80.22714
+CS-01727,2025-12-13,Eastwood,Pothole,Medium,Resolved,2,2025-12-15,13.04181,80.26
+CS-01728,2025-07-28,Riverside,Pothole,Medium,Resolved,12,2025-08-09,12.97606,80.27852
+CS-01729,2025-06-12,Downtown,Waste,Medium,Resolved,2,2025-06-14,12.95465,80.31142
+CS-01730,2025-02-08,Downtown,Pothole,Low,Resolved,3,2025-02-11,12.96065,80.20948
+CS-01731,2025-10-12,Northside,Waste,Low,Resolved,,2025-10-14,12.96777,80.17773
+CS-01732,2025-11-26,Eastwood,Drainage,Medium,Resolved,5,2025-12-01,13.03017,80.19489
+CS-01733,2025-09-13,Hillview,Graffiti,Medium,Resolved,6,2025-09-19,13.04435,80.17519
+CS-01734,2025-11-12,West End,Waste,High,Resolved,4,2025-11-16,13.02662,80.21702
+CS-01735,2025-11-11,Eastwood,Streetlight,High,Resolved,5,2025-11-16,13.02625,80.29834
+CS-01736,2025-10-19,Riverside,Streetlight,High,Open,1,,12.92985,80.209
+CS-01737,2025-07-03,Eastwood,Graffiti,Medium,Resolved,4,2025-07-07,12.9403,80.1753
+CS-01738,2025-02-06,Downtown,Waste,Medium,Resolved,2,2025-02-08,12.98941,80.23885
+CS-01739,2025-01-02,Hillview,Waste,High,Resolved,4,2025-01-06,12.99842,80.31863
+CS-01740,2025-03-16,Downtown,Waste,Medium,Resolved,1,2025-03-17,12.93041,80.18199
+CS-01741,2025-06-07,Greenfield,Pothole,Medium,Resolved,5,2025-06-12,13.01194,80.28224
+CS-01742,2025-09-29,Greenfield,Waste,Low,Resolved,4,2025-10-03,12.92999,80.28997
+CS-01743,2025-06-16,Eastwood,Drainage,High,Resolved,3,2025-06-19,12.93945,80.21823
+CS-01744,2025-01-09,Hillview,Drainage,Low,Resolved,12,2025-01-21,12.94602,80.25532
+CS-01745,2025-03-18,Downtown,Pothole,High,Open,10,,13.0269,80.2235
+CS-01746,2025-12-24,Hillview,Streetlight,Medium,Open,4,,13.00981,80.1946
+CS-01747,2025-12-27,Greenfield,Waste,Medium,Open,2,,12.9796,80.22244
+CS-01748,2025-05-18,Greenfield,Streetlight,Medium,Resolved,1,2025-05-19,13.02296,80.1662
+CS-01749,2025-10-21,West End,Streetlight,Low,Open,2,,13.02194,80.27018
+CS-01750,2025-09-20,Hillview,Pothole,Low,Resolved,12,2025-10-02,12.95847,80.29096
+CS-01751,2025-12-06,Lakeside,Graffiti,Low,Open,7,,13.01722,80.20226
+CS-01752,2025-11-20,Riverside,Drainage,Medium,Resolved,6,2025-11-26,12.93094,80.2463
+CS-01753,2025-08-18,Hillview,Water Leak,High,Open,3,,12.97548,80.18947
+CS-01754,2025-05-25,Greenfield,Water Leak,High,Open,2,,12.91774,80.17167
+CS-01755,2025-08-17,Riverside,Streetlight,Medium,Open,6,,12.96402,80.26282
+CS-01756,2025-04-27,Lakeside,Waste,Medium,Open,3,,12.97805,80.1728
+CS-01757,2025-05-08,Riverside,Pothole,Critical,Open,4,,12.91199,80.28294
+CS-01758,2025-08-11,Eastwood,Streetlight,Low,Resolved,4,2025-08-15,12.96939,80.1962
+CS-01759,2025-07-28,Northside,Pothole,High,Resolved,6,2025-08-03,12.99775,80.28915
+CS-01760,2025-08-01,Downtown,Graffiti,Medium,Open,9,,12.99211,80.21265
+CS-01761,2025-05-21,Hillview,Waste,High,Resolved,3,2025-05-24,12.90815,80.2127
+CS-01762,2025-05-30,Riverside,Waste,Low,Resolved,4,2025-06-03,12.9143,80.2776
+CS-01763,2025-01-04,Riverside,Waste,High,Open,2,,12.9527,80.23675
+CS-01764,2025-08-08,Downtown,Drainage,Medium,Resolved,7,2025-08-15,13.0264,80.18417
+CS-01765,2025-07-30,Eastwood,Pothole,Medium,Open,16,,13.03046,80.29457
+CS-01766,2025-12-08,Hillview,Pothole,Medium,Resolved,1,2025-12-09,12.94644,80.20783
+CS-01767,2025-07-04,Hillview,Pothole,High,Open,8,,13.00783,80.16747
+CS-01768,2025-06-20,Northside,Water Leak,Low,Resolved,1,2025-06-21,12.98661,80.22072
+CS-01769,2025-01-25,Eastwood,Drainage,Medium,Open,5,,13.04751,80.24757
+CS-01770,2025-03-13,Eastwood,Waste,Low,Resolved,4,2025-03-17,12.9142,80.25368
+CS-01771,2025-05-04,West End,Drainage,Medium,Open,5,,12.98218,80.29205
+CS-01772,2025-05-18,Riverside,Waste,Medium,Resolved,1,2025-05-19,12.98888,80.24204
+CS-01773,2025-05-13,Riverside,Water Leak,Low,Open,2,,12.94615,80.18803
+CS-01774,2025-05-24,Eastwood,Pothole,High,Resolved,5,2025-05-29,12.90704,80.19448
+CS-01775,2025-10-08,West End,Streetlight,Medium,Resolved,2,2025-10-10,12.90782,80.16714
+CS-01776,2025-02-17,Eastwood,Water Leak,High,Resolved,0,2025-02-17,12.96804,80.27511
+CS-01777,2025-05-02,,Streetlight,Medium,Open,11,,13.00387,80.16801
+CS-01778,2025-03-01,Hillview,Waste,Medium,Open,4,,13.00503,80.25299
+CS-01779,2025-04-23,Greenfield,Graffiti,High,Resolved,0,2025-04-23,12.92715,80.25148
+CS-01780,2025-09-07,Riverside,Drainage,Low,Resolved,4,2025-09-11,13.0287,80.28354
+CS-01781,2025-01-18,Hillview,Streetlight,Medium,Resolved,6,2025-01-24,12.95657,80.16269
+CS-01782,2025-05-04,Hillview,Water Leak,Medium,Resolved,1,2025-05-05,13.04466,80.18449
+CS-01783,2025-01-09,Downtown,Graffiti,High,Resolved,15,2025-01-24,12.91772,80.30463
+CS-01784,2025-12-15,West End,Waste,Low,Resolved,,2025-12-16,13.02547,80.24728
+CS-01785,2025-09-23,Downtown,Drainage,Medium,Resolved,12,2025-10-05,13.03625,80.22781
+CS-01786,2025-03-30,Greenfield,Waste,Medium,Resolved,3,2025-04-02,13.0234,80.2771
+CS-01787,2025-03-14,Downtown,Graffiti,High,Open,17,,13.02133,80.30343
+CS-01788,2025-02-06,West End,Pothole,High,Open,8,,12.9542,80.19471
+CS-01789,2025-06-22,Downtown,Waste,Medium,Resolved,0,2025-06-22,13.007,80.30325
+CS-01790,2025-10-03,Eastwood,Streetlight,Low,Open,5,,12.9869,80.16848
+CS-01791,2025-08-02,Lakeside,Streetlight,Medium,Open,9,,12.96367,80.31621
+CS-01792,2025-11-18,Riverside,Drainage,Low,Resolved,3,2025-11-21,13.04897,80.17802
+CS-01793,2025-05-06,Hillview,Drainage,Low,Resolved,7,2025-05-13,12.94357,80.19526
+CS-01794,2025-04-12,Lakeside,Pothole,Low,Resolved,5,2025-04-17,12.96197,80.16642
+CS-01795,2025-06-24,Hillview,Waste,Low,Resolved,2,2025-06-26,13.03543,80.28663
+CS-01796,2025-03-15,Downtown,Waste,Medium,Resolved,3,2025-03-18,12.94335,80.31732
+CS-01797,2025-12-23,Hillview,Streetlight,High,Open,4,,12.9229,80.20049
+CS-01798,2025-03-09,Northside,Streetlight,High,Resolved,1,2025-03-10,12.9465,80.20535
+CS-01799,2025-06-24,Riverside,Drainage,Low,Open,7,,13.0139,80.19743
+CS-01800,2025-07-10,Hillview,Graffiti,Medium,Open,12,,13.02898,80.17632
+CS-00018,2025-02-16,Northside,Drainage,Low,Open,8,,12.92695,80.15202

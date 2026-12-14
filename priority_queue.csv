@@ -1,0 +1,101 @@
+request_id,created_at,neighborhood,issue_type,priority,age_days,risk_score
+CS-01466,2025-02-10,West End,Waste,Critical,324,100.0
+CS-01238,2025-02-15,Greenfield,Water Leak,Critical,319,100.0
+CS-00414,2025-02-18,Northside,Water Leak,Critical,316,100.0
+CS-00182,2025-02-25,Lakeside,Pothole,Critical,309,100.0
+CS-00259,2025-03-05,Riverside,Waste,Critical,301,100.0
+CS-00908,2025-03-05,Riverside,Waste,Critical,301,100.0
+CS-00653,2025-03-15,Downtown,Pothole,Critical,291,100.0
+CS-00097,2025-03-29,West End,Water Leak,Critical,277,100.0
+CS-01640,2025-04-10,Eastwood,Graffiti,Critical,265,100.0
+CS-01209,2025-04-14,Riverside,Streetlight,Critical,261,100.0
+CS-01581,2025-04-19,Eastwood,Pothole,Critical,256,100.0
+CS-00952,2025-04-22,Lakeside,Pothole,Critical,253,100.0
+CS-00066,2025-04-29,Eastwood,Drainage,Critical,246,100.0
+CS-01757,2025-05-08,Riverside,Pothole,Critical,237,100.0
+CS-00094,2025-05-22,Downtown,Drainage,Critical,223,100.0
+CS-00935,2025-06-11,Downtown,Streetlight,Critical,203,100.0
+CS-01263,2025-06-12,Riverside,Water Leak,Critical,202,100.0
+CS-00219,2025-06-13,Downtown,Pothole,Critical,201,100.0
+CS-00267,2025-06-13,Hillview,Waste,Critical,201,100.0
+CS-01213,2025-06-18,Downtown,Drainage,Critical,196,100.0
+CS-01697,2025-06-21,Northside,Pothole,Critical,193,100.0
+CS-00879,2025-07-20,Riverside,Water Leak,Critical,164,100.0
+CS-01129,2025-07-23,Eastwood,Drainage,Critical,161,100.0
+CS-00129,2025-07-29,Greenfield,Graffiti,Critical,155,100.0
+CS-00468,2025-08-06,Northside,Pothole,Critical,147,100.0
+CS-00494,2025-08-09,Northside,Water Leak,Critical,144,100.0
+CS-00625,2025-08-09,Greenfield,Streetlight,Critical,144,100.0
+CS-01290,2025-08-15,Lakeside,Drainage,Critical,138,100.0
+CS-00311,2025-09-01,Greenfield,Waste,Critical,121,100.0
+CS-01298,2025-09-05,Eastwood,Streetlight,Critical,117,100.0
+CS-00886,2025-09-26,Hillview,Graffiti,Critical,96,100.0
+CS-01667,2025-10-02,Northside,Streetlight,Critical,90,100.0
+CS-00234,2025-10-04,Greenfield,Drainage,Critical,88,100.0
+CS-00489,2025-10-07,Lakeside,Pothole,Critical,85,100.0
+CS-00657,2025-10-07,Lakeside,Streetlight,Critical,85,100.0
+CS-00402,2025-10-11,Eastwood,Pothole,Critical,81,100.0
+CS-01334,2025-10-22,Lakeside,Streetlight,Critical,70,100.0
+CS-01231,2025-10-27,Downtown,Streetlight,Critical,65,100.0
+CS-01080,2025-11-02,Downtown,Drainage,Critical,59,100.0
+CS-00459,2025-11-03,West End,Drainage,Critical,58,100.0
+CS-00037,2025-11-10,Lakeside,Pothole,Critical,51,100.0
+CS-01486,2025-11-11,Greenfield,Graffiti,Critical,50,100.0
+CS-00504,2025-11-13,Downtown,Water Leak,Critical,48,100.0
+CS-01713,2025-11-18,Eastwood,Water Leak,Critical,43,100.0
+CS-01550,2025-01-02,West End,Graffiti,High,363,95.0
+CS-00707,2025-01-03,Lakeside,Streetlight,High,362,95.0
+CS-00303,2025-01-04,Hillview,Waste,High,361,95.0
+CS-01763,2025-01-04,Riverside,Waste,High,361,95.0
+CS-01121,2025-01-06,West End,Graffiti,High,359,95.0
+CS-00478,2025-01-07,Hillview,Waste,High,358,95.0
+CS-01594,2025-01-07,Lakeside,Streetlight,High,358,95.0
+CS-00300,2025-01-08,Greenfield,Pothole,High,357,95.0
+CS-01529,2025-01-08,West End,Streetlight,High,357,95.0
+CS-00170,2025-01-09,Riverside,Pothole,High,356,95.0
+CS-00787,2025-01-12,Eastwood,Water Leak,High,353,95.0
+CS-01536,2025-01-12,Lakeside,Pothole,High,353,95.0
+CS-00056,2025-01-16,Hillview,Graffiti,High,349,95.0
+CS-00397,2025-01-17,Northside,Pothole,High,348,95.0
+CS-01110,2025-01-17,West End,Graffiti,High,348,95.0
+CS-01463,2025-01-18,Eastwood,Drainage,High,347,95.0
+CS-01267,2025-01-21,Hillview,Streetlight,High,344,95.0
+CS-01470,2025-01-23,Eastwood,Streetlight,High,342,95.0
+CS-00036,2025-01-24,Downtown,Streetlight,High,341,95.0
+CS-00007,2025-02-01,Eastwood,Drainage,High,333,95.0
+CS-00881,2025-02-01,Downtown,Graffiti,High,333,95.0
+CS-00243,2025-02-04,Hillview,Graffiti,High,330,95.0
+CS-01788,2025-02-06,West End,Pothole,High,328,95.0
+CS-00258,2025-02-07,Northside,Pothole,High,327,95.0
+CS-00583,2025-02-08,West End,Waste,High,326,95.0
+CS-01321,2025-02-11,Riverside,Waste,High,323,95.0
+CS-00538,2025-02-12,Eastwood,Waste,High,322,95.0
+CS-01610,2025-02-15,West End,Water Leak,High,319,95.0
+CS-00945,2025-02-17,Downtown,Pothole,High,317,95.0
+CS-01342,2025-02-19,Northside,Graffiti,High,315,95.0
+CS-00620,2025-02-21,Downtown,Waste,High,313,95.0
+CS-01104,2025-02-24,West End,Pothole,High,310,95.0
+CS-00058,2025-02-26,Eastwood,Water Leak,High,308,95.0
+CS-01616,2025-03-05,Hillview,Water Leak,High,301,95.0
+CS-00912,2025-03-08,Riverside,Waste,High,298,95.0
+CS-01651,2025-03-11,Eastwood,Pothole,High,295,95.0
+CS-00398,2025-03-13,Downtown,Waste,High,293,95.0
+CS-01787,2025-03-14,Downtown,Graffiti,High,292,95.0
+CS-01745,2025-03-18,Downtown,Pothole,High,288,95.0
+CS-00078,2025-03-24,Riverside,Streetlight,High,282,95.0
+CS-01512,2025-03-25,Lakeside,Waste,High,281,95.0
+CS-01112,2025-03-26,Downtown,Pothole,High,280,95.0
+CS-01386,2025-03-27,Northside,Drainage,High,279,95.0
+CS-00292,2025-04-08,Riverside,Graffiti,High,267,95.0
+CS-00509,2025-04-09,Hillview,Pothole,High,266,95.0
+CS-00111,2025-04-12,West End,Pothole,High,263,95.0
+CS-00152,2025-04-13,Northside,Waste,High,262,95.0
+CS-01382,2025-04-14,Downtown,Waste,High,261,95.0
+CS-00855,2025-04-16,Riverside,Waste,High,259,95.0
+CS-01155,2025-04-22,Downtown,Streetlight,High,253,95.0
+CS-00333,2025-04-24,Downtown,Waste,High,251,95.0
+CS-00400,2025-04-24,Riverside,Pothole,High,251,95.0
+CS-01177,2025-04-26,Lakeside,Pothole,High,249,95.0
+CS-00595,2025-04-28,Unknown,Streetlight,High,247,95.0
+CS-01357,2025-05-06,Lakeside,Waste,High,239,95.0
+CS-01236,2025-05-07,Eastwood,Waste,High,238,95.0

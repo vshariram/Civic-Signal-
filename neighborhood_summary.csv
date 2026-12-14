@@ -1,0 +1,10 @@
+neighborhood,total_requests,open_requests,high_priority_open,resolution_rate_pct
+Riverside,239,83,32,65.3
+Downtown,332,101,31,69.6
+Eastwood,226,77,24,65.9
+Lakeside,193,67,23,65.3
+Hillview,188,65,22,65.4
+Northside,252,84,21,66.7
+West End,192,54,19,71.9
+Greenfield,170,55,16,67.6
+Unknown,8,3,1,62.5
